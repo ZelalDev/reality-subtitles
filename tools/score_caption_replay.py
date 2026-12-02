@@ -21,14 +21,18 @@ def score(report, reference):
     erased = 0
     first = None
     committed = None
+    committed_count = 0
     for event in report["events"]:
         hypothesis = words(event["text"], "tr")
         erased += len(previous) - prefix(previous, hypothesis)
         if hypothesis and first is None:
             first = event["at"]
-        if event["committed"]:
+        if event["committed"] > committed_count:
             committed = event["at"]
+            committed_count = event["committed"]
         previous = hypothesis
+    lines = [words(line, "tr") for line in report["text"].splitlines() if line.strip()]
+    repeated = sum(left == right for left, right in zip(lines, lines[1:]))
     letters = "".join(target)
     return {
         "wer": edit_distance(target, final) / len(target),
@@ -36,6 +40,7 @@ def score(report, reference):
         "first_text_from_replay_start_s": first,
         "last_commit_after_file_end_s": None if committed is None else committed - 1 - report["speechFileSeconds"],
         "decode_rtf": report["decodeSeconds"] / report["inputSeconds"],
+        "adjacent_duplicate_line_fraction": repeated / len(lines) if lines else 0,
         "erased_display_words": erased,
         "decode_count": len(report["events"]),
     }
