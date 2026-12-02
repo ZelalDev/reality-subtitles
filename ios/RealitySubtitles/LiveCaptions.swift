@@ -123,7 +123,7 @@ final class LiveCaptions: ObservableObject {
 
     // Return the prefix represented by committed text, in samples of this snapshot.
     func apply(_ segments: [TranscriptionSegment], sampleCount: Int, trailingSilence: Int) -> Int {
-        if !segments.isEmpty && trailingSilence >= LiveWindow.rate {
+        if trailingSilence >= LiveWindow.rate {
             update(confirmed: segments.map(\.text), pending: "")
             return sampleCount
         }

@@ -104,6 +104,24 @@ final class SessionTests: XCTestCase {
         XCTAssertTrue(live.partial.isEmpty)
     }
 
+    func testEmptyResultAfterNoiseReturnsToIdle() throws {
+        let live = LiveCaptions()
+        let window = LiveWindow()
+        let second = Array(repeating: Float.zero, count: LiveWindow.rate)
+        var end = 0
+        var decodes = 0
+        for tick in 0..<16 {
+            window.append(second, voiced: tick == 0)
+            guard let snapshot = try window.snapshot(after: end) else { continue }
+            end = snapshot.offset + snapshot.audio.count
+            decodes += 1
+            window.consume(live.apply([], sampleCount: snapshot.audio.count,
+                                      trailingSilence: snapshot.trailingSilence))
+        }
+        XCTAssertEqual(decodes, 2)
+        XCTAssertEqual(live.text, "")
+    }
+
     func testPartialReplacementAndPause() {
         let live = LiveCaptions()
         live.update(confirmed: ["Bir."], pending: "İk")
