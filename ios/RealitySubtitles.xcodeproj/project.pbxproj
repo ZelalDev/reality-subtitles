@@ -399,8 +399,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RealitySubtitles/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Duy Beni";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Duy Beni, konuşmanızı yazıya dönüştürmek için mikrofon erişimine ihtiyaç duyar.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reality Subtitles";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Reality Subtitles, konuşmanızı yazıya dönüştürmek için mikrofon erişimine ihtiyaç duyar.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -434,8 +434,8 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = RealitySubtitles/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = "Duy Beni";
-				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Duy Beni, konuşmanızı yazıya dönüştürmek için mikrofon erişimine ihtiyaç duyar.";
+				INFOPLIST_KEY_CFBundleDisplayName = "Reality Subtitles";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Reality Subtitles, konuşmanızı yazıya dönüştürmek için mikrofon erişimine ihtiyaç duyar.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

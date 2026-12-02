@@ -3,6 +3,6 @@
 <plist version="1.0">
 <dict>
     <key>NSCameraUsageDescription</key>
-    <string>Duy Beni, yüz ve dudak tespiti için arka kamerayı kullanır. Görüntüler kaydedilmez veya gönderilmez.</string>
+    <string>Reality Subtitles, yüz ve dudak tespiti için arka kamerayı kullanır. Görüntüler kaydedilmez veya gönderilmez.</string>
 </dict>
 </plist>

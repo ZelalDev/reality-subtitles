@@ -4,36 +4,36 @@ import AVFoundation
 import UIKit
 
 struct LipReadingView: View {
-    @StateObject private var camera = LipCamera()
+    @StateObject private var camera = LipCamera(details: true)
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.openURL) private var openURL
 
     var body: some View {
         ScrollView {
-            VStack(spacing: 20) {
+            VStack(spacing: Theme.lg) {
                 CameraPreview(session: camera.session, detection: camera.detection)
                     .frame(height: 360)
                     .overlay {
                         if !camera.isRunning {
                             ZStack {
-                                Color.black
+                                Theme.cameraBase
                                 if camera.isStarting {
-                                    ProgressView("Kamera hazırlanıyor…").tint(.white)
+                                    ProgressView("Kamera hazırlanıyor…").tint(Theme.cameraInk)
                                 } else {
                                     Label("Kamera kapalı", systemImage: "camera")
                                 }
                             }
-                            .foregroundStyle(.white)
+                            .foregroundStyle(Theme.cameraInk)
                         }
                     }
-                    .clipShape(RoundedRectangle(cornerRadius: 24))
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.radius))
                     .accessibilityLabel("Arka kamera canlı görüntüsü")
 
-                VStack(spacing: 8) {
+                VStack(spacing: Theme.sm) {
                     Text("Canlı dudak görüntüsü")
-                        .font(.subheadline.weight(.semibold))
+                        .font(Theme.label)
                     ZStack {
-                        Color(red: 0.95, green: 0.96, blue: 0.97)
+                        Theme.surface
                         if let image = camera.detection?.lipImage {
                             Image(decorative: image, scale: 1, orientation: .up)
                                 .resizable()
@@ -41,24 +41,24 @@ struct LipReadingView: View {
                                 .accessibilityLabel("Canlı kırpılmış dudak görüntüsü")
                         } else {
                             Text("Dudak görüntüsü yok")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
+                                .font(Theme.caption)
+                                .foregroundStyle(Theme.muted)
                                 .multilineTextAlignment(.center)
-                                .padding(8)
+                                .padding(Theme.sm)
                         }
                     }
                     .frame(width: 96, height: 96)
-                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                    .clipShape(RoundedRectangle(cornerRadius: Theme.radius))
                 }
 
                 Text(camera.detection?.rect == nil ? "Dudak algılanamadı" : "Dudak algılandı")
-                    .font(.headline)
-                    .foregroundStyle(camera.detection?.rect == nil ? Color.secondary : .green)
+                    .font(Theme.heading)
+                    .foregroundStyle(camera.detection?.rect == nil ? Theme.muted : Theme.ink)
 
                 motionPanel
 
                 if let message = camera.message {
-                    Text(message).font(.subheadline).foregroundStyle(.secondary)
+                    Text(message).font(Theme.detail).foregroundStyle(Theme.muted)
                 }
                 if camera.permissionDenied {
                     Button("Ayarları Aç") {
@@ -66,43 +66,41 @@ struct LipReadingView: View {
                     }
                 }
 
-                HStack(spacing: 16) {
+                HStack(spacing: Theme.md) {
                     Button("Kamerayı Başlat", systemImage: "camera.fill") { camera.start() }
                         .disabled(camera.isRunning || camera.isStarting || scenePhase != .active)
                     Button("Durdur", systemImage: "stop.fill") { camera.stop() }
                         .disabled(!camera.isRunning && !camera.isStarting)
                 }
                 .buttonStyle(.borderedProminent)
-                .tint(.red)
+                .tint(Theme.muted)
 
                 Text("Dudak hareketi geometrik olarak ölçülür; konuşma tespiti veya kelime tahmini yapılmaz. Görüntüler kaydedilmez ve hiçbir sunucuya gönderilmez.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .font(Theme.note)
+                    .foregroundStyle(Theme.muted)
             }
-            .padding(24)
+            .padding(Theme.lg)
         }
-        .background(.white)
+        .background(Theme.background)
         .navigationTitle("Lip Reading")
         .navigationBarTitleDisplayMode(.inline)
         .onDisappear { camera.stop() }
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { camera.stop() }
         }
-        .onReceive(NotificationCenter.default.publisher(for: UIApplication.didEnterBackgroundNotification)) { _ in
-            camera.stop()
-        }
+
     }
 
     private var motionPanel: some View {
         let motion = camera.detection?.motion ?? LipMotion()
         let frames = camera.detection?.frames ?? []
         let end = motion.samples.last?.timestamp ?? 0
-        return VStack(alignment: .leading, spacing: 12) {
-            Text("Dudak hareketi analizi").font(.headline)
+        return VStack(alignment: .leading, spacing: Theme.md) {
+            Text("Dudak hareketi analizi").font(Theme.heading)
             Text(motion.samples.isEmpty ? "Ölçüm bekleniyor" :
                  !motion.hasEnoughSamples ? "Ölçüm toplanıyor…" :
                  motion.hasMovement ? "Hareket gözlendi" : "Hareket düşük")
-                .foregroundStyle(motion.hasMovement ? Color.green : .secondary)
+                .foregroundStyle(motion.hasMovement ? Theme.ink : Theme.muted)
             Chart(Array(motion.samples.enumerated()), id: \.offset) { item in
                 LineMark(x: .value("Saniye", item.element.timestamp - end),
                          y: .value("Açıklık oranı", item.element.opening))
@@ -113,32 +111,32 @@ struct LipReadingView: View {
             .chartYAxisLabel("Açıklık / genişlik")
             .frame(height: 150)
             Text("İç dudak açıklığının ağız genişliğine oranı. Hareket göstergesi deneysel bir eşik kullanır; konuşulduğu anlamına gelmez.")
-                .font(.caption).foregroundStyle(.secondary)
-            Text("Geçici tampon: \(frames.count) / 16 kare").font(.subheadline.bold())
+                .font(Theme.caption).foregroundStyle(Theme.muted)
+            Text("Geçici tampon: \(frames.count) / 16 kare").font(Theme.label)
             if let first = frames.first, let last = frames.last {
                 Text(String(format: "Kapsanan süre: %.2f saniye • 96 × 96 piksel", last.timestamp - first.timestamp))
-                    .font(.caption).foregroundStyle(.secondary)
+                    .font(Theme.caption).foregroundStyle(Theme.muted)
             }
             ScrollView(.horizontal) {
-                HStack(spacing: 6) {
+                HStack(spacing: Theme.xs) {
                     ForEach(Array(frames.enumerated()), id: \.offset) { item in
                         Image(decorative: item.element.image, scale: 1)
                             .resizable().frame(width: 48, height: 48)
-                            .clipShape(RoundedRectangle(cornerRadius: 6))
+                            .clipShape(RoundedRectangle(cornerRadius: Theme.radius))
                     }
                 }
             }
             .accessibilityLabel("En eskiden en yeniye geçici dudak kareleri")
             Text("Kareler yalnızca bellekte tutulur; tespit kaybolduğunda veya kamera durduğunda temizlenir.")
-                .font(.caption).foregroundStyle(.secondary)
+                .font(Theme.caption).foregroundStyle(Theme.muted)
         }
-        .padding(16)
-        .background(Color.gray.opacity(0.07), in: RoundedRectangle(cornerRadius: 16))
+        .padding(Theme.md)
+        .background(Theme.surface, in: RoundedRectangle(cornerRadius: Theme.radius))
     }
 
 }
 
-private struct CameraPreview: UIViewRepresentable {
+struct CameraPreview: UIViewRepresentable {
     let session: AVCaptureSession
     let detection: LipDetection?
 
@@ -159,7 +157,7 @@ private struct CameraPreview: UIViewRepresentable {
     }
 }
 
-private final class LipPreviewView: UIView {
+final class LipPreviewView: UIView {
     override class var layerClass: AnyClass { AVCaptureVideoPreviewLayer.self }
     var preview: AVCaptureVideoPreviewLayer { layer as! AVCaptureVideoPreviewLayer }
     var detection: LipDetection?
@@ -167,10 +165,10 @@ private final class LipPreviewView: UIView {
 
     override init(frame: CGRect) {
         super.init(frame: frame)
-        backgroundColor = .black
+        backgroundColor = UIColor(Theme.cameraBase)
         clipsToBounds = true
-        lipOutline.strokeColor = UIColor.systemGreen.cgColor
-        lipOutline.fillColor = UIColor.clear.cgColor
+        lipOutline.strokeColor = UIColor(Theme.cameraInk).cgColor
+        lipOutline.fillColor = nil
         lipOutline.lineWidth = 3
         layer.addSublayer(lipOutline)
     }

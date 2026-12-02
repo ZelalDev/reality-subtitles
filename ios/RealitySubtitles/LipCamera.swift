@@ -20,7 +20,8 @@ final class LipCamera: ObservableObject {
     @Published private(set) var message: String?
     @Published private(set) var detection: LipDetection?
 
-    private let worker = LipCameraWorker()
+    private let worker: LipCameraWorker
+    init(details: Bool = false) { worker = LipCameraWorker(details: details) }
     private var activeID: UUID?
     var session: AVCaptureSession { worker.session }
 
@@ -93,11 +94,8 @@ nonisolated final class LipCameraWorker: NSObject, AVCaptureVideoDataOutputSampl
     private var frameBuffer = LipFrameBuffer()
     private var motion = LipMotion()
 
-    // Future model integration can read a bounded chronological snapshot here.
-    // The completion runs on the camera queue, never on the UI thread.
-    func withBufferedFrames(_ completion: @escaping @Sendable ([LipFrame]) -> Void) {
-        queue.async { [self] in completion(frameBuffer.frames) }
-    }
+    private let details: Bool
+    init(details: Bool) { self.details = details }
 
     func start(id: UUID, receive: @escaping @Sendable (UUID, Event) -> Void) {
         queue.async { [self] in
@@ -187,6 +185,10 @@ nonisolated final class LipCameraWorker: NSObject, AVCaptureVideoDataOutputSampl
                 // Follow the largest visible face when several people are in view.
                 let face = request.results?.max { $0.boundingBox.width * $0.boundingBox.height < $1.boundingBox.width * $1.boundingBox.height }
                 let rect = face.flatMap(Self.lipRect)
+                guard details else {
+                    receive?(runID, .detected(LipDetection(rect: rect, imageSize: size, lipImage: nil)))
+                    return
+                }
                 let crop = rect.flatMap { LipCrop.render(CIImage(cvPixelBuffer: buffer), normalized: $0, context: cropContext) }
                 if let crop {
                     frameBuffer.append(LipFrame(timestamp: timestamp, image: crop))

@@ -1,4 +1,5 @@
 import SwiftUI
+import AVFoundation
 
 struct ContentView: View {
 
@@ -10,16 +11,19 @@ struct ContentView: View {
     @State private var transcription = ""
     @State private var errorMessage: String?
 
-    var body: some View {
-        VStack(spacing: 32) {
-            Text("Duy Beni")
-                .font(.title2.weight(.semibold))
-                .foregroundStyle(.black)
-                .padding(.top, 24)
+    @Environment(\.scenePhase) private var phase
+    @State private var work: Task<Void, Never>?
 
-            VStack(alignment: .leading, spacing: 8) {
+    var body: some View {
+        VStack(spacing: Theme.xl) {
+            Text("Reality Subtitles")
+                .font(Theme.strongTitle)
+                .foregroundStyle(Theme.ink)
+                .padding(.top, Theme.lg)
+
+            VStack(alignment: .leading, spacing: Theme.sm) {
                 Text("Model")
-                    .font(.subheadline.weight(.semibold))
+                    .font(Theme.label)
                 Picker("Model", selection: $selectedModel) {
                     ForEach(WhisperModel.allCases, id: \.self) { model in
                         Text(model.displayName).tag(model)
@@ -29,65 +33,66 @@ struct ContentView: View {
                 .disabled(isTranscribing || recorder.isRecording || recorder.isStarting)
 
                 Text("Seçilen model ilk kullanımda indirilir; internet bağlantısı gerekir.")
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                    .font(Theme.note)
+                    .foregroundStyle(Theme.muted)
             }
 
             ScrollView {
-                VStack(alignment: .leading, spacing: 16) {
+                VStack(alignment: .leading, spacing: Theme.md) {
                     if isTranscribing {
-                        HStack(spacing: 10) {
+                        HStack(spacing: Theme.sm) {
                             ProgressView()
-                                .tint(.gray)
+                                .tint(Theme.muted)
                             Text("Metne dönüştürülüyor...")
-                                .font(.subheadline)
-                                .foregroundStyle(.secondary)
+                                .font(Theme.detail)
+                                .foregroundStyle(Theme.muted)
                         }
                     }
 
-                    if let errorMessage {
+                    if let errorMessage = recorder.message ?? errorMessage {
                         Text(errorMessage)
-                            .font(.body)
-                            .foregroundStyle(.red)
+                            .font(Theme.body)
+                            .foregroundStyle(Theme.ink)
                     }
 
                     if !transcription.isEmpty {
                         Text(transcription)
-                            .font(.title2)
-                            .foregroundStyle(.black)
-                            .lineSpacing(6)
+                            .font(Theme.title)
+                            .foregroundStyle(Theme.ink)
+                            .lineSpacing(Theme.sm)
                             .multilineTextAlignment(.leading)
                             .textSelection(.enabled)
                     }
                     Text("Ses kaydı işlemden sonra silinir.")
-                        .font(.footnote)
-                        .foregroundStyle(.secondary)
+                        .font(Theme.note)
+                        .foregroundStyle(Theme.muted)
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(24)
+                .padding(Theme.lg)
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
             .background(
-                Color(red: 0.95, green: 0.96, blue: 0.97),
-                in: RoundedRectangle(cornerRadius: 24)
+                Theme.surface,
+                in: RoundedRectangle(cornerRadius: Theme.radius)
             )
 
-            VStack(spacing: 12) {
+            VStack(spacing: Theme.md) {
                 Button {
                     if recorder.isRecording {
                         isTranscribing = true
                         transcription = ""
                         errorMessage = nil
-                        recorder.stopRecording()
+                        if let url = recorder.finish() { work = Task { await transcribe(url) } }
+                        else { isTranscribing = false }
                     } else {
-                        recorder.startRecording()
+                        work = Task { if !Task.isCancelled { await recorder.startRecording() } }
                     }
                 } label: {
                     Image(systemName: recorder.isRecording ? "stop.fill" : "mic.fill")
-                        .font(.system(size: 30, weight: .medium))
-                        .foregroundStyle(.white)
+                        .font(Theme.symbol)
+                        .foregroundStyle(Theme.cameraInk)
                         .frame(width: 80, height: 80)
-                        .background(.red, in: Circle())
+                        .background(Theme.cameraBase, in: Circle())
                 }
                 .buttonStyle(.plain)
                 .disabled(isTranscribing || recorder.isStarting)
@@ -96,26 +101,23 @@ struct ContentView: View {
                 .accessibilityValue(recorder.isRecording ? "Kayıt yapılıyor" : "")
 
                 Text(recorder.isRecording ? "Kaydı Durdur" : "Kaydı Başlat")
-                    .font(.subheadline)
-                    .foregroundStyle(.black)
+                    .font(Theme.detail)
+                    .foregroundStyle(Theme.ink)
             }
-            .padding(.bottom, 24)
+            .padding(.bottom, Theme.lg)
         }
-        .padding(.horizontal, 24)
+        .padding(.horizontal, Theme.lg)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(.white)
-        .preferredColorScheme(.light)
-        .onChange(of: recorder.isRecording) { wasRecording, isRecording in
-            // stopRecording publishes false only after closing the temporary audio file.
-            guard wasRecording, !isRecording, isTranscribing else { return }
-
-            Task {
-                guard let url = recorder.recordedFileURL else {
-                    isTranscribing = false
-                    errorMessage = "Kayıt dosyası bulunamadı."
-                    return
-                }
-                await transcribe(url)
+        .background(Theme.background)
+        .onDisappear { work?.cancel(); recorder.cancel() }
+        .onChange(of: phase) { _, phase in
+            if phase == .background { work?.cancel(); recorder.cancel() }
+        }
+        .onReceive(NotificationCenter.default.publisher(for: AVAudioSession.interruptionNotification)) { note in
+            if note.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt == AVAudioSession.InterruptionType.began.rawValue,
+               recorder.isStarting || recorder.isRecording {
+                recorder.cancel()
+                errorMessage = "Ses kaydı kesintiye uğradı."
             }
         }
     }
@@ -123,23 +125,19 @@ struct ContentView: View {
     @MainActor
     private func transcribe(_ url: URL) async {
         defer {
-            do { try recorder.discardRecording(at: url) }
-            catch {
-                errorMessage = [errorMessage, "Ses kaydı silinemedi: \(error.localizedDescription)"]
-                    .compactMap { $0 }.joined(separator: "\n")
-            }
+            recorder.discard(url)
             isTranscribing = false
         }
         transcription = ""
         errorMessage = nil
         do {
+            try Task.checkCancellation()
             transcription = try await transcriber.transcribe(url, model: selectedModel)
             if transcription.isEmpty, errorMessage == nil {
                 errorMessage = "Konuşma algılanamadı. Lütfen tekrar deneyin."
             }
         } catch {
             errorMessage = "Ses metne dönüştürülemedi. Lütfen tekrar deneyin."
-            print("❌ Transkripsiyon hatası: \(String(reflecting: error)); \((error as NSError).userInfo)")
         }
     }
 }
