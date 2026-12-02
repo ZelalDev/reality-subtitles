@@ -1,0 +1,51 @@
+{
+  "events" : [
+    {
+      "committed" : 0,
+      "text" : "",
+      "audioEnd" : 1.2,
+      "at" : 1.2448998750187457
+    },
+    {
+      "text" : "İstanbul vapurusa",
+      "committed" : 0,
+      "at" : 2.4258890416822396,
+      "audioEnd" : 2.2000000000000002
+    },
+    {
+      "at" : 3.4148697500349954,
+      "audioEnd" : 3.2000000000000002,
+      "text" : "İstanbul vapuru saatucu tekrar.",
+      "committed" : 0
+    },
+    {
+      "at" : 4.6485635417047888,
+      "audioEnd" : 4.2000000000000002,
+      "text" : "İstanbul ve Purusa Tüçte Kalkacak\nbu",
+      "committed" : 1
+    },
+    {
+      "at" : 5.7593635416706093,
+      "text" : "İstanbul ve Purusa Tüçte Kalkacak\nLütfen kapıları kapı.",
+      "committed" : 1,
+      "audioEnd" : 5.2000000000000002
+    },
+    {
+      "audioEnd" : 6.2999999999999998,
+      "text" : "İstanbul ve Purusa Tüçte Kalkacak",
+      "committed" : 1,
+      "at" : 7.4284602500265464
+    },
+    {
+      "at" : 8.0233008333598264,
+      "audioEnd" : 7.5999999999999996,
+      "text" : "İstanbul ve Purusa Tüçte Kalkacak\nLütfen kapıları kapatın.",
+      "committed" : 2
+    }
+  ],
+  "speechFileSeconds" : 4.804125,
+  "inputSeconds" : 9.8041250000000009,
+  "decodedSeconds" : 14.81,
+  "text" : "İstanbul ve Purusa Tüçte Kalkacak\nLütfen kapıları kapatın.",
+  "decodeSeconds" : 2.6927275833440945
+}

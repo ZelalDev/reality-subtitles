@@ -1,0 +1,51 @@
+{
+  "text" : "İstanbul ve Purusa.Tekal Kacak, bu defen kapıları kapatın.",
+  "events" : [
+    {
+      "at" : 1.2495255416724831,
+      "audioEnd" : 1.2,
+      "committed" : 0,
+      "text" : ""
+    },
+    {
+      "audioEnd" : 2.2000000000000002,
+      "text" : "İstanbul vapurusa",
+      "committed" : 0,
+      "at" : 2.4436006666510366
+    },
+    {
+      "committed" : 0,
+      "at" : 3.478983833338134,
+      "audioEnd" : 3.2000000000000002,
+      "text" : "İstanbul vapuru saatucu tekrar."
+    },
+    {
+      "at" : 4.5211015833192505,
+      "text" : "İstanbul vapuru saat üçte kalkacak, bu df",
+      "committed" : 0,
+      "audioEnd" : 4.2999999999999998
+    },
+    {
+      "audioEnd" : 5.2999999999999998,
+      "text" : "İstanbul vapuru saat üçte kalacak, lütfen kapıları kaparıyor.",
+      "at" : 5.5926457499735989,
+      "committed" : 0
+    },
+    {
+      "audioEnd" : 6.4000000000000004,
+      "text" : "İstanbul ve Purusa.Tekal Kacak, bu defen kapıları kapatın.",
+      "committed" : 0,
+      "at" : 6.6500305833178572
+    },
+    {
+      "committed" : 1,
+      "audioEnd" : 7.4000000000000004,
+      "text" : "İstanbul ve Purusa.Tekal Kacak, bu defen kapıları kapatın.",
+      "at" : 7.7223042916739359
+    }
+  ],
+  "decodeSeconds" : 1.3213525417377241,
+  "inputSeconds" : 9.8041250000000009,
+  "speechFileSeconds" : 4.804125,
+  "decodedSeconds" : 26.5
+}
