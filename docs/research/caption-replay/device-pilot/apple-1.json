@@ -1,0 +1,179 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 499.63745800000004,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.039637458,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 30720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 137.51837499999996,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.057518375,
+      "text" : "Evet İstanbul"
+    },
+    {
+      "audioEndSample" : 37440,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 211.8164170000001,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.551816417,
+      "text" : "Evet İstanbul WAP"
+    },
+    {
+      "audioEndSample" : 39360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 392.44791700000013,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.852447917,
+      "text" : "Evet İstanbul vapuru"
+    },
+    {
+      "audioEndSample" : 44160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 289.68958300000037,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.049689583,
+      "text" : "Evet İstanbul vapuru saat"
+    },
+    {
+      "audioEndSample" : 49920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 115.61504199999995,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.235615042,
+      "text" : "Evet İstanbul vapuru saat 3:00"
+    },
+    {
+      "audioEndSample" : 53760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 171.01837500000005,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.531018375,
+      "text" : "Evet İstanbul vapuru saat 3:00'te"
+    },
+    {
+      "audioEndSample" : 56640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 190.9022079999998,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.730902208,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalk"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 147.74074999999965,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.22774075,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 134.69879200000003,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.934698792,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak lütfen"
+    },
+    {
+      "audioEndSample" : 82560,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 282.3141250000001,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.442314125,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak lütfen kapı"
+    },
+    {
+      "audioEndSample" : 88320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 115.17854200000066,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.635178542,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak lütfen kapıları"
+    },
+    {
+      "audioEndSample" : 92160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 175.76641700000016,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.935766417,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak lütfen kapıları kapat"
+    },
+    {
+      "audioEndSample" : 99840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 187.31558300000017,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.427315583,
+      "text" : "Evet İstanbul vapuru saat 3:00'te kalkacak lütfen kapıları kapatın"
+    },
+    {
+      "audioEndSample" : 126720,
+      "audioStartSample" : 16320,
+      "estimatedAudioEndLatencyMs" : 121.44745800000045,
+      "eventIndex" : 14,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.041447458,
+      "text" : "İstanbul vapuru saat 3:00'te kalkacak lütfen kapıları kapatın"
+    }
+  ],
+  "inputEndedAtSeconds" : 9.804642333,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 99,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 9.804124999999999,
+    "inputPCMHash" : "c96ddf20a32ce7a800f848a865cdf61d4a300d4f80ef03d66c85ceb8c007e0d6",
+    "inputSampleCount" : 156866,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "AAB0910C-2BB0-4A53-979E-27B3CF7A462B"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "İstanbul vapuru saat 3:00'te kalkacak lütfen kapıları kapatın",
+    "firstNonEmptyFinalSeconds" : 8.041447458,
+    "firstNonEmptyPartialSeconds" : 1.039637458,
+    "firstResultSeconds" : 1.039637458,
+    "partialEventCount" : 14,
+    "rejectedBlockCount" : 0
+  }
+}

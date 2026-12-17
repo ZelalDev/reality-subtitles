@@ -1,0 +1,153 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.245914417,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.991348667,
+      "text" : "[KAPI SESİ]"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.877334792,
+      "text" : "[KAPI SESİ]"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.85258,
+      "text" : "Bu gün İstanbul'da toplataşımı koyamadık."
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.126084333,
+      "text" : "Bu gün İstanbul'da toplataşımı koyamadık."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.1793165,
+      "text" : "Bugün İstanbul'da toplu taşımı koyan Ömer'e çevirme herkesine gittim. Sabah saatlerinde trafik oldu."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.476318208,
+      "text" : "Bugün İstanbul'da toplu taşımı koyan Ömer'e çevirme herkesine gittim. Sabah saatlerinde trafik oldu."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.897517125,
+      "text" : "Bugün İstanbul'da toplu taşımı koyan Ömer'e çevirme herkesine gittim. Sabah saatlerinde trafik oldu."
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.382809042,
+      "text" : "Bugün İstanbul'da toplu taşımı koyan Ömer'e çevirme herkesine gittim. Sabah saatlerinde trafik oldu."
+    },
+    {
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.8952655,
+      "text" : "Bugün İstanbul'da toplu taşımı koyan Ömer'e çevirme herkesine gittim. Sabah saatlerinde trafik oldu."
+    },
+    {
+      "audioEndSample" : 104000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 13172.486542000002,
+      "eventIndex" : 10,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.672486542,
+      "text" : "Bugün İstanbul'da toplu taşımı koyamelen çevirme herkesine gittim."
+    },
+    {
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.672486542,
+      "text" : "Sabah safhimin de trafik oldukça yoğundu. Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra kütüphanede beret yazdık."
+    },
+    {
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 21.198136833,
+      "text" : "Sabah safhimin de trafik oldukça yoğundu. Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra kütüphanede beret yazdık."
+    },
+    {
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 24.553446833,
+      "text" : "Sabah safhimin de trafik oldukça yoğundu. Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra kütüphanede beret yazdık."
+    },
+    {
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 26.614624667,
+      "text" : "Sabah safhimin de trafik oldukça yoğundu. Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra kütüphanede beret yazdık."
+    },
+    {
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 30.775061458,
+      "text" : "Sabah safhimin de trafik oldukça yoğundu. Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra kütüphanede beret yazdık."
+    },
+    {
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 34.556926083,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 30.087314792,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 301,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "boundedDecoderRetries",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 30.086625,
+    "inputPCMHash" : "12422c6a7b5763ed38857ed9739914d28fed38a7f4f258c20121ce6850f41d51",
+    "inputSampleCount" : 481386,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "6952109E-39CD-4892-958F-E273FADF7C8E"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Bugün İstanbul'da toplu taşımı koyamelen çevirme herkesine gittim.",
+    "firstNonEmptyFinalSeconds" : 19.672486542,
+    "firstNonEmptyPartialSeconds" : 3.991348667,
+    "firstResultSeconds" : 3.991348667,
+    "partialEventCount" : 14,
+    "rejectedBlockCount" : 0
+  }
+}

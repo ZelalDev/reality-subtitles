@@ -56,3 +56,47 @@ Visual Lip Reading Dataset in Turkish, 10 kelime/ifade sınıfında toplam 2.335
 5. Çalışan masaüstü temelinden sonra mobil dönüşüm dene; iPhone'da gecikme ve bellek ölçümüyle devam kararını ver.
 
 Bu sıralama araştırma önerisidir. Bu notta deney sonucu veya doğruluk iddiası yoktur.
+
+## MultiVSR Türkçe karşılaştırması
+
+`tools/evaluate_multivsr.py` resmi MultiVSR çıkarımını kullanır. MultiVSR'nin ve bağımlılıklarının kurulu olduğu Python ortamında çalıştırın. Girdi olarak MultiVSR'nin yüz ön işlemesinden geçmiş, 25 fps ve ses kanalı çıkarılmış klipleri kullanın.
+
+Önce resmi bir İngilizce örneği kontrol olarak çalıştırın. Ardından aynı Türkçe kaydın iki farklı ön işleme çıktısını aynı referans metinle karşılaştırın. Manifestteki video yolları manifest dosyasına göre çözülür.
+
+```json
+[
+  {
+    "name": "turkce-otomatik-kirpma",
+    "video": "processed/araba_otomatik.mp4",
+    "reference": "Merhaba bugün yeni bir araba aldım"
+  },
+  {
+    "name": "turkce-manuel-kirpma",
+    "video": "processed/araba_manuel.mp4",
+    "reference": "Merhaba bugün yeni bir araba aldım"
+  }
+]
+```
+
+```sh
+python tools/evaluate_multivsr.py cases.json \
+  --upstream /content/multivsr \
+  --checkpoint /content/drive/MyDrive/RealitySubtitles/checkpoints/model.pth \
+  --encoder /content/drive/MyDrive/RealitySubtitles/checkpoints/feature_extractor.pth \
+  --output results.jsonl
+```
+
+İngilizce kontrol için manifest girdisine `"lang": "en"` ekleyin. Her satır tahmini, kelime hata oranını (WER) ve model yükleme dahil toplam süreyi içerir. Başarısız denemelerin hata çıktıları da kaydedilir. Her yeni çalıştırmada farklı bir çıktı dosyası adı seçin.
+
+### 25 Kasım 2026 deney kaydı
+
+Referans her iki çekimde de “Merhaba bugün yeni bir araba aldım” idi. İngilizce resmi kontrol klibinde depo örneğindeki çıktı yeniden üretildi.
+
+| Türkçe çekim | Girdi aralığı | Kare | Çıktı | WER |
+| --- | --- | ---: | --- | ---: |
+| IMG_4366 | 2–7 sn | 133 | merhabam bu denin bir haram aldi | %83,3 |
+| IMG_4373 | Tam klip | 220 | merhabamam mutlaka merhabam mutlaka merhabam mutlaka merhabam mutlaka merhabam | %150 |
+
+Pencere uzunluğu ve çekim birlikte değişti. Bunların etkisini ayırt etmek için sonraki değerlendirmede her klipte tam pencere ve klibe özel konuşma aralığı ayrı çalıştırılmalı. Zamanlar işlenmiş yüz klibine göre saniye cinsinden manifestte `start` ve `end` alanlarına yazılır. Tam klip için bu alanlar atlanır. Mevcut Colab ayarlarını sabitlemek için komuta `--device cuda --fp16 true --beam-size 5 --max-decode-len 100` eklenir.
+
+Serbest Türkçe cümle performansı için yeni çekimlerin farklı referans cümleler içermesi gerekir. Her pencere değerlendirmesinde aynı model ağırlıkları, ayarlar ve klipler kullanılmalı. Çok klipli karşılaştırmada toplam kelime düzenleme sayısı toplam referans kelime sayısına bölünür.

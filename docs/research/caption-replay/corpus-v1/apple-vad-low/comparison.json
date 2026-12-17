@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "deviceModel": "iPhone15,4",
+  "osVersion": "Version 27.2.1 (Build 24B156)",
+  "closingMethod": "finalizeAndFinishThroughEndOfInput",
+  "physicalRuns": 14,
+  "cases": [
+    {
+      "condition": "clean",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "d009ad0595b484dcca2ea70e7d4d51a4f440986249fc467558e77337a21ec75e",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          16000
+        ],
+        [
+          83200,
+          147200
+        ]
+      ],
+      "matchedAnalyzerFormat": false,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Evet güreşçi arkadaşları dolunay'a saygılarını sundular",
+          "finalWords": 7,
+          "firstResultSeconds": 1.050052291,
+          "firstFinalSeconds": 7.147119791,
+          "partialCount": 13,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 187.11979099999976,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 4,
+          "referenceWords": 7,
+          "charErrors": 5,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": true,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "Güreşçi arkadaşları dolunay'a saygılarını sundular",
+          "finalWords": 6,
+          "firstResultSeconds": 2.541819042,
+          "firstFinalSeconds": 5.949404125,
+          "partialCount": 11,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 909.404125,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 3,
+          "referenceWords": 7,
+          "charErrors": 1,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 80000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          },
+          "unannotatedSource": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 67200
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "quiet",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "ff82b2929fd8763212b178ffe0da16b86760bf1ac58f4c65973ee74634c27563",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          16000
+        ],
+        [
+          83200,
+          147200
+        ]
+      ],
+      "matchedAnalyzerFormat": false,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Evet güreşçi arkadaşları da dolunay'a saygılarını sundular",
+          "finalWords": 8,
+          "firstResultSeconds": 0.962369084,
+          "firstFinalSeconds": 6.843627,
+          "partialCount": 13,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 123.62699999999992,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 3,
+          "referenceWords": 7,
+          "charErrors": 6,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": true,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "Güreşçi arkadaşları dolunay'a saygılarını sundular",
+          "finalWords": 6,
+          "firstResultSeconds": 2.522265542,
+          "firstFinalSeconds": 5.92331025,
+          "partialCount": 12,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 883.3102500000001,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 3,
+          "referenceWords": 7,
+          "charErrors": 1,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 80000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          },
+          "unannotatedSource": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 67200
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-media-060",
+      "inputPCMHash": "2fd8e75c615a8cff66c9b1a363a23578107b968e23a27cf0278f4951e3fc49db",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          16000
+        ],
+        [
+          156800,
+          220800
+        ]
+      ],
+      "matchedAnalyzerFormat": false,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Gidebiliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndürme",
+          "finalWords": 20,
+          "firstResultSeconds": 2.37175575,
+          "firstFinalSeconds": 11.456422167,
+          "partialCount": 25,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 176.42216700000012,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 3,
+          "referenceWords": 20,
+          "charErrors": 15,
+          "referenceChars": 110,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "Gidebiliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndürme",
+          "finalWords": 20,
+          "firstResultSeconds": 2.542153833,
+          "firstFinalSeconds": 10.756212333,
+          "partialCount": 25,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 916.2123330000007,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 3,
+          "referenceWords": 20,
+          "charErrors": 15,
+          "referenceChars": 110,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 80000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          },
+          "unannotatedSource": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 140800
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "immediate",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "1b8eb763df2604924dadbffdacbf704fb4e3746997b657fa70e424abd6a07066",
+      "knownNonSpeechRanges": [
+        [
+          62552,
+          126552
+        ]
+      ],
+      "matchedAnalyzerFormat": false,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Güreşçi arkadaşları da Luna'ya saygılarını sundular",
+          "finalWords": 7,
+          "firstResultSeconds": 1.3251752909999999,
+          "firstFinalSeconds": 5.636870416,
+          "partialCount": 11,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 116.87041600000026,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "Güreşçi arkadaşları da Luna'ya saygılarını sundular",
+          "finalWords": 7,
+          "firstResultSeconds": 1.333942166,
+          "firstFinalSeconds": 5.231072958,
+          "partialCount": 15,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 911.0729580000001,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 64000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          },
+          "unannotatedSource": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 62552
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "66e2ec571e5d57d7920fd2cfd8d79ef3403304b54cad11ce65a1cb533ea9b7ed",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          16000
+        ],
+        [
+          83200,
+          147200
+        ]
+      ],
+      "matchedAnalyzerFormat": true,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Evet güreşçi arkadaşları da Luna'ya saygılarını sundular",
+          "finalWords": 8,
+          "firstResultSeconds": 0.909859084,
+          "firstFinalSeconds": 6.832163709,
+          "partialCount": 13,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 112.16370899999984,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 1,
+          "referenceWords": 7,
+          "charErrors": 4,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": true,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "Güreşli arkadaşları da Luna'ya saygılarını sundular",
+          "finalWords": 7,
+          "firstResultSeconds": 2.820311958,
+          "firstFinalSeconds": 5.935054333,
+          "partialCount": 11,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 895.054333,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "wordErrors": 1,
+          "referenceWords": 7,
+          "charErrors": 1,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            8000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 80000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          },
+          "unannotatedSource": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 67200
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "silenceOnly",
+      "sourceClipID": null,
+      "inputPCMHash": "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          48000
+        ]
+      ],
+      "matchedAnalyzerFormat": true,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "Evet",
+          "finalWords": 1,
+          "firstResultSeconds": 0.917317584,
+          "firstFinalSeconds": 2.839008125,
+          "partialCount": 1,
+          "finalCount": 1,
+          "finalLatencyMedianMs": 199.00812499999975,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "",
+          "finalWords": 0,
+          "firstResultSeconds": null,
+          "firstFinalSeconds": null,
+          "partialCount": 0,
+          "finalCount": 0,
+          "finalLatencyMedianMs": null,
+          "finalLatencyValid": 0,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 48000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "noiseOnly",
+      "sourceClipID": null,
+      "inputPCMHash": "1fc8774c8d0b44c75f9a75f93b414e9118cd135ac1f13de348a252c82381a65d",
+      "knownNonSpeechRanges": [
+        [
+          0,
+          48000
+        ]
+      ],
+      "matchedAnalyzerFormat": true,
+      "runs": {
+        "baseline": {
+          "finalTranscript": "",
+          "finalWords": 0,
+          "firstResultSeconds": null,
+          "firstFinalSeconds": null,
+          "partialCount": 0,
+          "finalCount": 0,
+          "finalLatencyMedianMs": null,
+          "finalLatencyValid": 0,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ]
+        },
+        "detector": {
+          "finalTranscript": "",
+          "finalWords": 0,
+          "firstResultSeconds": null,
+          "firstFinalSeconds": null,
+          "partialCount": 0,
+          "finalCount": 0,
+          "finalLatencyMedianMs": null,
+          "finalLatencyValid": 0,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 1,
+          "thermalEnd": 1,
+          "analyzerFormat": [
+            16000,
+            1
+          ],
+          "vadEventCount": 0,
+          "knownNonSpeech": {
+            "samples": {
+              "speechOnly": 0,
+              "nonSpeechOnly": 0,
+              "conflicting": 0,
+              "unreported": 48000
+            },
+            "invalidRangeEvents": 0,
+            "outsideInputEvents": 0
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "One run per condition; repeated development recordings, no holdout.",
+    "Only digital padding and negative controls have non-speech labels; unannotated source coverage is not recall.",
+    "Unreported detector time is unknown, and conflicting decisions are reported separately."
+  ]
+}

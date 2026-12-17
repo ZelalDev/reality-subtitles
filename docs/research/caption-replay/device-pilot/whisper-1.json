@@ -1,0 +1,89 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.280243625,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.12295,
+      "text" : "İstanbul ve Puruza"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.76869225,
+      "text" : "İstanbul ve Puruza"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.8909713329999995,
+      "text" : "İstanbul ve Puru saat üçte kalkacak. Lütfen."
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.934024208,
+      "text" : "İstanbul ve Puru saat üçte kalkacak. Lütfen kapıları kapatın."
+    },
+    {
+      "audioEndSample" : 88000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 1440.8671670000003,
+      "eventIndex" : 5,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.940867167,
+      "text" : "İstanbul ve Puru saat üçte kalkacak. Lütfen kapıları kapatın."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.940867167,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.801385833,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 9.804674792,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 99,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 9.804124999999999,
+    "inputPCMHash" : "c96ddf20a32ce7a800f848a865cdf61d4a300d4f80ef03d66c85ceb8c007e0d6",
+    "inputSampleCount" : 156866,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "A96A704D-57AB-494C-A8F2-FB86BA228173"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "İstanbul ve Puru saat üçte kalkacak. Lütfen kapıları kapatın.",
+    "firstNonEmptyFinalSeconds" : 6.940867167,
+    "firstNonEmptyPartialSeconds" : 3.12295,
+    "firstResultSeconds" : 3.12295,
+    "partialEventCount" : 4,
+    "rejectedBlockCount" : 0
+  }
+}

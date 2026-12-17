@@ -1,0 +1,162 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.6718062919999999,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.048808542,
+      "text" : "Dönü, soğuk"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.68675725,
+      "text" : "Dönü, soğuk"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.7189289169999995,
+      "text" : "O anı sosyal medya hesabında gösterdi."
+    },
+    {
+      "audioEndSample" : 72000,
+      "audioStartSample" : 14400,
+      "estimatedAudioEndLatencyMs" : 2482.7947080000004,
+      "eventIndex" : 4,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.982794708,
+      "text" : "O anı sosyal medya hesabında gösterdi."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.982794708,
+      "text" : "Salgının ciddiyetini korudu."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.681397125,
+      "text" : "Salgının ciddiyetini korudu."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.779859833,
+      "text" : "Salgının ciddiyetini korudu."
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.775823875,
+      "text" : "Salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olunduğunu söyledi ama virüsün maskesi..."
+    },
+    {
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.8538155,
+      "text" : "Salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olunduğunu söyledi ama virüsün maskesi hala düşmedik."
+    },
+    {
+      "audioEndSample" : 157120,
+      "audioStartSample" : 72000,
+      "estimatedAudioEndLatencyMs" : 4240.216792,
+      "eventIndex" : 10,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.060216792,
+      "text" : "Salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olunduğunu söyledi ama"
+    },
+    {
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.060216792,
+      "text" : "virüsün maskesi hala düşmedi diyerek uyarılır."
+    },
+    {
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.82469325,
+      "text" : "virüsün maskesi hala düşmedi diyerek uyarılır."
+    },
+    {
+      "audioEndSample" : 224640,
+      "audioStartSample" : 157120,
+      "estimatedAudioEndLatencyMs" : 1755.750667000001,
+      "eventIndex" : 13,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.795750667,
+      "text" : "virüsün maskesi hala düşmedi diyerek uyarılarında sürdürdü."
+    },
+    {
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.795750667,
+      "text" : ""
+    },
+    {
+      "audioEndSample" : 256640,
+      "audioStartSample" : 224640,
+      "estimatedAudioEndLatencyMs" : 701.3338329999997,
+      "eventIndex" : 15,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.741333833,
+      "text" : "Çünkü yeni vakit sayıyor."
+    },
+    {
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.741333833,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 19.702306167,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 197,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 19.7,
+    "inputPCMHash" : "f4ba5603f7a6364654e9f7ac7a0dd4a5f8b2a1f13e4262eff0f4e9540593ffe1",
+    "inputSampleCount" : 315200,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "062CD683-0C73-4587-84CE-DC8FE0E85F6C"
+  },
+  "summary" : {
+    "finalEventCount" : 4,
+    "finalizedTranscript" : "O anı sosyal medya hesabında gösterdi. Salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olunduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarında sürdürdü. Çünkü yeni vakit sayıyor.",
+    "firstNonEmptyFinalSeconds" : 6.982794708,
+    "firstNonEmptyPartialSeconds" : 4.048808542,
+    "firstResultSeconds" : 4.048808542,
+    "partialEventCount" : 10,
+    "rejectedBlockCount" : 0
+  }
+}

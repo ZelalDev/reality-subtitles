@@ -1,0 +1,630 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 52070,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 173.55795900000004,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.427932959,
+      "text" : "Ör"
+    },
+    {
+      "audioEndSample" : 56870,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 169.93654200000032,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.724311542,
+      "text" : "Örneğin"
+    },
+    {
+      "audioEndSample" : 63590,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 168.1554169999995,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.142530417,
+      "text" : "Örneğin kuz"
+    },
+    {
+      "audioEndSample" : 68390,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 147.00887500000005,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.421383875,
+      "text" : "Örneğin kuzey"
+    },
+    {
+      "audioEndSample" : 73190,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 347.58245899999986,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.921957459,
+      "text" : "Örneğin kuzey Carol"
+    },
+    {
+      "audioEndSample" : 79910,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 118.59566700000013,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.112970667,
+      "text" : "Örneğin kuzey Caroline'ı"
+    },
+    {
+      "audioEndSample" : 80870,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 278.3410420000001,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.332716042,
+      "text" : "Örneğin kuzey Caroline'ı'daki"
+    },
+    {
+      "audioEndSample" : 83750,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 101.6922090000003,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.336067209,
+      "text" : "Örneğin kuzey Carolina'daki"
+    },
+    {
+      "audioEndSample" : 94310,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 291.15020899999956,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.185525209,
+      "text" : "Örneğin kuzey Carolina'daki Bit"
+    },
+    {
+      "audioEndSample" : 99110,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 152.5175000000001,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.3468925,
+      "text" : "Örneğin kuzey Carolina'daki Bit okul"
+    },
+    {
+      "audioEndSample" : 106790,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 202.54170899999923,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.876916709,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan"
+    },
+    {
+      "audioEndSample" : 109670,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 199.4899170000002,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.053864917,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğren"
+    },
+    {
+      "audioEndSample" : 113510,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 272.8923339999998,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.367267334,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenc"
+    },
+    {
+      "audioEndSample" : 118310,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 122.27108399999942,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.516646084,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler"
+    },
+    {
+      "audioEndSample" : 121190,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 189.6465000000003,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.7640215,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her"
+    },
+    {
+      "audioEndSample" : 125990,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 164.83270899999968,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.039207709,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl"
+    },
+    {
+      "audioEndSample" : 127910,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 233.6891249999997,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.228064125,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl ey"
+    },
+    {
+      "audioEndSample" : 133670,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 175.23004200000082,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.529605042,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet"
+    },
+    {
+      "audioEndSample" : 137510,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 143.9228340000014,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.738297834,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet baş"
+    },
+    {
+      "audioEndSample" : 140390,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 152.7781250000011,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.927153125,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet Başken"
+    },
+    {
+      "audioEndSample" : 144230,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 211.0877500000008,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.22546275,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkent"
+    },
+    {
+      "audioEndSample" : 149030,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 108.4696669999996,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.422844667,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine"
+    },
+    {
+      "audioEndSample" : 158630,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 206.3070000000007,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.120682,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları"
+    },
+    {
+      "audioEndSample" : 167270,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 185.29666699999936,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.639671667,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları geziler"
+    },
+    {
+      "audioEndSample" : 168230,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 138.25120899999988,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.652626209,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle"
+    },
+    {
+      "audioEndSample" : 172070,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 177.4035420000004,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.931778542,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili"
+    },
+    {
+      "audioEndSample" : 183590,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 162.32662500000038,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.636701625,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir"
+    },
+    {
+      "audioEndSample" : 187430,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 121.74391699999987,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.836118917,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web"
+    },
+    {
+      "audioEndSample" : 195110,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 140.8586249999999,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.335233625,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi"
+    },
+    {
+      "audioEndSample" : 198950,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 101.72212500000022,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.536097125,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tas"
+    },
+    {
+      "audioEndSample" : 206630,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 129.7823339999997,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.044157334,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar"
+    },
+    {
+      "audioEndSample" : 216230,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 219.9338340000008,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.734308834,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her"
+    },
+    {
+      "audioEndSample" : 221990,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 173.11533400000025,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.047490334,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl"
+    },
+    {
+      "audioEndSample" : 229670,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 184.089792,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.538464792,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web"
+    },
+    {
+      "audioEndSample" : 237350,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 96.82662500000028,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.931201625,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi"
+    },
+    {
+      "audioEndSample" : 244070,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 175.97054199999997,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.430345542,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden"
+    },
+    {
+      "audioEndSample" : 247910,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 240.279417,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.734654417,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzen"
+    },
+    {
+      "audioEndSample" : 248870,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 185.53970900000039,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.739914709,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlen"
+    },
+    {
+      "audioEndSample" : 256550,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 82.84237499999847,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.117217375,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir"
+    },
+    {
+      "audioEndSample" : 258470,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 286.8170419999991,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.441192042,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir an"
+    },
+    {
+      "audioEndSample" : 260390,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 175.10966700000097,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.449484667,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak"
+    },
+    {
+      "audioEndSample" : 268070,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 180.24575000000098,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.93462075,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski"
+    },
+    {
+      "audioEndSample" : 269990,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 252.35699999999994,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.126732,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eskisür"
+    },
+    {
+      "audioEndSample" : 271910,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 154.6933339999974,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.149068334,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürüm"
+    },
+    {
+      "audioEndSample" : 275750,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 108.40087500000095,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.342775875,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler"
+    },
+    {
+      "audioEndSample" : 279590,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 163.90537500000235,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.638280375,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir"
+    },
+    {
+      "audioEndSample" : 283430,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 124.48012499999805,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.838855125,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not"
+    },
+    {
+      "audioEndSample" : 287270,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 180.9197090000012,
+      "eventIndex" : 47,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.135294709,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not def"
+    },
+    {
+      "audioEndSample" : 291110,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 142.34145900000073,
+      "eventIndex" : 48,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.336716459,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri"
+    },
+    {
+      "audioEndSample" : 294950,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 101.2478750000021,
+      "eventIndex" : 49,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.535622875,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak"
+    },
+    {
+      "audioEndSample" : 302630,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 118.79220899999865,
+      "eventIndex" : 50,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.033167209,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullan"
+    },
+    {
+      "audioEndSample" : 310310,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 137.8062920000005,
+      "eventIndex" : 51,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.532181292,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak"
+    },
+    {
+      "audioEndSample" : 314150,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 99.38645900000154,
+      "eventIndex" : 52,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.733761459,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere"
+    },
+    {
+      "audioEndSample" : 321830,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 129.68599999999952,
+      "eventIndex" : 53,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.244061,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çev"
+    },
+    {
+      "audioEndSample" : 323750,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 297.276458999999,
+      "eventIndex" : 54,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.531651459,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim"
+    },
+    {
+      "audioEndSample" : 325670,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 189.05887500000063,
+      "eventIndex" : 55,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.543433875,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi"
+    },
+    {
+      "audioEndSample" : 329510,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 141.57316700000067,
+      "eventIndex" : 56,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.735948167,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi olarak"
+    },
+    {
+      "audioEndSample" : 333350,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 104.6964999999993,
+      "eventIndex" : 57,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.9390715,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tut"
+    },
+    {
+      "audioEndSample" : 341030,
+      "audioStartSample" : 14630,
+      "estimatedAudioEndLatencyMs" : 120.9869170000033,
+      "eventIndex" : 58,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 21.435361917,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur"
+    },
+    {
+      "audioEndSample" : 360230,
+      "audioStartSample" : 40550,
+      "estimatedAudioEndLatencyMs" : 286.9600420000005,
+      "eventIndex" : 59,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 22.801335042,
+      "text" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur"
+    }
+  ],
+  "inputEndedAtSeconds" : 27.201466375,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 272,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "onsetGate-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 27.2,
+    "inputPCMHash" : "0acd61571c171e55381b1a97987fc8156370ec04d7176c5a2cd7c125c2c10861",
+    "inputSampleCount" : 435200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "5D0919FF-3187-4750-B1AB-F0192AA1A6FA"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Örneğin kuzey Carolina'daki Bit okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur",
+    "firstNonEmptyFinalSeconds" : 22.801335042,
+    "firstNonEmptyPartialSeconds" : 3.427932959,
+    "firstResultSeconds" : 3.427932959,
+    "partialEventCount" : 59,
+    "rejectedBlockCount" : 0
+  }
+}

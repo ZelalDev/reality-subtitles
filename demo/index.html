@@ -63,42 +63,39 @@
       window.SpeechRecognition ||
       window.webkitSpeechRecognition;
 
-    const recognition = new SpeechRecognition();
+    if (!SpeechRecognition) {
+      startButton.disabled = true;
+      subtitle.textContent = "This browser does not support speech recognition.";
+    } else {
+      const recognition = new SpeechRecognition();
+      recognition.continuous = true;
+      recognition.interimResults = true;
+      recognition.lang = "tr-TR";
 
-    recognition.continuous = true;
-
-    recognition.interimResults = true;
-
-    recognition.lang = "tr-TR";
-
-
-    recognition.onresult = (event) => {
-
-      let text = "";
-
-      for (
-        let i = event.resultIndex;
-        i < event.results.length;
-        i++
-      ) {
-
-        text += event.results[i][0].transcript;
-
-      }
-
-      subtitle.innerText = text;
-
-    };
-
-
-    startButton.addEventListener("click", () => {
-
-      recognition.start();
-
-      subtitle.innerText = "Listening... 🎤";
-
-    });
-
+      recognition.onend = () => { startButton.disabled = false; };
+      recognition.onerror = (event) => {
+        subtitle.textContent = event.error === "not-allowed"
+          ? "Allow microphone access to start listening."
+          : "Speech recognition stopped. Please try again.";
+      };
+      recognition.onresult = (event) => {
+        let text = "";
+        for (let i = event.resultIndex; i < event.results.length; i++) {
+          text += event.results[i][0].transcript;
+        }
+        subtitle.textContent = text;
+      };
+      startButton.addEventListener("click", () => {
+        startButton.disabled = true;
+        try {
+          recognition.start();
+          subtitle.textContent = "Listening... 🎤";
+        } catch {
+          startButton.disabled = false;
+          subtitle.textContent = "Could not start listening. Please try again.";
+        }
+      });
+    }
   </script>
 
 </body>

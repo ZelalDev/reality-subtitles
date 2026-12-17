@@ -1,0 +1,142 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.2522545,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.97212925,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.984777084,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.322380625,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.703224334,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.68389525,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.637924334000001,
+      "text" : "(Bakıyor)"
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.3943845,
+      "text" : "Örneğin, Kuzelik Karolay'ın da benit okulundan öğrenciler her yıl Eyalet Başkanıltı'ne yaptıkları gezinlikle."
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.012660625,
+      "text" : "Örneğin, Kuzelik Karolay'ın da benit okulundan öğrenciler her yıl Eyalet Başkanıltı'ne yaptıkları gezinlikle."
+    },
+    {
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.751454667,
+      "text" : "Örneğin, Kuzelik Karolay'ın da benit okulundan öğrenciler her yıl Eyalet Başkanıltı'ne yaptıkları gezinlikle."
+    },
+    {
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.875694459,
+      "text" : "Örneğin, Kuzelik Karolay'ın da benit okulundan öğrenciler her yıl Eyalet Başkanıltı'ne yaptıkları gezinlikle."
+    },
+    {
+      "audioEndSample" : 200000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 14632.980959,
+      "eventIndex" : 11,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 27.132980959,
+      "text" : "Orneyin, Kuzelik Karolay'ınadaki Bennett okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlarlar."
+    },
+    {
+      "audioEndSample" : 328000,
+      "audioStartSample" : 200000,
+      "estimatedAudioEndLatencyMs" : 6632.980959000001,
+      "eventIndex" : 12,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 27.132980959,
+      "text" : "Her yıl web sitesi yeniden düzenlenir. Ancak eski sürünler bir not defteri olarak kullanılmak üzere çevrimiçi olarak tutulur."
+    },
+    {
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 27.132980959,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 28.043976292,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 27.205115917,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 272,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 27.2,
+    "inputPCMHash" : "0acd61571c171e55381b1a97987fc8156370ec04d7176c5a2cd7c125c2c10861",
+    "inputSampleCount" : 435200,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "C1B3A96E-F1ED-4824-8416-05F0BA49E37F"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Orneyin, Kuzelik Karolay'ınadaki Bennett okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlarlar. Her yıl web sitesi yeniden düzenlenir. Ancak eski sürünler bir not defteri olarak kullanılmak üzere çevrimiçi olarak tutulur.",
+    "firstNonEmptyFinalSeconds" : 27.132980959,
+    "firstNonEmptyPartialSeconds" : 2.97212925,
+    "firstResultSeconds" : 2.97212925,
+    "partialEventCount" : 10,
+    "rejectedBlockCount" : 0
+  }
+}

@@ -22,3 +22,12 @@ venv/
 DerivedData/
 xcuserdata/
 *.xcuserstate
+
+# Private local replay recordings
+/ios/RealitySubtitlesTests/speech-long.*
+/ios/RealitySubtitlesTests/speech-noisy.*
+
+# Private microphone evaluation (never commit audio, references or results)
+/ios/RealitySubtitlesTests/PrivateAcoustic/
+/private-acoustic-results/
+/ios/RealitySubtitlesTests/PrivateAcousticImport/

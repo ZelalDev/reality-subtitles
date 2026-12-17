@@ -1,0 +1,289 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 377.191375,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.917191375,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 36480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 231.879916,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.511879916,
+      "text" : "Evet gideriz"
+    },
+    {
+      "audioEndSample" : 40320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 351.78425000000016,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.87178425,
+      "text" : "Evet gideriz o yüzden"
+    },
+    {
+      "audioEndSample" : 45120,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 256.46341600000034,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.076463416,
+      "text" : "Evet gideriz o yüzden de"
+    },
+    {
+      "audioEndSample" : 50880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 378.247,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.558247,
+      "text" : "Evet gideriz o yüzden de hani"
+    },
+    {
+      "audioEndSample" : 61440,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 190.61454100000043,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.030614541,
+      "text" : "Evet gideriz o yüzden de hani herhangi"
+    },
+    {
+      "audioEndSample" : 63360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 252.25350000000014,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.2122535,
+      "text" : "Evet biliriz o yüzden de hani herhangi"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 141.37924999999996,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.22137925,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir"
+    },
+    {
+      "audioEndSample" : 72960,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 168.88850000000045,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.7288885,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 135.38125000000002,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.93538125,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka es"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 185.67525000000006,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.22567525,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri"
+    },
+    {
+      "audioEndSample" : 92160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 165.22316600000053,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.925223166,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami"
+    },
+    {
+      "audioEndSample" : 95040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 188.36633299999937,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.128366333,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak"
+    },
+    {
+      "audioEndSample" : 99840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 189.6963749999996,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.429696375,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak olarak"
+    },
+    {
+      "audioEndSample" : 104640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 286.5630829999999,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.826563083,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya"
+    },
+    {
+      "audioEndSample" : 107520,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 125.81862499999997,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.845818625,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin"
+    },
+    {
+      "audioEndSample" : 111360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 191.52504100000021,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.151525041,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman"
+    },
+    {
+      "audioEndSample" : 115200,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 137.94316599999945,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.337943166,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok"
+    },
+    {
+      "audioEndSample" : 119040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 195.39516599999996,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.635395166,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha"
+    },
+    {
+      "audioEndSample" : 126720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 113.45183300000095,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.033451833,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi"
+    },
+    {
+      "audioEndSample" : 130560,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 173.5565000000001,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.3335565,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir"
+    },
+    {
+      "audioEndSample" : 138240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 213.4298749999992,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.853429875,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir aç"
+    },
+    {
+      "audioEndSample" : 144000,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 222.69470800000056,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.222694708,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla"
+    },
+    {
+      "audioEndSample" : 146880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 367.6935409999995,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.547693541,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndür"
+    },
+    {
+      "audioEndSample" : 149760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 211.6071660000003,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.571607166,
+      "text" : "Evet biliriz o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndürme"
+    },
+    {
+      "audioEndSample" : 180480,
+      "audioStartSample" : 24000,
+      "estimatedAudioEndLatencyMs" : 211.54395800000003,
+      "eventIndex" : 25,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.491543958,
+      "text" : "Evet o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndürme"
+    }
+  ],
+  "inputEndedAtSeconds" : 13.801375166,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 138,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 13.8,
+    "inputPCMHash" : "934c750635e4cec23ab91861a8f13bd672adb1e7ad3159005d264753befc50ef",
+    "inputSampleCount" : 220800,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "62DFF2C6-1798-4D77-9DF2-BD5B4FEE7815"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Evet o yüzden de hani herhangi bir başka eseri cami olarak kullanmaya calistigin zaman çok daha ciddi bir açıyla döndürme",
+    "firstNonEmptyFinalSeconds" : 11.491543958,
+    "firstNonEmptyPartialSeconds" : 0.917191375,
+    "firstResultSeconds" : 0.917191375,
+    "partialEventCount" : 25,
+    "rejectedBlockCount" : 0
+  }
+}

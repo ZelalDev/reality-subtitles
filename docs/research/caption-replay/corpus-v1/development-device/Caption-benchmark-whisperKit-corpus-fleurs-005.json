@@ -1,0 +1,76 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.568599625,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.164855125,
+      "text" : "Güreşçi Arkadaşlar"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.978569708,
+      "text" : "Güreşçi Arkadaşlar"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.061821666,
+      "text" : "Güreşçi Arkadaşlar"
+    },
+    {
+      "audioEndSample" : 75200,
+      "audioStartSample" : 11200,
+      "estimatedAudioEndLatencyMs" : 1035.503833,
+      "eventIndex" : 4,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.735503833,
+      "text" : "Güreşçi arkadaşları da Lunaya saygılarını sundular."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.735503833,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 9.201131,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 92,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 9.2,
+    "inputPCMHash" : "d009ad0595b484dcca2ea70e7d4d51a4f440986249fc467558e77337a21ec75e",
+    "inputSampleCount" : 147200,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "0E44F397-6AE4-4D40-B937-50FDE37186C0"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Güreşçi arkadaşları da Lunaya saygılarını sundular.",
+    "firstNonEmptyFinalSeconds" : 5.735503833,
+    "firstNonEmptyPartialSeconds" : 3.164855125,
+    "firstResultSeconds" : 3.164855125,
+    "partialEventCount" : 3,
+    "rejectedBlockCount" : 0
+  }
+}

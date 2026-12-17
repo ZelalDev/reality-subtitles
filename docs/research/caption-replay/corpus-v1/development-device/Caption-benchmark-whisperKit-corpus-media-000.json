@@ -1,0 +1,117 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.6519032089999999,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.188764625,
+      "text" : "Bakıstılamalarına..."
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.466376459,
+      "text" : "Bakıstılamalarına..."
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.021918125,
+      "text" : "Bakıstılamalarına..."
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.759816917,
+      "text" : "Bakıstılamalarına..."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.594522042,
+      "text" : "Bakıstılamalarına..."
+    },
+    {
+      "audioEndSample" : 88320,
+      "audioStartSample" : 14400,
+      "estimatedAudioEndLatencyMs" : 13800.090084000001,
+      "eventIndex" : 6,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.320090084,
+      "text" : "Kıslamalarına geri mi dönsek deniliyor? Şimdi ekonomik tedbirler,"
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.320090084,
+      "text" : "bunu hani biz neleri geride bıraktık 11 Mart'ta 1. Vaka açıklandıktan sonra neleri yaşadık biz? Kepenkler indi, dükkânlar kapandı işte günde"
+    },
+    {
+      "audioEndSample" : 182400,
+      "audioStartSample" : 88320,
+      "estimatedAudioEndLatencyMs" : 13768.829334000002,
+      "eventIndex" : 8,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 25.168829334,
+      "text" : "Bunu hani biz neleri geride bıraktık 11 Mart'ta 1. Vaka açıklandıktan sonra neleri yaşadık biz?"
+    },
+    {
+      "audioEndSample" : 243200,
+      "audioStartSample" : 182400,
+      "estimatedAudioEndLatencyMs" : 9968.829334000002,
+      "eventIndex" : 9,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 25.168829334,
+      "text" : "Kepenkler indi, dükkânlar kapandı işte günlük..."
+    },
+    {
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 25.168829334,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 19.505247584,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 195,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 19.5,
+    "inputPCMHash" : "1f2e96c137c4ec4c2dc6545c280f41cf9ea6135fc1cc74b49d3f5b223557295e",
+    "inputSampleCount" : 312000,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "AA680488-DEDE-47A3-8FF1-21B10DC205E7"
+  },
+  "summary" : {
+    "finalEventCount" : 3,
+    "finalizedTranscript" : "Kıslamalarına geri mi dönsek deniliyor? Şimdi ekonomik tedbirler, Bunu hani biz neleri geride bıraktık 11 Mart'ta 1. Vaka açıklandıktan sonra neleri yaşadık biz? Kepenkler indi, dükkânlar kapandı işte günlük...",
+    "firstNonEmptyFinalSeconds" : 19.320090084,
+    "firstNonEmptyPartialSeconds" : 3.188764625,
+    "firstResultSeconds" : 3.188764625,
+    "partialEventCount" : 6,
+    "rejectedBlockCount" : 0
+  }
+}

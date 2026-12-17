@@ -1,0 +1,144 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.282971541,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.605222541,
+      "text" : "(Korna sesi)"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.6992523330000004,
+      "text" : "(Korna sesi)"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.144916791,
+      "text" : "Bu gün İstanbul'da toplu taşımı kullanıyor."
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.84710825,
+      "text" : "Bu gün İstanbul'da toplu taşımı kullanıyor."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.620900666,
+      "text" : "Bu gün İstanbul'da toplu taşımı kullanıyor."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.006780166,
+      "text" : "Bu gün İstanbul'da toplu taşımı kullanıyor."
+    },
+    {
+      "audioEndSample" : 115520,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 20925.517458000002,
+      "eventIndex" : 7,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 28.145517458,
+      "text" : "Bu gün İstanbul'da toplu taşımı kullanarak şehir merkezine gitsin."
+    },
+    {
+      "audioEndSample" : 168320,
+      "audioStartSample" : 115520,
+      "estimatedAudioEndLatencyMs" : 17625.517458000002,
+      "eventIndex" : 8,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 28.145517458,
+      "text" : "Sabah saatlerinde trafik oldukça yoğundu."
+    },
+    {
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 28.145517458,
+      "text" : "Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım gelistirmeye üzerine çalıştım. Akşam eve dönerken, ertesii gün yapacak."
+    },
+    {
+      "audioEndSample" : 248320,
+      "audioStartSample" : 168320,
+      "estimatedAudioEndLatencyMs" : 15793.920125,
+      "eventIndex" : 10,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.313920125,
+      "text" : "Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk."
+    },
+    {
+      "audioEndSample" : 328320,
+      "audioStartSample" : 248320,
+      "estimatedAudioEndLatencyMs" : 10793.920125,
+      "eventIndex" : 11,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.313920125,
+      "text" : "Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım."
+    },
+    {
+      "audioEndSample" : 408320,
+      "audioStartSample" : 328320,
+      "estimatedAudioEndLatencyMs" : 5793.920125,
+      "eventIndex" : 12,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.313920125,
+      "text" : "Akşam eve dönerken ertesi günü yapacağım işleri planladım."
+    },
+    {
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.313920125,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 30.08775475,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 301,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "adaptiveCadence",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 30.086625,
+    "inputPCMHash" : "2f3a1ba22a2f443186972cd57302fb190acff48f683225a90562a13481be98bc",
+    "inputSampleCount" : 481386,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "4DAB9CCE-288C-473A-8EAC-4A47111755C7"
+  },
+  "summary" : {
+    "finalEventCount" : 5,
+    "finalizedTranscript" : "Bu gün İstanbul'da toplu taşımı kullanarak şehir merkezine gitsin. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım. Akşam eve dönerken ertesi günü yapacağım işleri planladım.",
+    "firstNonEmptyFinalSeconds" : 28.145517458,
+    "firstNonEmptyPartialSeconds" : 3.605222541,
+    "firstResultSeconds" : 3.605222541,
+    "partialEventCount" : 7,
+    "rejectedBlockCount" : 0
+  }
+}

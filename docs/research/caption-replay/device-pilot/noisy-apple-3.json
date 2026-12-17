@@ -1,0 +1,609 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 471.18850000000003,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.0111885,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 42240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 198.98950000000016,
+      "eventIndex" : 1,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.8389895000000003,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 54720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 341.600084,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.761600084,
+      "text" : " bugün"
+    },
+    {
+      "audioEndSample" : 63360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 285.25179200000036,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.245251792,
+      "text" : " bugün İstanbul"
+    },
+    {
+      "audioEndSample" : 72960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 158.5745420000002,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.718574542,
+      "text" : " bugün İstanbul'da"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 151.22483399999976,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.951224834,
+      "text" : " bugün İstanbul'da toplu"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 206.00433400000017,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.246004334,
+      "text" : " bugün İstanbul'da toplu taş"
+    },
+    {
+      "audioEndSample" : 84480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 167.7851669999999,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.447785167,
+      "text" : " bugün İstanbul'da toplu taşıma"
+    },
+    {
+      "audioEndSample" : 88320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 111.3845840000005,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.631384584,
+      "text" : " bugün İstanbul'da toplu taşıma kullan"
+    },
+    {
+      "audioEndSample" : 96000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 128.4764589999998,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.128476459,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak"
+    },
+    {
+      "audioEndSample" : 96960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 409.638417,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.469638417,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir"
+    },
+    {
+      "audioEndSample" : 107520,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 113.4335420000001,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.833433542,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkez"
+    },
+    {
+      "audioEndSample" : 115200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 125.83741699999962,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.325837417,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim"
+    },
+    {
+      "audioEndSample" : 134400,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 127.7121250000004,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.527712125,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah"
+    },
+    {
+      "audioEndSample" : 138240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 208.75858399999993,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.848758584,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saat"
+    },
+    {
+      "audioEndSample" : 147840,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 288.0379590000004,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.528037959,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde"
+    },
+    {
+      "audioEndSample" : 149760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 184.7626670000011,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.544762667,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik"
+    },
+    {
+      "audioEndSample" : 157440,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 201.14129200000087,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.041141292,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik ol"
+    },
+    {
+      "audioEndSample" : 159360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 267.4160839999988,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.227416084,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik olduk"
+    },
+    {
+      "audioEndSample" : 161280,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 159.17849999999945,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.2391785,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça"
+    },
+    {
+      "audioEndSample" : 165120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 118.25533400000054,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.438255334,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğun"
+    },
+    {
+      "audioEndSample" : 172800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 139.37720899999917,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.939377209,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu"
+    },
+    {
+      "audioEndSample" : 184320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 143.99445899999995,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.663994459,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir"
+    },
+    {
+      "audioEndSample" : 188160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 178.9397499999996,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.93893975,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kaf"
+    },
+    {
+      "audioEndSample" : 195840,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 201.59508399999913,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.441595084,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede otur"
+    },
+    {
+      "audioEndSample" : 199680,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 163.4494999999987,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.6434495,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup"
+    },
+    {
+      "audioEndSample" : 209280,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 259.4507499999992,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.33945075,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaş"
+    },
+    {
+      "audioEndSample" : 215040,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 193.3391670000013,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.633339167,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla"
+    },
+    {
+      "audioEndSample" : 226560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 176.39999999999924,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.3364,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite"
+    },
+    {
+      "audioEndSample" : 240000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 309.6742500000005,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.30967425,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında"
+    },
+    {
+      "audioEndSample" : 251520,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 352.6208339999979,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.072620834,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuş"
+    },
+    {
+      "audioEndSample" : 252480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 316.86758400000235,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.096867584,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk"
+    },
+    {
+      "audioEndSample" : 268800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 154.6042089999986,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.954604209,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha"
+    },
+    {
+      "audioEndSample" : 272640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 207.31050000000195,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.2473105,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra"
+    },
+    {
+      "audioEndSample" : 284160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 185.75483399999726,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.945754834,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye"
+    },
+    {
+      "audioEndSample" : 291840,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 207.7050000000007,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.447705,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz"
+    },
+    {
+      "audioEndSample" : 294720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 237.69854199999685,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.657698542,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yaz"
+    },
+    {
+      "audioEndSample" : 301440,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 295.31812500000143,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.135318125,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım"
+    },
+    {
+      "audioEndSample" : 303360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 192.5610839999976,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.152561084,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliş"
+    },
+    {
+      "audioEndSample" : 307200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 158.56858400000107,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.358568584,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştir"
+    },
+    {
+      "audioEndSample" : 310080,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 293.07387500000107,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.673073875,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye"
+    },
+    {
+      "audioEndSample" : 314880,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 194.28812499999992,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.874288125,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi"
+    },
+    {
+      "audioEndSample" : 316800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 285.8557089999998,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.085855709,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi"
+    },
+    {
+      "audioEndSample" : 322560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 209.7757499999986,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.36977575,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi çalış"
+    },
+    {
+      "audioEndSample" : 330240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 195.31258399999984,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.835312584,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi çalıştım"
+    },
+    {
+      "audioEndSample" : 349440,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 225.32245900000092,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 22.065322459,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi çalıştım çalıştım akşam eve"
+    },
+    {
+      "audioEndSample" : 353280,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 157.28525000000104,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 22.23728525,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve"
+    },
+    {
+      "audioEndSample" : 357120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 125.67629200000141,
+      "eventIndex" : 47,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 22.445676292,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve döner"
+    },
+    {
+      "audioEndSample" : 364800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 135.96870900000013,
+      "eventIndex" : 48,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 22.935968709,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken"
+    },
+    {
+      "audioEndSample" : 368640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 212.7393340000019,
+      "eventIndex" : 49,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.252739334,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi"
+    },
+    {
+      "audioEndSample" : 372480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 171.14774999999938,
+      "eventIndex" : 50,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.45114775,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün"
+    },
+    {
+      "audioEndSample" : 379200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 245.7515000000008,
+      "eventIndex" : 51,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.9457515,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yat"
+    },
+    {
+      "audioEndSample" : 384000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 136.27820900000032,
+      "eventIndex" : 52,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 24.136278209,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı"
+    },
+    {
+      "audioEndSample" : 387840,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 212.77770900000093,
+      "eventIndex" : 53,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 24.452777709,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı iş"
+    },
+    {
+      "audioEndSample" : 391680,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 164.49754199999944,
+      "eventIndex" : 54,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 24.644497542,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı işleri"
+    },
+    {
+      "audioEndSample" : 395520,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 135.06637500000096,
+      "eventIndex" : 55,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 24.855066375,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı işleri filan"
+    },
+    {
+      "audioEndSample" : 403200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 139.1319590000002,
+      "eventIndex" : 56,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 25.339131959,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projeleri hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeyin dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı işleri planladım"
+    },
+    {
+      "audioEndSample" : 418560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 318.8918749999985,
+      "eventIndex" : 57,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 26.478891875,
+      "text" : " bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projenin hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı işleri planladım"
+    }
+  ],
+  "inputEndedAtSeconds" : 30.088009834,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 301,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 30.086625,
+    "inputPCMHash" : "12422c6a7b5763ed38857ed9739914d28fed38a7f4f258c20121ce6850f41d51",
+    "inputSampleCount" : 481386,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "E9C22949-C26E-4068-BD50-B3AD77E797A1"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Evet bugün İstanbul'da toplu taşıma kullanarak şehir merkezine gittim sabah saatinde trafik oldukça yoğundu bir kafede oturup arkadaşlarımla üniversite projenin hakkında konuştuk daha sonra kütüphaneye gideceğiz yazılım geliştirmeye dedi mi çalıştım akşam eve dönerken ertesi gün yatacağı işleri planladım",
+    "firstNonEmptyFinalSeconds" : 2.8389895000000003,
+    "firstNonEmptyPartialSeconds" : 1.0111885,
+    "firstResultSeconds" : 1.0111885,
+    "partialEventCount" : 56,
+    "rejectedBlockCount" : 0
+  }
+}

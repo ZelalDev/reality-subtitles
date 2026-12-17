@@ -1,0 +1,160 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 38400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 128.00616700000012,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.528006167,
+      "text" : "Gür"
+    },
+    {
+      "audioEndSample" : 41280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 247.85758300000003,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.827857583,
+      "text" : "Güreş"
+    },
+    {
+      "audioEndSample" : 44160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 289.8077080000001,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.049807708,
+      "text" : "Güreşçi"
+    },
+    {
+      "audioEndSample" : 51840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 291.2495419999996,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.531249542,
+      "text" : "Güreşçi arkadaş"
+    },
+    {
+      "audioEndSample" : 53760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 179.41145800000012,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.539411458,
+      "text" : "Güreşçi arkadaşları"
+    },
+    {
+      "audioEndSample" : 60480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 269.32412500000027,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.049324125,
+      "text" : "Güreşçi arkadaşları dolunay"
+    },
+    {
+      "audioEndSample" : 62400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 344.09020800000036,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.244090208,
+      "text" : "Güreşçi arkadaşları dolunay'a"
+    },
+    {
+      "audioEndSample" : 64320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 237.11354200000034,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.257113542,
+      "text" : "Güreşçi arkadaşları dolunay'a saygı"
+    },
+    {
+      "audioEndSample" : 72000,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 225.0968330000003,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.725096833,
+      "text" : "Güreşçi arkadaşları dolunay'a saygılarını"
+    },
+    {
+      "audioEndSample" : 74880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 264.7762920000005,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.944776292,
+      "text" : "Güreşçi arkadaşları dolunay'a saygılarını sun"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 152.46899999999997,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.952469,
+      "text" : "Güreşçi arkadaşları dolunay'a saygılarını sundu"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 197.48837499999982,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.237488375,
+      "text" : "Güreşçi arkadaşları dolunay'a saygılarını sundular"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 27360,
+      "estimatedAudioEndLatencyMs" : 885.0719170000003,
+      "eventIndex" : 12,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.925071917,
+      "text" : "Güreşçi arkadaşları dolunay'a saygılarını sundular"
+    }
+  ],
+  "inputEndedAtSeconds" : 9.201293458,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 92,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "appleSpeechDetector-fixed-medium-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 9.2,
+    "inputPCMHash" : "ff82b2929fd8763212b178ffe0da16b86760bf1ac58f4c65973ee74634c27563",
+    "inputSampleCount" : 147200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "3F81CFEF-C812-436E-861D-F3A20294AF14"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Güreşçi arkadaşları dolunay'a saygılarını sundular",
+    "firstNonEmptyFinalSeconds" : 5.925071917,
+    "firstNonEmptyPartialSeconds" : 2.528006167,
+    "firstResultSeconds" : 2.528006167,
+    "partialEventCount" : 12,
+    "rejectedBlockCount" : 0
+  }
+}

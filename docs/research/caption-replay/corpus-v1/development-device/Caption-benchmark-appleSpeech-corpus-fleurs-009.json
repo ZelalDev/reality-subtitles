@@ -1,0 +1,669 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 376.32062499999995,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.916320625,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 42240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 193.99262499999992,
+      "eventIndex" : 1,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.833992625,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 57600,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 123.21954199999973,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.723219542,
+      "text" : " örneğin"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 167.1549169999995,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.247154917,
+      "text" : " örneğin Kuzey"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 174.15929199999968,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.9741592919999995,
+      "text" : " örneğin Kuzey Carolina"
+    },
+    {
+      "audioEndSample" : 77760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 367.80004199999985,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.227800042,
+      "text" : " örneğin Kuzey Caroline'ı"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 207.24795799999995,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.247247958,
+      "text" : " örneğin Kuzey Caroline'ı'daki"
+    },
+    {
+      "audioEndSample" : 84480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 139.9144579999998,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.419914458,
+      "text" : " örneğin Kuzey Karolina'daki"
+    },
+    {
+      "audioEndSample" : 97920,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 334.5987499999996,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.45459875,
+      "text" : " örneğin Kuzey Karolina'daki ben"
+    },
+    {
+      "audioEndSample" : 98880,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 277.8891250000006,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.457889125,
+      "text" : " örneğin Kuzey Karolina'daki ben okul"
+    },
+    {
+      "audioEndSample" : 102720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 243.93925000000038,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.66393925,
+      "text" : " örneğin Kuzey Karolina'daki ben okulun"
+    },
+    {
+      "audioEndSample" : 108480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 392.2458749999995,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.172245875,
+      "text" : " örneğin Kuzey Karolina'daki ben okulundan"
+    },
+    {
+      "audioEndSample" : 111360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 233.86087500000042,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.193860875,
+      "text" : " örneğin Kuzey Karolina'daki Best okulundan"
+    },
+    {
+      "audioEndSample" : 112320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 312.5019170000005,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.332501917,
+      "text" : " örneğin Kuzey Karolina'daki Best okulundan öğrenc"
+    },
+    {
+      "audioEndSample" : 115200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 164.52720799999997,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.364527208,
+      "text" : " örneğin Kuzey Karolina'daki Best okulundan öğrenciler"
+    },
+    {
+      "audioEndSample" : 117120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 304.8721249999993,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.624872125,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler"
+    },
+    {
+      "audioEndSample" : 120000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 387.0717920000004,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.887071792,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her"
+    },
+    {
+      "audioEndSample" : 122880,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 216.7622920000003,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.896762292,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl"
+    },
+    {
+      "audioEndSample" : 129600,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 235.8922500000009,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.33589225,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl ey"
+    },
+    {
+      "audioEndSample" : 130560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 181.01383299999975,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.341013833,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyal"
+    },
+    {
+      "audioEndSample" : 134400,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 123.87779200000004,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.523877792,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet"
+    },
+    {
+      "audioEndSample" : 138240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 198.45579199999895,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.838455792,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet baş"
+    },
+    {
+      "audioEndSample" : 140160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 263.9316669999996,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.023931667,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet Başken"
+    },
+    {
+      "audioEndSample" : 144000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 225.31754200000086,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.225317542,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkent"
+    },
+    {
+      "audioEndSample" : 149760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 163.1405000000008,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.5231405,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine"
+    },
+    {
+      "audioEndSample" : 160320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 203.730375000001,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.223730375,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları"
+    },
+    {
+      "audioEndSample" : 164160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 165.71337500000107,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.425713375,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gez"
+    },
+    {
+      "audioEndSample" : 167040,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 286.77216700000054,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.726772167,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları geziler"
+    },
+    {
+      "audioEndSample" : 168960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 184.14962499999987,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.744149625,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle"
+    },
+    {
+      "audioEndSample" : 172800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 134.02879199999873,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.934028792,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili"
+    },
+    {
+      "audioEndSample" : 184320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 114.17225000000109,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.63417225,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir"
+    },
+    {
+      "audioEndSample" : 188160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 154.43137499999972,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.914431375,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web"
+    },
+    {
+      "audioEndSample" : 193920,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 317.47941700000126,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.437479417,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi"
+    },
+    {
+      "audioEndSample" : 199680,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 172.47745799999947,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.652477458,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi sat"
+    },
+    {
+      "audioEndSample" : 211200,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 106.53250000000014,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.3065325,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar"
+    },
+    {
+      "audioEndSample" : 218880,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 178.07970800000027,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.858079708,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi tasarlar her yıl"
+    },
+    {
+      "audioEndSample" : 222720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 110.87587499999962,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.030875875,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl"
+    },
+    {
+      "audioEndSample" : 230400,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 140.00154200000026,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.540001542,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web"
+    },
+    {
+      "audioEndSample" : 238080,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 153.0561249999991,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.033056125,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi"
+    },
+    {
+      "audioEndSample" : 241920,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 114.40783300000135,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.234407833,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden"
+    },
+    {
+      "audioEndSample" : 245760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 177.44354200000066,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.537443542,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzen"
+    },
+    {
+      "audioEndSample" : 249600,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 134.37870799999985,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.734378708,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlen"
+    },
+    {
+      "audioEndSample" : 253440,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 207.99187500000116,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.047991875,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir"
+    },
+    {
+      "audioEndSample" : 258240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 289.44291699999883,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.429442917,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir an"
+    },
+    {
+      "audioEndSample" : 261120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 120.69062499999816,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.440690625,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak"
+    },
+    {
+      "audioEndSample" : 264960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 176.1319580000027,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.736131958,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski"
+    },
+    {
+      "audioEndSample" : 272640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 207.19620799999916,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.247196208,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski sürüm"
+    },
+    {
+      "audioEndSample" : 276480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 168.35387499999754,
+      "eventIndex" : 47,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.448353875,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler"
+    },
+    {
+      "audioEndSample" : 284160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 179.0063749999966,
+      "eventIndex" : 48,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.939006374999998,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir"
+    },
+    {
+      "audioEndSample" : 284160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 185.50149999999732,
+      "eventIndex" : 49,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.9455015,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski sürümler bir not"
+    },
+    {
+      "audioEndSample" : 284160,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 189.4851669999973,
+      "eventIndex" : 50,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.949485167,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not"
+    },
+    {
+      "audioEndSample" : 287040,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 206.29412499999944,
+      "eventIndex" : 51,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.146294125,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not def"
+    },
+    {
+      "audioEndSample" : 288000,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 153.9511669999989,
+      "eventIndex" : 52,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.153951167,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri"
+    },
+    {
+      "audioEndSample" : 295680,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 153.4571249999992,
+      "eventIndex" : 53,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.633457125,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak"
+    },
+    {
+      "audioEndSample" : 303360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 172.64216699999935,
+      "eventIndex" : 54,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.132642167,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullan"
+    },
+    {
+      "audioEndSample" : 311040,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 192.38799999999756,
+      "eventIndex" : 55,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.632388,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak"
+    },
+    {
+      "audioEndSample" : 311040,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 198.7094169999999,
+      "eventIndex" : 56,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.638709417,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere"
+    },
+    {
+      "audioEndSample" : 322560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 185.91441699999933,
+      "eventIndex" : 57,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.345914417,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çev"
+    },
+    {
+      "audioEndSample" : 322560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 190.62716699999882,
+      "eventIndex" : 58,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.350627167,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim"
+    },
+    {
+      "audioEndSample" : 326400,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 139.60987500000144,
+      "eventIndex" : 59,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.539609875,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi"
+    },
+    {
+      "audioEndSample" : 330240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 196.10462500000025,
+      "eventIndex" : 60,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.836104625,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi olarak"
+    },
+    {
+      "audioEndSample" : 333120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 215.7907080000001,
+      "eventIndex" : 61,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 21.035790708,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi olarak olarak"
+    },
+    {
+      "audioEndSample" : 341760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 174.61000000000126,
+      "eventIndex" : 62,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 21.53461,
+      "text" : " örneğin Kuzey Karolina'daki manner okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur"
+    },
+    {
+      "audioEndSample" : 360960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 581.6822500000001,
+      "eventIndex" : 63,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.14168225,
+      "text" : " örneğin Kuzey Karolina'daki Man okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur"
+    }
+  ],
+  "inputEndedAtSeconds" : 27.201401792,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 272,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 27.2,
+    "inputPCMHash" : "0acd61571c171e55381b1a97987fc8156370ec04d7176c5a2cd7c125c2c10861",
+    "inputSampleCount" : 435200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "F5AEE31C-596A-4482-909A-943B73B0951C"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Evet örneğin Kuzey Karolina'daki Man okulundan öğrenciler her yıl eyalet başkentine yaptıkları gezilerle ilgili bir web sitesi satarlar her yıl web sitesi yeniden düzenlenir ancak eski ürünler bir not defteri olarak kullanılmak üzere Çevrim içi olarak tutulur",
+    "firstNonEmptyFinalSeconds" : 2.833992625,
+    "firstNonEmptyPartialSeconds" : 0.916320625,
+    "firstResultSeconds" : 0.916320625,
+    "partialEventCount" : 62,
+    "rejectedBlockCount" : 0
+  }
+}

@@ -1,0 +1,529 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 375.21324999999996,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.91521325,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 39360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 433.74900000000014,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.893749,
+      "text" : "Evet o"
+    },
+    {
+      "audioEndSample" : 42240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 282.39608299999963,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.9223960829999998,
+      "text" : "Evet o an"
+    },
+    {
+      "audioEndSample" : 43200,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 339.80429099999964,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.039804291,
+      "text" : "Evet o anı"
+    },
+    {
+      "audioEndSample" : 51840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 316.408375,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.556408375,
+      "text" : "Evet o anı sos"
+    },
+    {
+      "audioEndSample" : 54720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 303.11929100000026,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.723119291,
+      "text" : "Evet o anı sosyal"
+    },
+    {
+      "audioEndSample" : 56640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 210.25425000000018,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.7502542500000002,
+      "text" : "Evet o anı sosyalmed"
+    },
+    {
+      "audioEndSample" : 61440,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 212.98558300000002,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.052985583,
+      "text" : "Evet o anı sosyal medya"
+    },
+    {
+      "audioEndSample" : 64320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 207.02762500000028,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.227027625,
+      "text" : "Evet o anı sosyal medya hesab"
+    },
+    {
+      "audioEndSample" : 72960,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 165.27295800000007,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.725272958,
+      "text" : "Evet o anı sosyal medya hesabında"
+    },
+    {
+      "audioEndSample" : 74880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 248.2131660000002,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.928213166,
+      "text" : "Evet o anı sosyal medya hesabında göster"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 206.31487500000034,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.246314875,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi"
+    },
+    {
+      "audioEndSample" : 84480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 159.86799999999945,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.439868,
+      "text" : "Evet o anı sosyal medya hesabında gösterdisal"
+    },
+    {
+      "audioEndSample" : 92160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 172.79512500000038,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.932795125,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının"
+    },
+    {
+      "audioEndSample" : 99840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 198.1797909999994,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.438179791,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyet"
+    },
+    {
+      "audioEndSample" : 103680,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 154.14045799999965,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.634140458,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini"
+    },
+    {
+      "audioEndSample" : 105600,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 246.1372500000003,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.84613725,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini kor"
+    },
+    {
+      "audioEndSample" : 107520,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 129.16112500000042,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.849161125,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koru"
+    },
+    {
+      "audioEndSample" : 110400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 242.11691599999963,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.142116916,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğu"
+    },
+    {
+      "audioEndSample" : 115200,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 126.37854100000024,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.326378541,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu"
+    },
+    {
+      "audioEndSample" : 119040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 194.4163329999995,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.634416333,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri"
+    },
+    {
+      "audioEndSample" : 122880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 154.04716599999978,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.8340471659999995,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım"
+    },
+    {
+      "audioEndSample" : 124800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 230.55279100000004,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.030552791,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım at"
+    },
+    {
+      "audioEndSample" : 131520,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 311.19562499999984,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.531195625,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar"
+    },
+    {
+      "audioEndSample" : 137280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 264.01404099999934,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.844014041,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güç"
+    },
+    {
+      "audioEndSample" : 142080,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 146.31141599999964,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.026311416,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü"
+    },
+    {
+      "audioEndSample" : 144960,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 181.11929099999992,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.241119291,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olun"
+    },
+    {
+      "audioEndSample" : 153600,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 122.9180000000003,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.722918,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü"
+    },
+    {
+      "audioEndSample" : 157440,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 194.76799999999983,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.034768,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olun"
+    },
+    {
+      "audioEndSample" : 161280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 159.7845410000005,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.239784541,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olun söyledi ama"
+    },
+    {
+      "audioEndSample" : 165120,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 106.45066599999886,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.426450666,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama"
+    },
+    {
+      "audioEndSample" : 169920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 306.67145800000026,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.926671458,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama vir"
+    },
+    {
+      "audioEndSample" : 172800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 163.04995799999844,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.963049958,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün"
+    },
+    {
+      "audioEndSample" : 177600,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 326.20499999999987,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.426205,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün mas"
+    },
+    {
+      "audioEndSample" : 180480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 156.65216600000065,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.436652166,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün mask"
+    },
+    {
+      "audioEndSample" : 184320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 111.52633300000048,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.631526333,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi"
+    },
+    {
+      "audioEndSample" : 188160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 179.2287909999999,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.939228791,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala"
+    },
+    {
+      "audioEndSample" : 194880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 261.36999999999944,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.44137,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düş"
+    },
+    {
+      "audioEndSample" : 199680,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 148.28358299999957,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.628283583,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi"
+    },
+    {
+      "audioEndSample" : 202560,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 189.43720799999932,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.849437208,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diy"
+    },
+    {
+      "audioEndSample" : 207360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 154.46820799999904,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.114468208,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek"
+    },
+    {
+      "audioEndSample" : 215040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 202.41225000000009,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.64241225,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerekuy"
+    },
+    {
+      "audioEndSample" : 215040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 206.96291600000018,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.646962916,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarı"
+    },
+    {
+      "audioEndSample" : 221760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 185.92225000000084,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.04592225,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da"
+    },
+    {
+      "audioEndSample" : 224640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 291.08316599999995,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.331083165999999,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da da sür"
+    },
+    {
+      "audioEndSample" : 228480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 248.4337080000003,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.528433708,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdür"
+    },
+    {
+      "audioEndSample" : 234240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 189.7334579999992,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.829733458,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdürdü"
+    },
+    {
+      "audioEndSample" : 238080,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 156.83008299999912,
+      "eventIndex" : 47,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.036830083,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdürdü çünkü"
+    },
+    {
+      "audioEndSample" : 241920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 115.24441600000124,
+      "eventIndex" : 48,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.235244416,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdürdü çünkü yeni"
+    },
+    {
+      "audioEndSample" : 268800,
+      "audioStartSample" : 26400,
+      "estimatedAudioEndLatencyMs" : 185.5846250000006,
+      "eventIndex" : 49,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.985584625,
+      "text" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdürdü çünkü yeni"
+    }
+  ],
+  "inputEndedAtSeconds" : 19.701336666,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 197,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 19.7,
+    "inputPCMHash" : "f4ba5603f7a6364654e9f7ac7a0dd4a5f8b2a1f13e4262eff0f4e9540593ffe1",
+    "inputSampleCount" : 315200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "3CE6A9C4-31BF-46EC-B780-08E45C44AFD7"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Evet o anı sosyal medya hesabında gösterdi salgının ciddiyetini koruduğunu geri adım atmayacak kadar güçlü olduğunu söyledi ama virüsün maskesi hala düşmedi diyerek uyarılarını da sürdürdü çünkü yeni",
+    "firstNonEmptyFinalSeconds" : 16.985584625,
+    "firstNonEmptyPartialSeconds" : 0.91521325,
+    "firstResultSeconds" : 0.91521325,
+    "partialEventCount" : 49,
+    "rejectedBlockCount" : 0
+  }
+}

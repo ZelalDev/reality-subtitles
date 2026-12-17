@@ -1,0 +1,773 @@
+{
+  "schemaVersion": 1,
+  "partition": "development",
+  "environment": "physicalDevice",
+  "deviceModel": "iPhone15,4",
+  "osVersion": "Version 27.2.1 (Build 24B156)",
+  "expectedClips": 6,
+  "observedRuns": 12,
+  "expectedRuns": 12,
+  "missing": [],
+  "pairedClips": 6,
+  "validPairs": 6,
+  "rejectedPairs": [],
+  "engineConfigurations": {
+    "appleSpeech": [
+      null,
+      "finalizeAndFinishThroughEndOfInput",
+      null
+    ],
+    "whisperKit": [
+      "openai_whisper-small",
+      "lastEligibleSnapshotThenFinishWindow",
+      "segmentAgreement"
+    ]
+  },
+  "engines": {
+    "appleSpeech": {
+      "runs": 6,
+      "wer_micro": 0.2112676056338028,
+      "cer_micro": 0.08848484848484849,
+      "reference_words": 142,
+      "reference_chars": 825,
+      "first_result_seconds": {
+        "median": 0.9165565205,
+        "available": 6,
+        "total": 6
+      },
+      "first_final_seconds": {
+        "median": 9.315699396,
+        "available": 6,
+        "total": 6
+      },
+      "per_clip_final_latency_median_ms": {
+        "median": 200.5408645000003,
+        "available": 6,
+        "total": 6
+      },
+      "final_latency_valid": 8,
+      "final_latency_missing": 0,
+      "final_latency_anomalies": 0,
+      "empty_finals": 0,
+      "first_result_before_nominal_speech_runs": 6,
+      "leading_padding_final_events": 0,
+      "first_speech_overlapping_result_seconds": {
+        "median": 2.6936200835,
+        "available": 6,
+        "total": 6
+      },
+      "speech_overlapping_final_latency_median_ms": {
+        "median": 200.5408645000003,
+        "available": 6,
+        "total": 6
+      },
+      "speech_overlapping_final_latency_valid": 8,
+      "testProcessResources": {
+        "sidecars": 6,
+        "cpuSecondsMedian": 1.0354245,
+        "cpuAvailable": 6,
+        "processLifetimePeakRSSBytesMax": 88129536,
+        "rssAvailable": 6
+      }
+    },
+    "whisperKit": {
+      "runs": 6,
+      "wer_micro": 0.21830985915492956,
+      "cer_micro": 0.0703030303030303,
+      "reference_words": 142,
+      "reference_chars": 825,
+      "first_result_seconds": {
+        "median": 3.108292625,
+        "available": 6,
+        "total": 6
+      },
+      "first_final_seconds": {
+        "median": 12.261399937499998,
+        "available": 6,
+        "total": 6
+      },
+      "per_clip_final_latency_median_ms": {
+        "median": 4768.0437395,
+        "available": 6,
+        "total": 6
+      },
+      "final_latency_valid": 13,
+      "final_latency_missing": 0,
+      "final_latency_anomalies": 0,
+      "empty_finals": 0,
+      "first_result_before_nominal_speech_runs": 0,
+      "leading_padding_final_events": 0,
+      "first_speech_overlapping_result_seconds": {
+        "median": 12.261399937499998,
+        "available": 6,
+        "total": 6
+      },
+      "speech_overlapping_final_latency_median_ms": {
+        "median": 4768.0437395,
+        "available": 6,
+        "total": 6
+      },
+      "speech_overlapping_final_latency_valid": 13,
+      "testProcessResources": {
+        "sidecars": 6,
+        "cpuSecondsMedian": 5.726058000000002,
+        "cpuAvailable": 6,
+        "processLifetimePeakRSSBytesMax": 404717568,
+        "rssAvailable": 6
+      }
+    }
+  },
+  "bySource": {
+    "fleurs": {
+      "appleSpeech": {
+        "runs": 3,
+        "wer_micro": 0.2786885245901639,
+        "cer_micro": 0.07954545454545454,
+        "reference_words": 61,
+        "reference_chars": 352,
+        "first_result_seconds": {
+          "median": 0.916320625,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 2.833992625,
+          "available": 3,
+          "total": 3
+        },
+        "per_clip_final_latency_median_ms": {
+          "median": 189.5377710000006,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_valid": 5,
+        "final_latency_missing": 0,
+        "final_latency_anomalies": 0,
+        "empty_finals": 0,
+        "first_result_before_nominal_speech_runs": 3,
+        "leading_padding_final_events": 0,
+        "first_speech_overlapping_result_seconds": {
+          "median": 2.83233725,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_median_ms": {
+          "median": 189.5377710000006,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_valid": 5
+      },
+      "whisperKit": {
+        "runs": 3,
+        "wer_micro": 0.3114754098360656,
+        "cer_micro": 0.06818181818181818,
+        "reference_words": 61,
+        "reference_chars": 352,
+        "first_result_seconds": {
+          "median": 3.051730125,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 10.9138095,
+          "available": 3,
+          "total": 3
+        },
+        "per_clip_final_latency_median_ms": {
+          "median": 4827.097104,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_valid": 5,
+        "final_latency_missing": 0,
+        "final_latency_anomalies": 0,
+        "empty_finals": 0,
+        "first_result_before_nominal_speech_runs": 0,
+        "leading_padding_final_events": 0,
+        "first_speech_overlapping_result_seconds": {
+          "median": 10.9138095,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_median_ms": {
+          "median": 4827.097104,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_valid": 5
+      }
+    },
+    "media": {
+      "appleSpeech": {
+        "runs": 3,
+        "wer_micro": 0.16049382716049382,
+        "cer_micro": 0.09513742071881606,
+        "reference_words": 81,
+        "reference_chars": 473,
+        "first_result_seconds": {
+          "median": 0.916792416,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 16.985584625,
+          "available": 3,
+          "total": 3
+        },
+        "per_clip_final_latency_median_ms": {
+          "median": 211.54395800000003,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_valid": 3,
+        "final_latency_missing": 0,
+        "final_latency_anomalies": 0,
+        "empty_finals": 0,
+        "first_result_before_nominal_speech_runs": 3,
+        "leading_padding_final_events": 0,
+        "first_speech_overlapping_result_seconds": {
+          "median": 2.5283328750000003,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_median_ms": {
+          "median": 211.54395800000003,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_valid": 3
+      },
+      "whisperKit": {
+        "runs": 3,
+        "wer_micro": 0.14814814814814814,
+        "cer_micro": 0.07188160676532769,
+        "reference_words": 81,
+        "reference_chars": 473,
+        "first_result_seconds": {
+          "median": 3.188764625,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 13.608990375,
+          "available": 3,
+          "total": 3
+        },
+        "per_clip_final_latency_median_ms": {
+          "median": 4708.990374999999,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_valid": 8,
+        "final_latency_missing": 0,
+        "final_latency_anomalies": 0,
+        "empty_finals": 0,
+        "first_result_before_nominal_speech_runs": 0,
+        "leading_padding_final_events": 0,
+        "first_speech_overlapping_result_seconds": {
+          "median": 13.608990375,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_median_ms": {
+          "median": 4708.990374999999,
+          "available": 3,
+          "total": 3
+        },
+        "speech_overlapping_final_latency_valid": 8
+      }
+    }
+  },
+  "clips": [
+    {
+      "clip": "corpus-fleurs-005",
+      "source": "fleurs",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "556E4E31-C2DF-4E6C-ADAD-5F5A6AECD6E0",
+          "engine": "appleSpeech",
+          "wer": 0.5714285714285714,
+          "cer": 0.1111111111111111,
+          "first_result_seconds": 0.995985,
+          "first_partial_seconds": 0.995985,
+          "first_final_seconds": 7.139854834,
+          "rejected_block_count": 0,
+          "word_errors": 4,
+          "reference_words": 7,
+          "char_errors": 5,
+          "reference_chars": 45,
+          "final_latency_median_ms": 179.85483400000035,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.554902917,
+          "speech_overlapping_final_latency_median_ms": 179.85483400000035,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "d009ad0595b484dcca2ea70e7d4d51a4f440986249fc467558e77337a21ec75e",
+          "testProcessResources": {
+            "cpuSeconds": 0.55227,
+            "processPeakRSSBytes": 81100800,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "0E44F397-6AE4-4D40-B937-50FDE37186C0",
+          "engine": "whisperKit",
+          "wer": 0.2857142857142857,
+          "cer": 0.0,
+          "first_result_seconds": 3.164855125,
+          "first_partial_seconds": 3.164855125,
+          "first_final_seconds": 5.735503833,
+          "rejected_block_count": 0,
+          "word_errors": 2,
+          "reference_words": 7,
+          "char_errors": 0,
+          "reference_chars": 45,
+          "final_latency_median_ms": 1035.503833,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 5.735503833,
+          "speech_overlapping_final_latency_median_ms": 1035.503833,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "d009ad0595b484dcca2ea70e7d4d51a4f440986249fc467558e77337a21ec75e",
+          "testProcessResources": {
+            "cpuSeconds": 1.303534,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 1,
+            "thermalEnd": 1,
+            "modelPreparationSeconds": 32.085536083,
+            "unrecognizedSamples": 0,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 13.6,
+            "decodeSeconds": 1.9976823760000009
+          }
+        }
+      }
+    },
+    {
+      "clip": "corpus-fleurs-006",
+      "source": "fleurs",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "9313B43A-57AF-4CFD-B727-3A2DF1739841",
+          "engine": "appleSpeech",
+          "wer": 0.125,
+          "cer": 0.08536585365853659,
+          "first_result_seconds": 0.915149292,
+          "first_partial_seconds": 0.915149292,
+          "first_final_seconds": 2.83233725,
+          "rejected_block_count": 0,
+          "word_errors": 2,
+          "reference_words": 16,
+          "char_errors": 7,
+          "reference_chars": 82,
+          "final_latency_median_ms": 189.5377710000006,
+          "final_latency_valid": 2,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.83233725,
+          "speech_overlapping_final_latency_median_ms": 189.5377710000006,
+          "speech_overlapping_final_latency_valid": 2,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "84575cb3a0d221d6fa70a2ec18dc8d9bc88500d4a71068cca26b2aa326e3f2a1",
+          "testProcessResources": {
+            "cpuSeconds": 0.904351,
+            "processPeakRSSBytes": 83886080,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "ED6D7FC6-EFF7-42B0-A5B2-A2BFFCEC17DA",
+          "engine": "whisperKit",
+          "wer": 0.4375,
+          "cer": 0.15853658536585366,
+          "first_result_seconds": 3.051730125,
+          "first_partial_seconds": 3.051730125,
+          "first_final_seconds": 10.9138095,
+          "rejected_block_count": 0,
+          "word_errors": 7,
+          "reference_words": 16,
+          "char_errors": 13,
+          "reference_chars": 82,
+          "final_latency_median_ms": 4827.097104,
+          "final_latency_valid": 2,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 10.9138095,
+          "speech_overlapping_final_latency_median_ms": 4827.097104,
+          "speech_overlapping_final_latency_valid": 2,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "84575cb3a0d221d6fa70a2ec18dc8d9bc88500d4a71068cca26b2aa326e3f2a1",
+          "testProcessResources": {
+            "cpuSeconds": 4.851460000000001,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 1,
+            "thermalEnd": 1,
+            "modelPreparationSeconds": 1.390532834,
+            "unrecognizedSamples": 55680,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 45.64,
+            "decodeSeconds": 8.735367084
+          }
+        }
+      }
+    },
+    {
+      "clip": "corpus-fleurs-009",
+      "source": "fleurs",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "F5AEE31C-596A-4482-909A-943B73B0951C",
+          "engine": "appleSpeech",
+          "wer": 0.2894736842105263,
+          "cer": 0.07111111111111111,
+          "first_result_seconds": 0.916320625,
+          "first_partial_seconds": 0.916320625,
+          "first_final_seconds": 2.833992625,
+          "rejected_block_count": 0,
+          "word_errors": 11,
+          "reference_words": 38,
+          "char_errors": 16,
+          "reference_chars": 225,
+          "final_latency_median_ms": 387.83743749999996,
+          "final_latency_valid": 2,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.833992625,
+          "speech_overlapping_final_latency_median_ms": 387.83743749999996,
+          "speech_overlapping_final_latency_valid": 2,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "0acd61571c171e55381b1a97987fc8156370ec04d7176c5a2cd7c125c2c10861",
+          "testProcessResources": {
+            "cpuSeconds": 1.597928,
+            "processPeakRSSBytes": 88129536,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "C1B3A96E-F1ED-4824-8416-05F0BA49E37F",
+          "engine": "whisperKit",
+          "wer": 0.2631578947368421,
+          "cer": 0.04888888888888889,
+          "first_result_seconds": 2.97212925,
+          "first_partial_seconds": 2.97212925,
+          "first_final_seconds": 27.132980959,
+          "rejected_block_count": 0,
+          "word_errors": 10,
+          "reference_words": 38,
+          "char_errors": 11,
+          "reference_chars": 225,
+          "final_latency_median_ms": 10632.980959,
+          "final_latency_valid": 2,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 27.132980959,
+          "speech_overlapping_final_latency_median_ms": 10632.980959,
+          "speech_overlapping_final_latency_valid": 2,
+          "empty_final": false,
+          "source": "fleurs",
+          "input_pcm_hash": "0acd61571c171e55381b1a97987fc8156370ec04d7176c5a2cd7c125c2c10861",
+          "testProcessResources": {
+            "cpuSeconds": 12.164533999999998,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 1,
+            "thermalEnd": 1,
+            "modelPreparationSeconds": 1.519104875,
+            "unrecognizedSamples": 107200,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 114.5,
+            "decodeSeconds": 23.011218419
+          }
+        }
+      }
+    },
+    {
+      "clip": "corpus-media-000",
+      "source": "media",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "F7760B9C-2722-4F0C-9E3B-2657C19C81CC",
+          "engine": "appleSpeech",
+          "wer": 0.1875,
+          "cer": 0.07027027027027027,
+          "first_result_seconds": 0.916792416,
+          "first_partial_seconds": 0.916792416,
+          "first_final_seconds": 17.095995125,
+          "rejected_block_count": 0,
+          "word_errors": 6,
+          "reference_words": 32,
+          "char_errors": 13,
+          "reference_chars": 185,
+          "final_latency_median_ms": 295.99512500000105,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.5283328750000003,
+          "speech_overlapping_final_latency_median_ms": 295.99512500000105,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "1f2e96c137c4ec4c2dc6545c280f41cf9ea6135fc1cc74b49d3f5b223557295e",
+          "testProcessResources": {
+            "cpuSeconds": 1.1664979999999998,
+            "processPeakRSSBytes": 88129536,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "AA680488-DEDE-47A3-8FF1-21B10DC205E7",
+          "engine": "whisperKit",
+          "wer": 0.1875,
+          "cer": 0.08648648648648649,
+          "first_result_seconds": 3.188764625,
+          "first_partial_seconds": 3.188764625,
+          "first_final_seconds": 19.320090084,
+          "rejected_block_count": 0,
+          "word_errors": 6,
+          "reference_words": 32,
+          "char_errors": 16,
+          "reference_chars": 185,
+          "final_latency_median_ms": 13768.829334000002,
+          "final_latency_valid": 3,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 19.320090084,
+          "speech_overlapping_final_latency_median_ms": 13768.829334000002,
+          "speech_overlapping_final_latency_valid": 3,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "1f2e96c137c4ec4c2dc6545c280f41cf9ea6135fc1cc74b49d3f5b223557295e",
+          "testProcessResources": {
+            "cpuSeconds": 12.117491999999999,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 1,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": 2.136807667,
+            "unrecognizedSamples": 0,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 50.28,
+            "decodeSeconds": 20.670240001000003
+          }
+        }
+      }
+    },
+    {
+      "clip": "corpus-media-030",
+      "source": "media",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "3CE6A9C4-31BF-46EC-B780-08E45C44AFD7",
+          "engine": "appleSpeech",
+          "wer": 0.13793103448275862,
+          "cer": 0.07865168539325842,
+          "first_result_seconds": 0.91521325,
+          "first_partial_seconds": 0.91521325,
+          "first_final_seconds": 16.985584625,
+          "rejected_block_count": 0,
+          "word_errors": 4,
+          "reference_words": 29,
+          "char_errors": 14,
+          "reference_chars": 178,
+          "final_latency_median_ms": 185.5846250000006,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.893749,
+          "speech_overlapping_final_latency_median_ms": 185.5846250000006,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "f4ba5603f7a6364654e9f7ac7a0dd4a5f8b2a1f13e4262eff0f4e9540593ffe1",
+          "testProcessResources": {
+            "cpuSeconds": 1.1985859999999997,
+            "processPeakRSSBytes": 88129536,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "062CD683-0C73-4587-84CE-DC8FE0E85F6C",
+          "engine": "whisperKit",
+          "wer": 0.13793103448275862,
+          "cer": 0.033707865168539325,
+          "first_result_seconds": 4.048808542,
+          "first_partial_seconds": 4.048808542,
+          "first_final_seconds": 6.982794708,
+          "rejected_block_count": 0,
+          "word_errors": 4,
+          "reference_words": 29,
+          "char_errors": 6,
+          "reference_chars": 178,
+          "final_latency_median_ms": 2119.2726875000008,
+          "final_latency_valid": 4,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 6.982794708,
+          "speech_overlapping_final_latency_median_ms": 2119.2726875000008,
+          "speech_overlapping_final_latency_valid": 4,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "f4ba5603f7a6364654e9f7ac7a0dd4a5f8b2a1f13e4262eff0f4e9540593ffe1",
+          "testProcessResources": {
+            "cpuSeconds": 5.780973000000003,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": 2.381791916,
+            "unrecognizedSamples": 0,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 56.92,
+            "decodeSeconds": 10.140190625
+          }
+        }
+      }
+    },
+    {
+      "clip": "corpus-media-060",
+      "source": "media",
+      "runs": {
+        "appleSpeech": {
+          "sessionID": "62DFF2C6-1798-4D77-9DF2-BD5B4FEE7815",
+          "engine": "appleSpeech",
+          "wer": 0.15,
+          "cer": 0.16363636363636364,
+          "first_result_seconds": 0.917191375,
+          "first_partial_seconds": 0.917191375,
+          "first_final_seconds": 11.491543958,
+          "rejected_block_count": 0,
+          "word_errors": 3,
+          "reference_words": 20,
+          "char_errors": 18,
+          "reference_chars": 110,
+          "final_latency_median_ms": 211.54395800000003,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": true,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 2.511879916,
+          "speech_overlapping_final_latency_median_ms": 211.54395800000003,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "934c750635e4cec23ab91861a8f13bd672adb1e7ad3159005d264753befc50ef",
+          "testProcessResources": {
+            "cpuSeconds": 0.8115429999999995,
+            "processPeakRSSBytes": 88129536,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": null,
+            "unrecognizedSamples": null,
+            "unresolvedSamplesAtEnd": null,
+            "decodedSeconds": null,
+            "decodeSeconds": null
+          }
+        },
+        "whisperKit": {
+          "sessionID": "AD91B709-3E5C-434B-85D0-0C34B7D32376",
+          "engine": "whisperKit",
+          "wer": 0.1,
+          "cer": 0.10909090909090909,
+          "first_result_seconds": 2.9803247920000002,
+          "first_partial_seconds": 2.9803247920000002,
+          "first_final_seconds": 13.608990375,
+          "rejected_block_count": 0,
+          "word_errors": 2,
+          "reference_words": 20,
+          "char_errors": 12,
+          "reference_chars": 110,
+          "final_latency_median_ms": 4708.990374999999,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0,
+          "first_result_before_nominal_speech": false,
+          "leading_padding_final_events": 0,
+          "first_speech_overlapping_result_seconds": 13.608990375,
+          "speech_overlapping_final_latency_median_ms": 4708.990374999999,
+          "speech_overlapping_final_latency_valid": 1,
+          "empty_final": false,
+          "source": "media",
+          "input_pcm_hash": "934c750635e4cec23ab91861a8f13bd672adb1e7ad3159005d264753befc50ef",
+          "testProcessResources": {
+            "cpuSeconds": 5.671143000000001,
+            "processPeakRSSBytes": 404717568,
+            "thermalStart": 2,
+            "thermalEnd": 2,
+            "modelPreparationSeconds": 1.576843292,
+            "unrecognizedSamples": 78400,
+            "unresolvedSamplesAtEnd": 0,
+            "decodedSeconds": 37.1,
+            "decodeSeconds": 10.023090041000003
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "One trial per clip; development pilot, not an independent held-out or general population estimate.",
+    "Micro WER/CER use pooled edit counts; latency is median of available per-clip medians.",
+    "Empty transcripts count as accuracy errors; pairs with rejected input are excluded from comparable aggregates.",
+    "First final content boundaries differ by engine; final event latencies are estimated from reported audio ranges.",
+    "First result can be a false hypothesis in the nominal 1-second leading silence. Speech-overlap diagnostics require reported ranges; Whisper partials lack them and thus cannot be used for equivalent onset comparison.",
+    "Speech-overlapping range is not proof of correct recognition; primary WER/CER include all final text, including padding hallucinations.",
+    "No total device energy or memory conclusion from replay-process resource traces."
+  ]
+}

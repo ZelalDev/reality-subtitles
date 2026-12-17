@@ -1,0 +1,121 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.254366708,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.051730125,
+      "text" : "(KAPI TÜRKELİN)"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.574381625,
+      "text" : "(KAPI TÜRKELİN)"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.186507291,
+      "text" : "(KAPI TÜRKELİN)"
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.086806125,
+      "text" : "(KAPI TÜRKELİN)"
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.718634833,
+      "text" : "(KAPI TÜRKELİN)"
+    },
+    {
+      "audioEndSample" : 70720,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 6493.809499999999,
+      "eventIndex" : 6,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.9138095,
+      "text" : "Apyya Samoa'nın başkendidir."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.9138095,
+      "text" : "Şiir Upol adasındadır ve Kırk binin biraz Altında bir nüfosa sahip."
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.750767625,
+      "text" : "Şiir Upol adasındadır ve Kırk binin biraz Altında bir nüfosa sahip."
+    },
+    {
+      "audioEndSample" : 150720,
+      "audioStartSample" : 70720,
+      "estimatedAudioEndLatencyMs" : 3160.3847080000005,
+      "eventIndex" : 9,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.580384708,
+      "text" : "Şihir, Upol adasındadır ve Kirtbin'in biraz altında bir nüfosa sahiptir."
+    },
+    {
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.580384708,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.66145675,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 15.200153958,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 152,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 15.2,
+    "inputPCMHash" : "84575cb3a0d221d6fa70a2ec18dc8d9bc88500d4a71068cca26b2aa326e3f2a1",
+    "inputSampleCount" : 243200,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "ED6D7FC6-EFF7-42B0-A5B2-A2BFFCEC17DA"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Apyya Samoa'nın başkendidir. Şihir, Upol adasındadır ve Kirtbin'in biraz altında bir nüfosa sahiptir.",
+    "firstNonEmptyFinalSeconds" : 10.9138095,
+    "firstNonEmptyPartialSeconds" : 3.051730125,
+    "firstResultSeconds" : 3.051730125,
+    "partialEventCount" : 7,
+    "rejectedBlockCount" : 0
+  }
+}

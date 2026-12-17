@@ -1,0 +1,170 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 378.85475,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.91885475,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 38400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 226.6904580000002,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.626690458,
+      "text" : "Evet gür"
+    },
+    {
+      "audioEndSample" : 46080,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 137.66941700000012,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.017669417,
+      "text" : "Evet güreşçi"
+    },
+    {
+      "audioEndSample" : 51840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 318.13241699999975,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.558132417,
+      "text" : "Evet güreşçi arkadaş"
+    },
+    {
+      "audioEndSample" : 52800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 275.6517920000001,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.575651792,
+      "text" : "Evet güreşçi arkadaşları"
+    },
+    {
+      "audioEndSample" : 54720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 337.8947500000003,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.75789475,
+      "text" : "Evet güreşçi arkadaşları da"
+    },
+    {
+      "audioEndSample" : 60480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 292.12062500000036,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.072120625,
+      "text" : "Evet güreşçi arkadaşları da Luna"
+    },
+    {
+      "audioEndSample" : 62400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 347.9531250000005,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.247953125,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 182.00212500000035,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.262002125,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygı"
+    },
+    {
+      "audioEndSample" : 72960,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 189.1024580000007,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.749102458,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygılarını"
+    },
+    {
+      "audioEndSample" : 74880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 246.12479199999981,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.9261247919999995,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygılarını sun"
+    },
+    {
+      "audioEndSample" : 76800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 135.6209580000005,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.935620958,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygılarını sundu"
+    },
+    {
+      "audioEndSample" : 84480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 147.51683300000008,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.427516833,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygılarını sundular"
+    },
+    {
+      "audioEndSample" : 107520,
+      "audioStartSample" : 27360,
+      "estimatedAudioEndLatencyMs" : 119.00987500000059,
+      "eventIndex" : 13,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.839009875,
+      "text" : "Evet güreşçi arkadaşları da Luna'ya saygılarını sundular"
+    }
+  ],
+  "inputEndedAtSeconds" : 9.207780333,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 92,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "acoustic-boundedGain-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 9.2,
+    "inputPCMHash" : "66e2ec571e5d57d7920fd2cfd8d79ef3403304b54cad11ce65a1cb533ea9b7ed",
+    "inputSampleCount" : 147200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "BC69DF1C-0471-4F0A-B175-0F59FFC7E7E4"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Evet güreşçi arkadaşları da Luna'ya saygılarını sundular",
+    "firstNonEmptyFinalSeconds" : 6.839009875,
+    "firstNonEmptyPartialSeconds" : 0.91885475,
+    "firstResultSeconds" : 0.91885475,
+    "partialEventCount" : 13,
+    "rejectedBlockCount" : 0
+  }
+}

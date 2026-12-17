@@ -1,0 +1,50 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 374.15720799999997,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.914157208,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 42240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 200.6392909999999,
+      "eventIndex" : 1,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.840639291,
+      "text" : "Evet"
+    }
+  ],
+  "inputEndedAtSeconds" : 3.001888333,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 30,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "safeVadOnset-baseline-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 3,
+    "inputPCMHash" : "ea0787f65f73b0013d03b359490e3125211b28ad5c1502ffb1544c0ded4192f5",
+    "inputSampleCount" : 48000,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "19A487F4-04B2-4FCA-9468-E320D20C9AC6"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Evet",
+    "firstNonEmptyFinalSeconds" : 2.840639291,
+    "firstNonEmptyPartialSeconds" : 0.914157208,
+    "firstResultSeconds" : 0.914157208,
+    "partialEventCount" : 1,
+    "rejectedBlockCount" : 0
+  }
+}

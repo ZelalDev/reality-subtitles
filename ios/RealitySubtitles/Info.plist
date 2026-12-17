@@ -2,7 +2,25 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+    <key>UTImportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key>
+            <string>org.matroska.srt</string>
+            <key>UTTypeDescription</key>
+            <string>SubRip Altyazı</string>
+            <key>UTTypeConformsTo</key>
+            <array><string>public.plain-text</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict>
+                <key>public.filename-extension</key>
+                <array><string>srt</string></array>
+                <key>public.mime-type</key>
+                <string>application/x-subrip</string>
+            </dict>
+        </dict>
+    </array>
     <key>NSCameraUsageDescription</key>
-    <string>Reality Subtitles, yüz ve dudak tespiti için arka kamerayı kullanır. Görüntüler kaydedilmez veya gönderilmez.</string>
+    <string>Reality Subtitles, çevrenizi göstermek ve altyazıları yüzlerin yanına yerleştirmek için arka kamerayı kullanır. Yüz ve dudak hareketleri cihazda işlenir. Yalnızca Video modunda kayıt başlatırsanız sesli video geçici olarak cihazda kaydedilir.</string>
 </dict>
 </plist>

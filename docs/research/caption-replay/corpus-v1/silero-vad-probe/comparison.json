@@ -1,0 +1,3553 @@
+{
+  "schemaVersion": 1,
+  "deviceModel": "iPhone15,4",
+  "osVersion": "Version 27.2.1 (Build 24B156)",
+  "thermalStart": 1,
+  "thermalEnd": 1,
+  "cases": 38,
+  "frames": 19571,
+  "frameMedianMs": 0.341292,
+  "frameP95Ms": 0.414417,
+  "frameMaxMs": 4.4187080000000005,
+  "medianCaseProcessingRealTimeFactor": 0.013298649195669934,
+  "aggregate": {
+    "clean": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 4,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 256,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 1,
+          "300": 1,
+          "500": 1
+        }
+      }
+    },
+    "quiet": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 5,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 0,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      }
+    },
+    "extremeQuiet": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 0,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 0,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 0,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      }
+    },
+    "leadingNoise": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 4,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 256,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 1,
+          "300": 1,
+          "500": 1
+        }
+      }
+    },
+    "immediate": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 384000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 384000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 384000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 1,
+          "300": 1,
+          "500": 1
+        }
+      }
+    },
+    "mixedNoise": {
+      "silero-0.3": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      },
+      "silero-0.5": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 6,
+          "300": 6,
+          "500": 6
+        }
+      },
+      "rms-0.02": {
+        "cases": 6,
+        "casesWithPositiveFrames": 6,
+        "positiveKnownNonSpeechSamples": 384,
+        "knownNonSpeechSamples": 480000,
+        "sourceActivatedCases": 6,
+        "simulatedPreRollNonzeroOmissionCases": {
+          "100": 3,
+          "300": 3,
+          "500": 3
+        }
+      }
+    },
+    "silenceOnly": {
+      "silero-0.3": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      },
+      "silero-0.5": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      },
+      "rms-0.02": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      }
+    },
+    "noiseOnly": {
+      "silero-0.3": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      },
+      "silero-0.5": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      },
+      "rms-0.02": {
+        "cases": 1,
+        "casesWithPositiveFrames": 0,
+        "positiveKnownNonSpeechSamples": 0,
+        "knownNonSpeechSamples": 48000
+      }
+    }
+  },
+  "detail": [
+    {
+      "id": "clean-corpus-fleurs-005",
+      "condition": "clean",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 90,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 46080,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 6862
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 3699
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 517
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 89,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 45568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 6862
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 3699
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 517
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 59,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29696,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 30208,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13696,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 28096,
+              "omittedNonzeroSourceSamples": 7372
+            },
+            "300": {
+              "gateStartSample": 24896,
+              "omittedNonzeroSourceSamples": 4205
+            },
+            "500": {
+              "gateStartSample": 21696,
+              "omittedNonzeroSourceSamples": 1029
+            }
+          }
+        }
+      },
+      "frameCount": 288,
+      "peakProbability": 0.9838867,
+      "medianFrameMs": 0.295479,
+      "processingRealTimeFactor": 0.012518659347826087
+    },
+    {
+      "id": "quiet-corpus-fleurs-005",
+      "condition": "quiet",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 89,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29696,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 45568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13696,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 28096,
+              "omittedNonzeroSourceSamples": 7372
+            },
+            "300": {
+              "gateStartSample": 24896,
+              "omittedNonzeroSourceSamples": 4205
+            },
+            "500": {
+              "gateStartSample": 21696,
+              "omittedNonzeroSourceSamples": 1029
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 86,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 30208,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 44032,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 14208,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 28608,
+              "omittedNonzeroSourceSamples": 7883
+            },
+            "300": {
+              "gateStartSample": 25408,
+              "omittedNonzeroSourceSamples": 4706
+            },
+            "500": {
+              "gateStartSample": 22208,
+              "omittedNonzeroSourceSamples": 1539
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            }
+          }
+        }
+      },
+      "frameCount": 288,
+      "peakProbability": 0.98095703,
+      "medianFrameMs": 0.293625,
+      "processingRealTimeFactor": 0.011979560652173912
+    },
+    {
+      "id": "extremeQuiet-corpus-fleurs-005",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 62332
+            }
+          }
+        }
+      },
+      "frameCount": 288,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.28960450000000004,
+      "processingRealTimeFactor": 0.011946657608695652
+    },
+    {
+      "id": "leadingNoise-corpus-fleurs-005",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 90,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 46080,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 6862
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 3699
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 517
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 89,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 45568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 6862
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 3699
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 517
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 59,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29696,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 30208,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13696,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 28096,
+              "omittedNonzeroSourceSamples": 7372
+            },
+            "300": {
+              "gateStartSample": 24896,
+              "omittedNonzeroSourceSamples": 4205
+            },
+            "500": {
+              "gateStartSample": 21696,
+              "omittedNonzeroSourceSamples": 1029
+            }
+          }
+        }
+      },
+      "frameCount": 288,
+      "peakProbability": 0.98291016,
+      "medianFrameMs": 0.3142085,
+      "processingRealTimeFactor": 0.011977952934782607
+    },
+    {
+      "id": "immediate-corpus-fleurs-005",
+      "condition": "immediate",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 90,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 8704,
+          "sourceSamples": 62552,
+          "positiveUnannotatedSourceSamples": 46080,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8704,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 7104,
+              "omittedNonzeroSourceSamples": 7030
+            },
+            "300": {
+              "gateStartSample": 3904,
+              "omittedNonzeroSourceSamples": 3865
+            },
+            "500": {
+              "gateStartSample": 704,
+              "omittedNonzeroSourceSamples": 685
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 89,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 8704,
+          "sourceSamples": 62552,
+          "positiveUnannotatedSourceSamples": 45568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8704,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 7104,
+              "omittedNonzeroSourceSamples": 7030
+            },
+            "300": {
+              "gateStartSample": 3904,
+              "omittedNonzeroSourceSamples": 3865
+            },
+            "500": {
+              "gateStartSample": 704,
+              "omittedNonzeroSourceSamples": 685
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 59,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 8704,
+          "sourceSamples": 62552,
+          "positiveUnannotatedSourceSamples": 30208,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8704,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 7104,
+              "omittedNonzeroSourceSamples": 7030
+            },
+            "300": {
+              "gateStartSample": 3904,
+              "omittedNonzeroSourceSamples": 3865
+            },
+            "500": {
+              "gateStartSample": 704,
+              "omittedNonzeroSourceSamples": 685
+            }
+          }
+        }
+      },
+      "frameCount": 248,
+      "peakProbability": 0.9790039,
+      "medianFrameMs": 0.3126875,
+      "processingRealTimeFactor": 0.012067281876224793
+    },
+    {
+      "id": "mixedNoise-corpus-fleurs-005",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-fleurs-005",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 89,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 45568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 11584
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 8384
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 5184
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 87,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29184,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 44544,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13184,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 27584,
+              "omittedNonzeroSourceSamples": 11584
+            },
+            "300": {
+              "gateStartSample": 24384,
+              "omittedNonzeroSourceSamples": 8384
+            },
+            "500": {
+              "gateStartSample": 21184,
+              "omittedNonzeroSourceSamples": 5184
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 63,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 29696,
+          "sourceSamples": 67200,
+          "positiveUnannotatedSourceSamples": 32256,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 13696,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 28096,
+              "omittedNonzeroSourceSamples": 12096
+            },
+            "300": {
+              "gateStartSample": 24896,
+              "omittedNonzeroSourceSamples": 8896
+            },
+            "500": {
+              "gateStartSample": 21696,
+              "omittedNonzeroSourceSamples": 5696
+            }
+          }
+        }
+      },
+      "frameCount": 288,
+      "peakProbability": 0.984375,
+      "medianFrameMs": 0.299479,
+      "processingRealTimeFactor": 0.012453088804347827
+    },
+    {
+      "id": "clean-corpus-fleurs-006",
+      "condition": "clean",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 197,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 39936,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 100864,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 23936,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38336,
+              "omittedNonzeroSourceSamples": 22071
+            },
+            "300": {
+              "gateStartSample": 35136,
+              "omittedNonzeroSourceSamples": 18887
+            },
+            "500": {
+              "gateStartSample": 31936,
+              "omittedNonzeroSourceSamples": 15704
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 189,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 39936,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 96768,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 23936,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38336,
+              "omittedNonzeroSourceSamples": 22071
+            },
+            "300": {
+              "gateStartSample": 35136,
+              "omittedNonzeroSourceSamples": 18887
+            },
+            "500": {
+              "gateStartSample": 31936,
+              "omittedNonzeroSourceSamples": 15704
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 132,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 67456,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 475,
+      "peakProbability": 0.9873047,
+      "medianFrameMs": 0.31783300000000003,
+      "processingRealTimeFactor": 0.012702694671052632
+    },
+    {
+      "id": "quiet-corpus-fleurs-006",
+      "condition": "quiet",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 191,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 40448,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 97792,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 24448,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38848,
+              "omittedNonzeroSourceSamples": 22580
+            },
+            "300": {
+              "gateStartSample": 35648,
+              "omittedNonzeroSourceSamples": 19398
+            },
+            "500": {
+              "gateStartSample": 32448,
+              "omittedNonzeroSourceSamples": 16213
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 180,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 92160,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23599
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20419
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17235
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            }
+          }
+        }
+      },
+      "frameCount": 475,
+      "peakProbability": 0.9921875,
+      "medianFrameMs": 0.3195,
+      "processingRealTimeFactor": 0.01272617052631579
+    },
+    {
+      "id": "extremeQuiet-corpus-fleurs-006",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 162519
+            }
+          }
+        }
+      },
+      "frameCount": 475,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.327291,
+      "processingRealTimeFactor": 0.012837930328947368
+    },
+    {
+      "id": "leadingNoise-corpus-fleurs-006",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 196,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 39936,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 100352,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 23936,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38336,
+              "omittedNonzeroSourceSamples": 22071
+            },
+            "300": {
+              "gateStartSample": 35136,
+              "omittedNonzeroSourceSamples": 18887
+            },
+            "500": {
+              "gateStartSample": 31936,
+              "omittedNonzeroSourceSamples": 15704
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 187,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 40448,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 95744,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 24448,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38848,
+              "omittedNonzeroSourceSamples": 22580
+            },
+            "300": {
+              "gateStartSample": 35648,
+              "omittedNonzeroSourceSamples": 19398
+            },
+            "500": {
+              "gateStartSample": 32448,
+              "omittedNonzeroSourceSamples": 16213
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 132,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 67456,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 475,
+      "peakProbability": 0.98828125,
+      "medianFrameMs": 0.325042,
+      "processingRealTimeFactor": 0.012895054802631579
+    },
+    {
+      "id": "immediate-corpus-fleurs-006",
+      "condition": "immediate",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 197,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24064,
+          "sourceSamples": 163028,
+          "positiveUnannotatedSourceSamples": 100864,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 24064,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22464,
+              "omittedNonzeroSourceSamples": 22368
+            },
+            "300": {
+              "gateStartSample": 19264,
+              "omittedNonzeroSourceSamples": 19186
+            },
+            "500": {
+              "gateStartSample": 16064,
+              "omittedNonzeroSourceSamples": 16002
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 190,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24064,
+          "sourceSamples": 163028,
+          "positiveUnannotatedSourceSamples": 97280,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 24064,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22464,
+              "omittedNonzeroSourceSamples": 22368
+            },
+            "300": {
+              "gateStartSample": 19264,
+              "omittedNonzeroSourceSamples": 19186
+            },
+            "500": {
+              "gateStartSample": 16064,
+              "omittedNonzeroSourceSamples": 16002
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 129,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 163028,
+          "positiveUnannotatedSourceSamples": 66048,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 444,
+      "peakProbability": 0.9873047,
+      "medianFrameMs": 0.3187295,
+      "processingRealTimeFactor": 0.012764775023345137
+    },
+    {
+      "id": "mixedNoise-corpus-fleurs-006",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-fleurs-006",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 188,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 39936,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 96256,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 23936,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38336,
+              "omittedNonzeroSourceSamples": 22336
+            },
+            "300": {
+              "gateStartSample": 35136,
+              "omittedNonzeroSourceSamples": 19136
+            },
+            "500": {
+              "gateStartSample": 31936,
+              "omittedNonzeroSourceSamples": 15936
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 177,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 40448,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 90624,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 24448,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 38848,
+              "omittedNonzeroSourceSamples": 22848
+            },
+            "300": {
+              "gateStartSample": 35648,
+              "omittedNonzeroSourceSamples": 19648
+            },
+            "500": {
+              "gateStartSample": 32448,
+              "omittedNonzeroSourceSamples": 16448
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 147,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 163200,
+          "positiveUnannotatedSourceSamples": 75136,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 475,
+      "peakProbability": 0.99316406,
+      "medianFrameMs": 0.31845799999999996,
+      "processingRealTimeFactor": 0.01266774947368421
+    },
+    {
+      "id": "clean-corpus-fleurs-009",
+      "condition": "clean",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 518,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 265216,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23578
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20395
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17211
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 499,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 255488,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23578
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20395
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17211
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 406,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 207744,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 850,
+      "peakProbability": 0.9921875,
+      "medianFrameMs": 0.328125,
+      "processingRealTimeFactor": 0.012973083639705882
+    },
+    {
+      "id": "quiet-corpus-fleurs-009",
+      "condition": "quiet",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 511,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41984,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 261632,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25984,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 40384,
+              "omittedNonzeroSourceSamples": 24089
+            },
+            "300": {
+              "gateStartSample": 37184,
+              "omittedNonzeroSourceSamples": 20903
+            },
+            "500": {
+              "gateStartSample": 33984,
+              "omittedNonzeroSourceSamples": 17721
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 492,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41984,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 251904,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25984,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 40384,
+              "omittedNonzeroSourceSamples": 24089
+            },
+            "300": {
+              "gateStartSample": 37184,
+              "omittedNonzeroSourceSamples": 20903
+            },
+            "500": {
+              "gateStartSample": 33984,
+              "omittedNonzeroSourceSamples": 17721
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            }
+          }
+        }
+      },
+      "frameCount": 850,
+      "peakProbability": 0.9941406,
+      "medianFrameMs": 0.328583,
+      "processingRealTimeFactor": 0.013046573198529412
+    },
+    {
+      "id": "extremeQuiet-corpus-fleurs-009",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 354457
+            }
+          }
+        }
+      },
+      "frameCount": 850,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.32899999999999996,
+      "processingRealTimeFactor": 0.013079419448529412
+    },
+    {
+      "id": "leadingNoise-corpus-fleurs-009",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 518,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 265216,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23578
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20395
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17211
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 499,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 255488,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23578
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20395
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17211
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 406,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 207744,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 850,
+      "peakProbability": 0.9921875,
+      "medianFrameMs": 0.34125,
+      "processingRealTimeFactor": 0.013252219669117648
+    },
+    {
+      "id": "immediate-corpus-fleurs-009",
+      "condition": "immediate",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 515,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 355001,
+          "positiveUnannotatedSourceSamples": 263680,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 23904
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 20721
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 17536
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 499,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 355001,
+          "positiveUnannotatedSourceSamples": 255488,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 23904
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 20721
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 17536
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 405,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 355001,
+          "positiveUnannotatedSourceSamples": 207360,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 819,
+      "peakProbability": 0.99121094,
+      "medianFrameMs": 0.334416,
+      "processingRealTimeFactor": 0.013199359085061849
+    },
+    {
+      "id": "mixedNoise-corpus-fleurs-009",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-fleurs-009",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 530,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 271360,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23872
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20672
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17472
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 501,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 41472,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 256512,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 25472,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 39872,
+              "omittedNonzeroSourceSamples": 23872
+            },
+            "300": {
+              "gateStartSample": 36672,
+              "omittedNonzeroSourceSamples": 20672
+            },
+            "500": {
+              "gateStartSample": 33472,
+              "omittedNonzeroSourceSamples": 17472
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 694,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 355200,
+          "positiveUnannotatedSourceSamples": 355200,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 850,
+      "peakProbability": 0.9951172,
+      "medianFrameMs": 0.341417,
+      "processingRealTimeFactor": 0.01318813419117647
+    },
+    {
+      "id": "clean-corpus-media-000",
+      "condition": "clean",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 408,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 208896,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 388,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 198656,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 249,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 127488,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 610,
+      "peakProbability": 0.9970703,
+      "medianFrameMs": 0.33645800000000003,
+      "processingRealTimeFactor": 0.013198335487179488
+    },
+    {
+      "id": "quiet-corpus-media-000",
+      "condition": "quiet",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 395,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 202240,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 380,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 26112,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 194560,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 10112,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24512,
+              "omittedNonzeroSourceSamples": 508
+            },
+            "300": {
+              "gateStartSample": 21312,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 18112,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            }
+          }
+        }
+      },
+      "frameCount": 610,
+      "peakProbability": 0.99609375,
+      "medianFrameMs": 0.340333,
+      "processingRealTimeFactor": 0.013395908153846151
+    },
+    {
+      "id": "extremeQuiet-corpus-media-000",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 215315
+            }
+          }
+        }
+      },
+      "frameCount": 610,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.3396875,
+      "processingRealTimeFactor": 0.013440730769230769
+    },
+    {
+      "id": "leadingNoise-corpus-media-000",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 408,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 208896,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 387,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 198144,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 249,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 127488,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 610,
+      "peakProbability": 0.9970703,
+      "medianFrameMs": 0.3444795,
+      "processingRealTimeFactor": 0.013492517128205128
+    },
+    {
+      "id": "immediate-corpus-media-000",
+      "condition": "immediate",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 405,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 1536,
+          "sourceSamples": 224000,
+          "positiveUnannotatedSourceSamples": 207360,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 1536,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 387,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 1536,
+          "sourceSamples": 224000,
+          "positiveUnannotatedSourceSamples": 198144,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 1536,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 247,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 1536,
+          "sourceSamples": 224000,
+          "positiveUnannotatedSourceSamples": 126464,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 1536,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 563,
+      "peakProbability": 0.99609375,
+      "medianFrameMs": 0.341792,
+      "processingRealTimeFactor": 0.013345078722222223
+    },
+    {
+      "id": "mixedNoise-corpus-media-000",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-media-000",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 397,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 203264,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 8000
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 4800
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 1600
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 387,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 198144,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 8000
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 4800
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 1600
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 277,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 232000,
+          "positiveUnannotatedSourceSamples": 141824,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 8000
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 4800
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 1600
+            }
+          }
+        }
+      },
+      "frameCount": 610,
+      "peakProbability": 0.9951172,
+      "medianFrameMs": 0.34249999999999997,
+      "processingRealTimeFactor": 0.013419324820512822
+    },
+    {
+      "id": "clean-corpus-media-030",
+      "condition": "clean",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 421,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 215552,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 415,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 26112,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 212480,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 10112,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24512,
+              "omittedNonzeroSourceSamples": 512
+            },
+            "300": {
+              "gateStartSample": 21312,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 18112,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 325,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 166400,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 616,
+      "peakProbability": 0.9970703,
+      "medianFrameMs": 0.34533349999999996,
+      "processingRealTimeFactor": 0.013609545279187818
+    },
+    {
+      "id": "quiet-corpus-media-030",
+      "condition": "quiet",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 418,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 214016,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 403,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 206336,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            }
+          }
+        }
+      },
+      "frameCount": 616,
+      "peakProbability": 0.9951172,
+      "medianFrameMs": 0.3422715,
+      "processingRealTimeFactor": 0.013449940761421319
+    },
+    {
+      "id": "extremeQuiet-corpus-media-030",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 218951
+            }
+          }
+        }
+      },
+      "frameCount": 616,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.3436045,
+      "processingRealTimeFactor": 0.013509543147208121
+    },
+    {
+      "id": "leadingNoise-corpus-media-030",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 422,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 216064,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 415,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 26112,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 212480,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 10112,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24512,
+              "omittedNonzeroSourceSamples": 512
+            },
+            "300": {
+              "gateStartSample": 21312,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 18112,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 325,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 166400,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 616,
+      "peakProbability": 0.9970703,
+      "medianFrameMs": 0.350312,
+      "processingRealTimeFactor": 0.013670365939086295
+    },
+    {
+      "id": "immediate-corpus-media-030",
+      "condition": "immediate",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 422,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 227200,
+          "positiveUnannotatedSourceSamples": 216064,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 418,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 227200,
+          "positiveUnannotatedSourceSamples": 214016,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 330,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 227200,
+          "positiveUnannotatedSourceSamples": 168960,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 569,
+      "peakProbability": 0.9970703,
+      "medianFrameMs": 0.357709,
+      "processingRealTimeFactor": 0.0168386928021978
+    },
+    {
+      "id": "mixedNoise-corpus-media-030",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-media-030",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 413,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 211456,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 6976
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 3776
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 576
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 407,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 208384,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 6976
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 3776
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 576
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 459,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 128,
+          "firstPositiveEndSample": 16384,
+          "sourceSamples": 235200,
+          "positiveUnannotatedSourceSamples": 234880,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 384,
+          "positiveLeadingSamples": 128,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 14784,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 11584,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 8384,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 616,
+      "peakProbability": 0.9892578,
+      "medianFrameMs": 0.3917085,
+      "processingRealTimeFactor": 0.017860082487309643
+    },
+    {
+      "id": "clean-corpus-media-060",
+      "condition": "clean",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 224,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 114688,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 214,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 109568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 153,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 78336,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 432,
+      "peakProbability": 0.9921875,
+      "medianFrameMs": 0.39627100000000004,
+      "processingRealTimeFactor": 0.016704453478260873
+    },
+    {
+      "id": "quiet-corpus-media-060",
+      "condition": "quiet",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 225,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 115200,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 211,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 26112,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 108032,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 10112,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24512,
+              "omittedNonzeroSourceSamples": 512
+            },
+            "300": {
+              "gateStartSample": 21312,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 18112,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            }
+          }
+        }
+      },
+      "frameCount": 432,
+      "peakProbability": 0.9951172,
+      "medianFrameMs": 0.3939375,
+      "processingRealTimeFactor": 0.017183236666666664
+    },
+    {
+      "id": "extremeQuiet-corpus-media-060",
+      "condition": "extremeQuiet",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 0,
+          "sourceActivated": false,
+          "firstSourcePositiveEndOffsetSamples": null,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "300": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            },
+            "500": {
+              "gateStartSample": null,
+              "omittedNonzeroSourceSamples": 124633
+            }
+          }
+        }
+      },
+      "frameCount": 432,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.38556250000000003,
+      "processingRealTimeFactor": 0.01606137079710145
+    },
+    {
+      "id": "leadingNoise-corpus-media-060",
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 224,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 114688,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 214,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25600,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 109568,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9600,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 24000,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20800,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17600,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 153,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 25088,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 78336,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 9088,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 23488,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 20288,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 17088,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 432,
+      "peakProbability": 0.9921875,
+      "medianFrameMs": 0.4126455,
+      "processingRealTimeFactor": 0.016353602028985507
+    },
+    {
+      "id": "immediate-corpus-media-060",
+      "condition": "immediate",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 226,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 512,
+          "sourceSamples": 132800,
+          "positiveUnannotatedSourceSamples": 115712,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 512,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 213,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 1024,
+          "sourceSamples": 132800,
+          "positiveUnannotatedSourceSamples": 109056,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 1024,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 150,
+          "knownNonSpeechSamples": 64000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 1536,
+          "sourceSamples": 132800,
+          "positiveUnannotatedSourceSamples": 76800,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 1536,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "300": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            },
+            "500": {
+              "gateStartSample": 0,
+              "omittedNonzeroSourceSamples": 0
+            }
+          }
+        }
+      },
+      "frameCount": 385,
+      "peakProbability": 0.99316406,
+      "medianFrameMs": 0.370583,
+      "processingRealTimeFactor": 0.014823431544715446
+    },
+    {
+      "id": "mixedNoise-corpus-media-060",
+      "condition": "mixedNoise",
+      "sourceClipID": "corpus-media-060",
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 231,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 118272,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 6976
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 3776
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 576
+            }
+          }
+        },
+        "silero-0.5": {
+          "positiveFrames": 216,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 110592,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 6976
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 3776
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 576
+            }
+          }
+        },
+        "rms-0.02": {
+          "positiveFrames": 172,
+          "knownNonSpeechSamples": 80000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": 24576,
+          "sourceSamples": 140800,
+          "positiveUnannotatedSourceSamples": 88064,
+          "sourceActivated": true,
+          "firstSourcePositiveEndOffsetSamples": 8576,
+          "positiveLeadingSamples": 0,
+          "positiveTrailingSamples": 0,
+          "simulatedPreRoll": {
+            "100": {
+              "gateStartSample": 22976,
+              "omittedNonzeroSourceSamples": 6976
+            },
+            "300": {
+              "gateStartSample": 19776,
+              "omittedNonzeroSourceSamples": 3776
+            },
+            "500": {
+              "gateStartSample": 16576,
+              "omittedNonzeroSourceSamples": 576
+            }
+          }
+        }
+      },
+      "frameCount": 432,
+      "peakProbability": 0.9902344,
+      "medianFrameMs": 0.3832915,
+      "processingRealTimeFactor": 0.014748574855072465
+    },
+    {
+      "id": "vad-silenceOnly",
+      "condition": "silenceOnly",
+      "sourceClipID": null,
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        }
+      },
+      "frameCount": 94,
+      "peakProbability": 0.041931152,
+      "medianFrameMs": 0.33729149999999997,
+      "processingRealTimeFactor": 0.013842805333333333
+    },
+    {
+      "id": "vad-noiseOnly",
+      "condition": "noiseOnly",
+      "sourceClipID": null,
+      "runs": {
+        "silero-0.3": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        },
+        "silero-0.5": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        },
+        "rms-0.02": {
+          "positiveFrames": 0,
+          "knownNonSpeechSamples": 48000,
+          "positiveKnownNonSpeechSamples": 0,
+          "firstPositiveEndSample": null
+        }
+      },
+      "frameCount": 94,
+      "peakProbability": 0.07366943,
+      "medianFrameMs": 0.4118125,
+      "processingRealTimeFactor": 0.017429083333333335
+    }
+  ],
+  "limitations": [
+    "Offline unpaced CPU-only inference; not end-to-end live latency.",
+    "Only synthetic padding and negative controls are labelled non-speech. Source activation is not speech recall.",
+    "Simulated onset gate removes no audio in this experiment. Nonzero omitted samples are not necessarily intelligible speech.",
+    "RMS comparator uses matched 512-sample frames and a 0.02 RMS threshold; not an exact WhisperKit default pipeline reproduction."
+  ]
+}

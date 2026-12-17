@@ -1,0 +1,509 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 376.792416,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.916792416,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 38400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 128.33287500000034,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.5283328750000003,
+      "text" : "Evet kısıt"
+    },
+    {
+      "audioEndSample" : 45120,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 240.3271250000003,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.060327125,
+      "text" : "Evet kısıtlamalar"
+    },
+    {
+      "audioEndSample" : 47040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 271.3869579999999,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.211386958,
+      "text" : "Evet kısıtlamalarına"
+    },
+    {
+      "audioEndSample" : 52800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 292.69999999999993,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.5927,
+      "text" : "Evet kısıtlamalarına geri"
+    },
+    {
+      "audioEndSample" : 55680,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 271.43441599999994,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.751434416,
+      "text" : "Evet kısıtlamalarına geri mi"
+    },
+    {
+      "audioEndSample" : 61440,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 199.20870800000046,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.039208708,
+      "text" : "Evet kısıtlamalarına geri mi dön"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 167.80079100000034,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.247800791,
+      "text" : "Evet kısıtlamalarına geri mi dönsek"
+    },
+    {
+      "audioEndSample" : 70080,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 372.57716600000015,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.752577166,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor"
+    },
+    {
+      "audioEndSample" : 74880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 270.0458750000001,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.950045875,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 205.0765410000004,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.245076541,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ek"
+    },
+    {
+      "audioEndSample" : 87360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 171.0326249999996,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.631032625,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik"
+    },
+    {
+      "audioEndSample" : 92160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 188.30491599999988,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.948304916,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbir"
+    },
+    {
+      "audioEndSample" : 97920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 303.3975409999998,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.423397541,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler"
+    },
+    {
+      "audioEndSample" : 99840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 192.66216599999984,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.432662166,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu"
+    },
+    {
+      "audioEndSample" : 103680,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 149.92716599999943,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.629927166,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani"
+    },
+    {
+      "audioEndSample" : 107520,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 111.14137499999987,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.831141375,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz"
+    },
+    {
+      "audioEndSample" : 110400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 233.0549159999995,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.133054916,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neler"
+    },
+    {
+      "audioEndSample" : 114240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 212.4983330000001,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.352498333,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geri"
+    },
+    {
+      "audioEndSample" : 117120,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 304.5085829999996,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.624508583,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride"
+    },
+    {
+      "audioEndSample" : 119040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 189.57179099999965,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.629571791,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bırak"
+    },
+    {
+      "audioEndSample" : 122880,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 152.62950000000063,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.8326295,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık"
+    },
+    {
+      "audioEndSample" : 124800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 233.33587500000075,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.033335875,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık on"
+    },
+    {
+      "audioEndSample" : 126720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 143.37058299999939,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.063370583,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11"
+    },
+    {
+      "audioEndSample" : 134400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 186.4001660000003,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.586400166,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a"
+    },
+    {
+      "audioEndSample" : 142080,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 154.70295799999968,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.034702958,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci"
+    },
+    {
+      "audioEndSample" : 144960,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 186.38341599999995,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.246383416,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinciw"
+    },
+    {
+      "audioEndSample" : 145920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 197.0449160000012,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.317044916,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka"
+    },
+    {
+      "audioEndSample" : 149760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 178.95529100000118,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.538955291,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açık"
+    },
+    {
+      "audioEndSample" : 156480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 257.293958,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.037293958,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan"
+    },
+    {
+      "audioEndSample" : 165120,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 96.4967080000001,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.416496708,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra"
+    },
+    {
+      "audioEndSample" : 174720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 314.66870799999924,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.234668708,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neler"
+    },
+    {
+      "audioEndSample" : 176640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 201.07083300000107,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.241070833,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri"
+    },
+    {
+      "audioEndSample" : 180480,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 167.5492080000005,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.447549208,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaş"
+    },
+    {
+      "audioEndSample" : 184320,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 112.65666600000124,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.632656666,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık"
+    },
+    {
+      "audioEndSample" : 188160,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 173.2351249999997,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.933235125,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz"
+    },
+    {
+      "audioEndSample" : 195840,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 196.45420800000045,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.436454208,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kep"
+    },
+    {
+      "audioEndSample" : 197760,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 267.5849160000006,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.627584916,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenk"
+    },
+    {
+      "audioEndSample" : 199680,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 160.29749999999865,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.640297499999999,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler"
+    },
+    {
+      "audioEndSample" : 203520,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 127.39662499999937,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.847396625,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler in"
+    },
+    {
+      "audioEndSample" : 207360,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 178.44566600000002,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.138445666,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi"
+    },
+    {
+      "audioEndSample" : 215040,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 200.97704099999982,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.640977041,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkan"
+    },
+    {
+      "audioEndSample" : 222720,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 109.18654099999969,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.029186541,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar"
+    },
+    {
+      "audioEndSample" : 225600,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 229.7054999999997,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.3297055,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapan"
+    },
+    {
+      "audioEndSample" : 230400,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 127.37745799999978,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.527377458,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı"
+    },
+    {
+      "audioEndSample" : 234240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 194.50024999999903,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.83450025,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte"
+    },
+    {
+      "audioEndSample" : 241920,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 118.05566600000006,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.238055666,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük"
+    },
+    {
+      "audioEndSample" : 268800,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 295.99512500000105,
+      "eventIndex" : 47,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.095995125,
+      "text" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük"
+    }
+  ],
+  "inputEndedAtSeconds" : 19.501348625,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 195,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 19.5,
+    "inputPCMHash" : "1f2e96c137c4ec4c2dc6545c280f41cf9ea6135fc1cc74b49d3f5b223557295e",
+    "inputSampleCount" : 312000,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "F7760B9C-2722-4F0C-9E3B-2657C19C81CC"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Evet kısıtlamalarına geri mi dönsek deniyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'a birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük",
+    "firstNonEmptyFinalSeconds" : 17.095995125,
+    "firstNonEmptyPartialSeconds" : 0.916792416,
+    "firstResultSeconds" : 0.916792416,
+    "partialEventCount" : 47,
+    "rejectedBlockCount" : 0
+  }
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "analyzerStartSample" : 27549,
+    "case" : "stress-quiet-corpus-fleurs-005",
+    "forwardedSamples" : 119651,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 6827,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 19048,
+    "case" : "stress-quiet-corpus-fleurs-005",
+    "forwardedSamples" : 128152,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-fleurs-005",
+    "forwardedSamples" : 0,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 62332,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 19048,
+    "case" : "stress-extremeQuiet-corpus-fleurs-005",
+    "forwardedSamples" : 128152,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-005",
+    "forwardedSamples" : 147200,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-005",
+    "forwardedSamples" : 147200,
+    "inputSamples" : 147200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-005",
+    "forwardedSamples" : 126552,
+    "inputSamples" : 126552,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-005",
+    "forwardedSamples" : 126552,
+    "inputSamples" : 126552,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 14662,
+    "case" : "stress-quiet-corpus-fleurs-006",
+    "forwardedSamples" : 228538,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 14572,
+    "case" : "stress-quiet-corpus-fleurs-006",
+    "forwardedSamples" : 228628,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-fleurs-006",
+    "forwardedSamples" : 0,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 162519,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 14572,
+    "case" : "stress-extremeQuiet-corpus-fleurs-006",
+    "forwardedSamples" : 228628,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-006",
+    "forwardedSamples" : 243200,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-006",
+    "forwardedSamples" : 243200,
+    "inputSamples" : 243200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-006",
+    "forwardedSamples" : 227028,
+    "inputSamples" : 227028,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-006",
+    "forwardedSamples" : 227028,
+    "inputSamples" : 227028,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 14664,
+    "case" : "stress-quiet-corpus-fleurs-009",
+    "forwardedSamples" : 420536,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 14599,
+    "case" : "stress-quiet-corpus-fleurs-009",
+    "forwardedSamples" : 420601,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-fleurs-009",
+    "forwardedSamples" : 0,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 354457,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 14599,
+    "case" : "stress-extremeQuiet-corpus-fleurs-009",
+    "forwardedSamples" : 420601,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-009",
+    "forwardedSamples" : 435200,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-fleurs-009",
+    "forwardedSamples" : 435200,
+    "inputSamples" : 435200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-009",
+    "forwardedSamples" : 419001,
+    "inputSamples" : 419001,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-fleurs-009",
+    "forwardedSamples" : 419001,
+    "inputSamples" : 419001,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 23663,
+    "case" : "stress-quiet-corpus-media-000",
+    "forwardedSamples" : 288337,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-quiet-corpus-media-000",
+    "forwardedSamples" : 289600,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-media-000",
+    "forwardedSamples" : 0,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 215315,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-extremeQuiet-corpus-media-000",
+    "forwardedSamples" : 289600,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-000",
+    "forwardedSamples" : 312000,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-000",
+    "forwardedSamples" : 312000,
+    "inputSamples" : 312000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-000",
+    "forwardedSamples" : 288000,
+    "inputSamples" : 288000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-000",
+    "forwardedSamples" : 288000,
+    "inputSamples" : 288000,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-quiet-corpus-media-030",
+    "forwardedSamples" : 292800,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-quiet-corpus-media-030",
+    "forwardedSamples" : 292800,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-media-030",
+    "forwardedSamples" : 0,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 218951,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-extremeQuiet-corpus-media-030",
+    "forwardedSamples" : 292800,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-030",
+    "forwardedSamples" : 315200,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-030",
+    "forwardedSamples" : 315200,
+    "inputSamples" : 315200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-030",
+    "forwardedSamples" : 291200,
+    "inputSamples" : 291200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-030",
+    "forwardedSamples" : 291200,
+    "inputSamples" : 291200,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 22479,
+    "case" : "stress-quiet-corpus-media-060",
+    "forwardedSamples" : 198321,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-quiet-corpus-media-060",
+    "forwardedSamples" : 198400,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : null,
+    "case" : "stress-extremeQuiet-corpus-media-060",
+    "forwardedSamples" : 0,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 124633,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 22400,
+    "case" : "stress-extremeQuiet-corpus-media-060",
+    "forwardedSamples" : 198400,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-060",
+    "forwardedSamples" : 220800,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-leadingNoise-corpus-media-060",
+    "forwardedSamples" : 220800,
+    "inputSamples" : 220800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-060",
+    "forwardedSamples" : 196800,
+    "inputSamples" : 196800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-v1"
+  },
+  {
+    "analyzerStartSample" : 0,
+    "case" : "stress-immediate-corpus-media-060",
+    "forwardedSamples" : 196800,
+    "inputSamples" : 196800,
+    "nonzeroOmittedSamples" : 0,
+    "policy" : "onsetGate-zeroOnly-v2"
+  }
+]

@@ -1,0 +1,201 @@
+{
+  "environment": "physicalDevice",
+  "inputPCMHash": "c96ddf20a32ce7a800f848a865cdf61d4a300d4f80ef03d66c85ceb8c007e0d6",
+  "deviceModel": "iPhone15,4",
+  "osVersion": "Version 27.2.1 (Build 24B156)",
+  "reference": null,
+  "accuracyMeasured": false,
+  "engines": {
+    "appleSpeech": {
+      "runs": [
+        {
+          "sessionID": "AAB0910C-2BB0-4A53-979E-27B3CF7A462B",
+          "engine": "appleSpeech",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 1.039637458,
+          "first_partial_seconds": 1.039637458,
+          "first_final_seconds": 8.041447458,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 121.44745800000045,
+          "final_events": 1,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        },
+        {
+          "sessionID": "A9C981EE-88C9-44D6-8D6A-C4FCB3F468C8",
+          "engine": "appleSpeech",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 1.016901084,
+          "first_partial_seconds": 1.016901084,
+          "first_final_seconds": 8.03875275,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 118.75275000000052,
+          "final_events": 1,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        },
+        {
+          "sessionID": "6B6CC856-991B-4EFB-B140-D95FE10641B5",
+          "engine": "appleSpeech",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 1.009775584,
+          "first_partial_seconds": 1.009775584,
+          "first_final_seconds": 8.042487459,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 122.48745900000024,
+          "final_events": 1,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        }
+      ],
+      "metrics": {
+        "wer": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "available": 0,
+          "total": 3
+        },
+        "cer": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "available": 0,
+          "total": 3
+        },
+        "first_result_seconds": {
+          "median": 1.016901084,
+          "min": 1.009775584,
+          "max": 1.039637458,
+          "available": 3,
+          "total": 3
+        },
+        "first_partial_seconds": {
+          "median": 1.016901084,
+          "min": 1.009775584,
+          "max": 1.039637458,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 8.041447458,
+          "min": 8.03875275,
+          "max": 8.042487459,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_median_ms": {
+          "median": 121.44745800000045,
+          "min": 118.75275000000052,
+          "max": 122.48745900000024,
+          "available": 3,
+          "total": 3
+        }
+      }
+    },
+    "whisperKit": {
+      "runs": [
+        {
+          "sessionID": "A96A704D-57AB-494C-A8F2-FB86BA228173",
+          "engine": "whisperKit",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 3.12295,
+          "first_partial_seconds": 3.12295,
+          "first_final_seconds": 6.940867167,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 1440.8671670000003,
+          "final_events": 1,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        },
+        {
+          "sessionID": "6E71536C-14AD-4AB9-BF06-DEE019FF0E49",
+          "engine": "whisperKit",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 3.0944656249999998,
+          "first_partial_seconds": 3.0944656249999998,
+          "first_final_seconds": 7.276123667,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 1434.8371670000006,
+          "final_events": 2,
+          "final_latency_valid": 2,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        },
+        {
+          "sessionID": "AB0B7CD5-9EF1-45C5-99EB-0BE33D1B1D11",
+          "engine": "whisperKit",
+          "wer": null,
+          "cer": null,
+          "first_result_seconds": 3.028187666,
+          "first_partial_seconds": 3.028187666,
+          "first_final_seconds": 6.96196275,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 1461.9627499999997,
+          "final_events": 1,
+          "final_latency_valid": 1,
+          "final_latency_missing": 0,
+          "final_latency_anomalies": 0
+        }
+      ],
+      "metrics": {
+        "wer": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "available": 0,
+          "total": 3
+        },
+        "cer": {
+          "median": null,
+          "min": null,
+          "max": null,
+          "available": 0,
+          "total": 3
+        },
+        "first_result_seconds": {
+          "median": 3.0944656249999998,
+          "min": 3.028187666,
+          "max": 3.12295,
+          "available": 3,
+          "total": 3
+        },
+        "first_partial_seconds": {
+          "median": 3.0944656249999998,
+          "min": 3.028187666,
+          "max": 3.12295,
+          "available": 3,
+          "total": 3
+        },
+        "first_final_seconds": {
+          "median": 6.96196275,
+          "min": 6.940867167,
+          "max": 7.276123667,
+          "available": 3,
+          "total": 3
+        },
+        "final_latency_median_ms": {
+          "median": 1440.8671670000003,
+          "min": 1434.8371670000006,
+          "max": 1461.9627499999997,
+          "available": 3,
+          "total": 3
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Final event latency is an estimate; negative and missing values are reported separately.",
+    "Apple raw partials and Whisper stabilized partials are not equivalent display events.",
+    "Closing policies differ; no automatic winner is declared."
+  ]
+}

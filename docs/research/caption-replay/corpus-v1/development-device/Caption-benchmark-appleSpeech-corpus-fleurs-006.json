@@ -1,0 +1,279 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 8640,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 375.1492919999999,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.915149292,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 42240,
+      "audioStartSample" : 0,
+      "estimatedAudioEndLatencyMs" : 192.33725,
+      "eventIndex" : 1,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.83233725,
+      "text" : "Evet"
+    },
+    {
+      "audioEndSample" : 65280,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 181.90375000000003,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.26190375,
+      "text" : " Apia Samo"
+    },
+    {
+      "audioEndSample" : 66240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 309.19091700000047,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.449190917,
+      "text" : " Apia Samoa'nın"
+    },
+    {
+      "audioEndSample" : 69120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 147.14070899999942,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.467140709,
+      "text" : " Apia Samoa'nın baş"
+    },
+    {
+      "audioEndSample" : 75840,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 209.42033399999983,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.949420334,
+      "text" : " Apia Samoa'nın başkenti"
+    },
+    {
+      "audioEndSample" : 80640,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 182.75579200000004,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.222755792,
+      "text" : " Apia Samoa'nın başkentidir"
+    },
+    {
+      "audioEndSample" : 93120,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 308.864292,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.128864292,
+      "text" : " Apia Samoa'nın başkentidir şehir"
+    },
+    {
+      "audioEndSample" : 94080,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 254.08979200000027,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.134089792,
+      "text" : " Apia Samoa'nın başkentidir şehir university"
+    },
+    {
+      "audioEndSample" : 100800,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 359.75237500000026,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.659752375,
+      "text" : " Apia Samoa'nın başkentidir şehir"
+    },
+    {
+      "audioEndSample" : 102720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 285.63191699999993,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.705631917,
+      "text" : " Apia Samoa'nın başkentidir şehir up adası"
+    },
+    {
+      "audioEndSample" : 105600,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 238.0086670000008,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.838008667,
+      "text" : " Apia Samoa'nın başkentidir şehir up Adası'nda"
+    },
+    {
+      "audioEndSample" : 108480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 394.9494169999994,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.174949417,
+      "text" : " Apia Samoa'nın başkentidir şehir up Adası'ndadır"
+    },
+    {
+      "audioEndSample" : 111360,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 218.92170899999996,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.178921709,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır"
+    },
+    {
+      "audioEndSample" : 112320,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 355.391,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.375391,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve"
+    },
+    {
+      "audioEndSample" : 118080,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 261.9692919999999,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.641969292,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40"
+    },
+    {
+      "audioEndSample" : 120960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 264.34950000000066,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.8243495,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000"
+    },
+    {
+      "audioEndSample" : 125760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 165.7667500000004,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.02576675,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in"
+    },
+    {
+      "audioEndSample" : 126720,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 111.08279199999949,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.031082792,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz"
+    },
+    {
+      "audioEndSample" : 130560,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 184.08849999999967,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.3440885,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz alt"
+    },
+    {
+      "audioEndSample" : 138240,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 194.78129200000006,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.834781292,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir"
+    },
+    {
+      "audioEndSample" : 144960,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 167.32791699999973,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.227327917,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa"
+    },
+    {
+      "audioEndSample" : 149760,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 174.52858400000082,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.534528584,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahip"
+    },
+    {
+      "audioEndSample" : 153600,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 132.82804199999987,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.732828042,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir"
+    },
+    {
+      "audioEndSample" : 180480,
+      "audioStartSample" : 42240,
+      "estimatedAudioEndLatencyMs" : 186.73829200000114,
+      "eventIndex" : 24,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.466738292,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir"
+    }
+  ],
+  "inputEndedAtSeconds" : 15.201390375,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 152,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 15.2,
+    "inputPCMHash" : "84575cb3a0d221d6fa70a2ec18dc8d9bc88500d4a71068cca26b2aa326e3f2a1",
+    "inputSampleCount" : 243200,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "9313B43A-57AF-4CFD-B727-3A2DF1739841"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Evet Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir",
+    "firstNonEmptyFinalSeconds" : 2.83233725,
+    "firstNonEmptyPartialSeconds" : 0.915149292,
+    "firstResultSeconds" : 0.915149292,
+    "partialEventCount" : 23,
+    "rejectedBlockCount" : 0
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "deviceModel": "iPhone15,4",
+  "osVersion": "Version 27.2.1 (Build 24B156)",
+  "closingMethod": "finalizeAndFinishThroughEndOfInput",
+  "matrixSummary": {
+    "onsetGate-v1": {
+      "trials": 24,
+      "nonzeroOmissionTrials": 7,
+      "neverOpenedTrials": 6
+    },
+    "onsetGate-zeroOnly-v2": {
+      "trials": 24,
+      "nonzeroOmissionTrials": 0,
+      "neverOpenedTrials": 0
+    }
+  },
+  "physicalRuns": 9,
+  "cases": [
+    {
+      "condition": "quiet",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "ff82b2929fd8763212b178ffe0da16b86760bf1ac58f4c65973ee74634c27563",
+      "sourceSignalStart": 16000,
+      "sourceSignalEnd": 83200,
+      "runs": {
+        "baseline": {
+          "wordErrors": 3,
+          "referenceWords": 7,
+          "charErrors": 6,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": true,
+          "emptyFinal": false,
+          "firstResultSeconds": 1.031368166,
+          "firstFinalSeconds": 6.845415333,
+          "finalLatencyMedianMs": 125.41533300000029,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 147200,
+            "forwardedSamples": 147200,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        },
+        "onsetGate-v1": {
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 2.82001275,
+          "firstFinalSeconds": 6.930020541,
+          "finalLatencyMedianMs": 168.20804100000063,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 147200,
+            "forwardedSamples": 119651,
+            "analyzerStartSample": 27549,
+            "nonzeroOmittedSamples": 6827
+          }
+        },
+        "onsetGate-zeroOnly-v2": {
+          "wordErrors": 2,
+          "referenceWords": 7,
+          "charErrors": 2,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 2.5313132080000003,
+          "firstFinalSeconds": 6.828343333,
+          "finalLatencyMedianMs": 117.8433330000006,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 147200,
+            "forwardedSamples": 128152,
+            "analyzerStartSample": 19048,
+            "nonzeroOmittedSamples": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "leadingNoise",
+      "sourceClipID": "corpus-media-060",
+      "inputPCMHash": "2fd8e75c615a8cff66c9b1a363a23578107b968e23a27cf0278f4951e3fc49db",
+      "sourceSignalStart": 16000,
+      "sourceSignalEnd": 156800,
+      "runs": {
+        "baseline": {
+          "wordErrors": 3,
+          "referenceWords": 20,
+          "charErrors": 15,
+          "referenceChars": 110,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 2.347639333,
+          "firstFinalSeconds": 11.449785375,
+          "finalLatencyMedianMs": 169.78537500000002,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 220800,
+            "forwardedSamples": 220800,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        },
+        "onsetGate-v1": {
+          "wordErrors": 3,
+          "referenceWords": 20,
+          "charErrors": 15,
+          "referenceChars": 110,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 2.368754833,
+          "firstFinalSeconds": 11.457399458,
+          "finalLatencyMedianMs": 177.399458,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 220800,
+            "forwardedSamples": 220800,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        },
+        "onsetGate-zeroOnly-v2": {
+          "wordErrors": 3,
+          "referenceWords": 20,
+          "charErrors": 15,
+          "referenceChars": 110,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 2.348009375,
+          "firstFinalSeconds": 11.454966958,
+          "finalLatencyMedianMs": 174.9669580000006,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 220800,
+            "forwardedSamples": 220800,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        }
+      }
+    },
+    {
+      "condition": "immediate",
+      "sourceClipID": "corpus-fleurs-005",
+      "inputPCMHash": "1b8eb763df2604924dadbffdacbf704fb4e3746997b657fa70e424abd6a07066",
+      "sourceSignalStart": 0,
+      "sourceSignalEnd": 62552,
+      "runs": {
+        "baseline": {
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 1.332072583,
+          "firstFinalSeconds": 5.639411958,
+          "finalLatencyMedianMs": 119.4119580000006,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 126552,
+            "forwardedSamples": 126552,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        },
+        "onsetGate-v1": {
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 1.33199675,
+          "firstFinalSeconds": 5.641504,
+          "finalLatencyMedianMs": 121.50400000000073,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 126552,
+            "forwardedSamples": 126552,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        },
+        "onsetGate-zeroOnly-v2": {
+          "wordErrors": 0,
+          "referenceWords": 7,
+          "charErrors": 0,
+          "referenceChars": 45,
+          "unexpectedLeadingEvet": false,
+          "emptyFinal": false,
+          "firstResultSeconds": 1.3313836669999999,
+          "firstFinalSeconds": 5.640219708,
+          "finalLatencyMedianMs": 120.21970800000048,
+          "finalLatencyValid": 1,
+          "finalLatencyMissing": 0,
+          "finalLatencyAnomalies": 0,
+          "thermalStart": 0,
+          "thermalEnd": 0,
+          "gate": {
+            "inputSamples": 126552,
+            "forwardedSamples": 126552,
+            "analyzerStartSample": 0,
+            "nonzeroOmittedSamples": 0
+          }
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Synthetic transformations of real development audio; not real ambient recording.",
+    "One trial per condition and policy, no holdout or genuine spoken Evet validation.",
+    "Zero-only is a loss-prevention policy, not a voice activity detector.",
+    "Nonzero omitted samples are acoustic content, not necessarily intelligible speech."
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "events" : [
+
+  ],
+  "inputEndedAtSeconds" : 3.003763417,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 30,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "acoustic-boundedGain-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 3,
+    "inputPCMHash" : "1fc8774c8d0b44c75f9a75f93b414e9118cd135ac1f13de348a252c82381a65d",
+    "inputSampleCount" : 48000,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "56AF9E3C-B32D-4759-9C49-033D2BD03947"
+  },
+  "summary" : {
+    "finalEventCount" : 0,
+    "finalizedTranscript" : "",
+    "partialEventCount" : 0,
+    "rejectedBlockCount" : 0
+  }
+}

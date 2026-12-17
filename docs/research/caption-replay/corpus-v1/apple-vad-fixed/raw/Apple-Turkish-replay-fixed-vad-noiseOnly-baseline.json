@@ -1,0 +1,331 @@
+{
+  "input" : {
+    "trailingPaddingSamples" : 0,
+    "sampleCount" : 48000,
+    "catchUpBlocks" : 0,
+    "blockSize" : 1600,
+    "deliveries" : [
+      {
+        "index" : 0,
+        "lateBy" : 0.0012477909999999981,
+        "plannedAt" : 0.10000000000000001,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.101247791,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 0.20000000000000001,
+        "sampleCount" : 1600,
+        "index" : 1,
+        "deliveredAt" : 0.201113666,
+        "lateBy" : 0.0011136659999999854,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "index" : 2,
+        "lateBy" : 0.001195500000000016,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.3011955,
+        "plannedAt" : 0.29999999999999999,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 0.40000000000000002,
+        "index" : 3,
+        "lateBy" : 0.00094379099999997162,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.40094379099999999
+      },
+      {
+        "plannedAt" : 0.5,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "index" : 4,
+        "caughtUp" : false,
+        "deliveredAt" : 0.50087445799999997,
+        "lateBy" : 0.00087445799999996687
+      },
+      {
+        "deliveredAt" : 0.60066720799999995,
+        "caughtUp" : false,
+        "index" : 5,
+        "lateBy" : 0.00066720799999997471,
+        "plannedAt" : 0.59999999999999998,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "lateBy" : 0.00047550000000007309,
+        "index" : 6,
+        "caughtUp" : false,
+        "deliveredAt" : 0.70047550000000003,
+        "plannedAt" : 0.69999999999999996
+      },
+      {
+        "accepted" : true,
+        "lateBy" : 0.0003445829999999539,
+        "plannedAt" : 0.80000000000000004,
+        "index" : 7,
+        "deliveredAt" : 0.800344583,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      },
+      {
+        "index" : 8,
+        "deliveredAt" : 0.900687083,
+        "caughtUp" : false,
+        "accepted" : true,
+        "plannedAt" : 0.90000000000000002,
+        "lateBy" : 0.00068708299999997724,
+        "sampleCount" : 1600
+      },
+      {
+        "caughtUp" : false,
+        "index" : 9,
+        "plannedAt" : 1,
+        "deliveredAt" : 1.0005316660000001,
+        "sampleCount" : 1600,
+        "lateBy" : 0.00053166600000009723,
+        "accepted" : true
+      },
+      {
+        "caughtUp" : false,
+        "lateBy" : 0.00041245800000000443,
+        "deliveredAt" : 1.1004124580000001,
+        "plannedAt" : 1.1000000000000001,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "index" : 10
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "index" : 11,
+        "lateBy" : 0.0013539579999999329,
+        "plannedAt" : 1.2,
+        "deliveredAt" : 1.2013539579999999,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 1.3,
+        "sampleCount" : 1600,
+        "deliveredAt" : 1.301271541,
+        "lateBy" : 0.0012715409999999316,
+        "caughtUp" : false,
+        "accepted" : true,
+        "index" : 12
+      },
+      {
+        "index" : 13,
+        "deliveredAt" : 1.4013118330000001,
+        "sampleCount" : 1600,
+        "plannedAt" : 1.3999999999999999,
+        "lateBy" : 0.001311833000000151,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "index" : 14,
+        "caughtUp" : false,
+        "lateBy" : 0.00049024999999991437,
+        "deliveredAt" : 1.5004902499999999,
+        "accepted" : true,
+        "plannedAt" : 1.5,
+        "sampleCount" : 1600
+      },
+      {
+        "deliveredAt" : 1.6012839159999999,
+        "accepted" : true,
+        "index" : 15,
+        "sampleCount" : 1600,
+        "plannedAt" : 1.6000000000000001,
+        "caughtUp" : false,
+        "lateBy" : 0.001283915999999774
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 16,
+        "sampleCount" : 1600,
+        "deliveredAt" : 1.7012997080000001,
+        "plannedAt" : 1.7,
+        "lateBy" : 0.0012997080000001215
+      },
+      {
+        "plannedAt" : 1.8,
+        "index" : 17,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0012720829999999239,
+        "deliveredAt" : 1.801272083,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 1.901282916,
+        "index" : 18,
+        "plannedAt" : 1.8999999999999999,
+        "lateBy" : 0.0012829160000000783
+      },
+      {
+        "lateBy" : 0.0012959160000001191,
+        "accepted" : true,
+        "plannedAt" : 2,
+        "deliveredAt" : 2.0012959160000001,
+        "caughtUp" : false,
+        "index" : 19,
+        "sampleCount" : 1600
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "lateBy" : 0.0013945409999998049,
+        "index" : 20,
+        "sampleCount" : 1600,
+        "deliveredAt" : 2.1013945409999999,
+        "plannedAt" : 2.1000000000000001
+      },
+      {
+        "index" : 21,
+        "lateBy" : 0.0012729999999998576,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "deliveredAt" : 2.201273,
+        "plannedAt" : 2.2000000000000002,
+        "accepted" : true
+      },
+      {
+        "lateBy" : 0.00127795800000019,
+        "caughtUp" : false,
+        "plannedAt" : 2.2999999999999998,
+        "accepted" : true,
+        "index" : 22,
+        "sampleCount" : 1600,
+        "deliveredAt" : 2.301277958
+      },
+      {
+        "index" : 23,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0017633329999999781,
+        "plannedAt" : 2.3999999999999999,
+        "deliveredAt" : 2.4017633329999999,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 2.5,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0010928749999998821,
+        "accepted" : true,
+        "deliveredAt" : 2.5010928749999999,
+        "index" : 24
+      },
+      {
+        "deliveredAt" : 2.6008135829999999,
+        "lateBy" : 0.00081358299999978456,
+        "caughtUp" : false,
+        "accepted" : true,
+        "index" : 25,
+        "plannedAt" : 2.6000000000000001,
+        "sampleCount" : 1600
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 2.7000000000000002,
+        "lateBy" : 0.00069937499999994657,
+        "index" : 26,
+        "accepted" : true,
+        "caughtUp" : false,
+        "deliveredAt" : 2.7006993750000001
+      },
+      {
+        "caughtUp" : false,
+        "deliveredAt" : 2.8013270000000001,
+        "lateBy" : 0.0013270000000003002,
+        "index" : 27,
+        "plannedAt" : 2.7999999999999998,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "deliveredAt" : 2.901385458,
+        "index" : 28,
+        "plannedAt" : 2.8999999999999999,
+        "lateBy" : 0.0013854580000001171,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600
+      },
+      {
+        "plannedAt" : 3,
+        "index" : 29,
+        "lateBy" : 0.0012855410000001122,
+        "deliveredAt" : 3.0012855410000001,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "accepted" : true
+      }
+    ],
+    "inputSeconds" : 3,
+    "blockCount" : 30,
+    "rejectedBlocks" : 0,
+    "sampleRate" : 16000,
+    "trailingSilenceSamples" : 0,
+    "leadingPaddingSamples" : 0,
+    "inputEndedAt" : 3.0012855410000001,
+    "leadingSilenceSamples" : 0
+  },
+  "locale" : "tr_TR",
+  "text" : "",
+  "thermalStart" : 1,
+  "thermalEnd" : 1,
+  "processPeakRSSBytes" : 87736320,
+  "vadProbe" : {
+    "detectorEnabled" : false,
+    "detectorResultSemantics" : "documented-error-reporting-only",
+    "fixedPolicy" : "baseline",
+    "analyzerChannels" : 1,
+    "sensitivity" : "none",
+    "fixedAnalyzerFormat" : {
+      "bytesPerPacket" : 2,
+      "bitsPerChannel" : 16,
+      "framesPerPacket" : 1,
+      "formatFlags" : 12,
+      "bytesPerFrame" : 2,
+      "commonFormat" : 3,
+      "interleaved" : true,
+      "channels" : 1,
+      "sampleRate" : 16000,
+      "formatID" : 1819304813
+    },
+    "knownNonSpeechRanges" : [
+      {
+        "startSample" : 0,
+        "endSample" : 48000
+      }
+    ],
+    "events" : [
+
+    ],
+    "sourceClipID" : null,
+    "analyzerSampleRate" : 16000,
+    "id" : "vad-noiseOnly"
+  },
+  "events" : [
+
+  ],
+  "engine" : "appleSpeech",
+  "closePolicy" : "finalizeAndFinishThroughEndOfInput",
+  "cpuSeconds" : 0.19357999999999986,
+  "resourceScope" : "replay test process only; excludes separate speech service processes"
+}

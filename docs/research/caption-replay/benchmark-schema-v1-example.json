@@ -1,0 +1,56 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 16000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : -125,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 0.875,
+      "text" : "Va",
+      "timingAnomaly" : "negativeAudioEndLatency"
+    },
+    {
+      "audioEndSample" : 16000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 250,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.25,
+      "text" : "Vapur"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 6.25,
+      "text" : "Vapur kalktı."
+    }
+  ],
+  "inputEndedAtSeconds" : 6,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 51,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "deviceModel" : "Synthetic fixture",
+    "engine" : "appleSpeech",
+    "environment" : "synthetic",
+    "inputDurationSeconds" : 5.1,
+    "inputSampleCount" : 81600,
+    "locale" : "tr-TR",
+    "osVersion" : "Synthetic fixture",
+    "sampleRate" : 16000,
+    "sessionID" : "00000000-0000-0000-0000-000000000001"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Vapur kalktı.",
+    "firstNonEmptyFinalSeconds" : 6.25,
+    "firstNonEmptyPartialSeconds" : 0.875,
+    "firstResultSeconds" : 0.875,
+    "partialEventCount" : 2,
+    "rejectedBlockCount" : 0
+  }
+}

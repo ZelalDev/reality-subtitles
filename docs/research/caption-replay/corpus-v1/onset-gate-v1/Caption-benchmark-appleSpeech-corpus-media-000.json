@@ -1,0 +1,510 @@
+{
+  "events" : [
+    {
+      "audioEndSample" : 38720,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 290.8986250000001,
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.710898625,
+      "text" : "Kısıt"
+    },
+    {
+      "audioEndSample" : 45440,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 194.34670800000032,
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.034346708,
+      "text" : "Kısıtlamalar"
+    },
+    {
+      "audioEndSample" : 49280,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 154.68724999999984,
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.23468725,
+      "text" : "Kısıtlamalarına"
+    },
+    {
+      "audioEndSample" : 54080,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 347.8221670000004,
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.7278221670000002,
+      "text" : "Kısıtlamalarına geri"
+    },
+    {
+      "audioEndSample" : 56000,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 246.08433299999976,
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.7460843329999998,
+      "text" : "Kısıtlamalarına geri mi"
+    },
+    {
+      "audioEndSample" : 60800,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 132.89895800000016,
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.932898958,
+      "text" : "Kısıtlamalarına geri mi dön"
+    },
+    {
+      "audioEndSample" : 62720,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 310.449792,
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.230449792,
+      "text" : "Kısıtlamalarına geri mi dönsek"
+    },
+    {
+      "audioEndSample" : 66560,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 271.1570419999996,
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.431157042,
+      "text" : "Kısıtlamalarına geri mi dönsekden"
+    },
+    {
+      "audioEndSample" : 72320,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 111.0399580000001,
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.631039958,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor"
+    },
+    {
+      "audioEndSample" : 75200,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 231.39695799999947,
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.931396958,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi"
+    },
+    {
+      "audioEndSample" : 80000,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 131.87354200000013,
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.131873542,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ek"
+    },
+    {
+      "audioEndSample" : 86720,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 213.00775000000004,
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.63300775,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik"
+    },
+    {
+      "audioEndSample" : 91520,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 132.54883300000043,
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.852548833,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbir"
+    },
+    {
+      "audioEndSample" : 99200,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 121.50591699999947,
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.321505917,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler"
+    },
+    {
+      "audioEndSample" : 101120,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 314.0493329999998,
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.634049333,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu"
+    },
+    {
+      "audioEndSample" : 103040,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 202.0069169999994,
+      "eventIndex" : 15,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.642006917,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani"
+    },
+    {
+      "audioEndSample" : 106880,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 155.1120420000007,
+      "eventIndex" : 16,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.835112042,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz"
+    },
+    {
+      "audioEndSample" : 109760,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 161.2440829999997,
+      "eventIndex" : 17,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.021244083,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neler"
+    },
+    {
+      "audioEndSample" : 114560,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 179.7292920000002,
+      "eventIndex" : 18,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.339729292,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geri"
+    },
+    {
+      "audioEndSample" : 118400,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 135.56629200000003,
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.535566292,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride"
+    },
+    {
+      "audioEndSample" : 118400,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 138.7145829999996,
+      "eventIndex" : 20,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.538714583,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bırak"
+    },
+    {
+      "audioEndSample" : 122240,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 172.95275000000032,
+      "eventIndex" : 21,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.81295275,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık"
+    },
+    {
+      "audioEndSample" : 124160,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 272.5314999999995,
+      "eventIndex" : 22,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.0325315,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık on"
+    },
+    {
+      "audioEndSample" : 126080,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 167.75279200000082,
+      "eventIndex" : 23,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.047752792,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11"
+    },
+    {
+      "audioEndSample" : 129920,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 120.88241700000069,
+      "eventIndex" : 24,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.240882417,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart"
+    },
+    {
+      "audioEndSample" : 133760,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 172.08420800000113,
+      "eventIndex" : 25,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.532084208,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta"
+    },
+    {
+      "audioEndSample" : 141440,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 185.1179579999993,
+      "eventIndex" : 26,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.025117958,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci"
+    },
+    {
+      "audioEndSample" : 147200,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 223.21395800000056,
+      "eventIndex" : 27,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.423213958,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka"
+    },
+    {
+      "audioEndSample" : 152960,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 160.3950419999993,
+      "eventIndex" : 28,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.720395042,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açık"
+    },
+    {
+      "audioEndSample" : 156800,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 131.9900829999998,
+      "eventIndex" : 29,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.931990083,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan"
+    },
+    {
+      "audioEndSample" : 164480,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 151.11716700000068,
+      "eventIndex" : 30,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.431117167,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra"
+    },
+    {
+      "audioEndSample" : 175040,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 192.07737500000022,
+      "eventIndex" : 31,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.132077375,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neler"
+    },
+    {
+      "audioEndSample" : 179840,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 208.7984580000004,
+      "eventIndex" : 32,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.448798458,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri"
+    },
+    {
+      "audioEndSample" : 179840,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 211.5442079999994,
+      "eventIndex" : 33,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.451544208,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaş"
+    },
+    {
+      "audioEndSample" : 183680,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 154.212832999999,
+      "eventIndex" : 34,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.634212833,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık"
+    },
+    {
+      "audioEndSample" : 187520,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 115.77691699999981,
+      "eventIndex" : 35,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 11.835776917,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz"
+    },
+    {
+      "audioEndSample" : 195200,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 149.25691700000067,
+      "eventIndex" : 36,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.349256917,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kep"
+    },
+    {
+      "audioEndSample" : 198080,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 249.75375,
+      "eventIndex" : 37,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.62975375,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenk"
+    },
+    {
+      "audioEndSample" : 200960,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 269.5917080000001,
+      "eventIndex" : 38,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.829591708,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler"
+    },
+    {
+      "audioEndSample" : 202880,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 162.75945800000002,
+      "eventIndex" : 39,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.842759458,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler in"
+    },
+    {
+      "audioEndSample" : 206720,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 120.46695799999974,
+      "eventIndex" : 40,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.040466958,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi"
+    },
+    {
+      "audioEndSample" : 218240,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 196.174375,
+      "eventIndex" : 41,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.836174375,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dukkanlari"
+    },
+    {
+      "audioEndSample" : 225920,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 112.81425000000134,
+      "eventIndex" : 42,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.23281425,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dukkanlari kapan"
+    },
+    {
+      "audioEndSample" : 225920,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 119.21874999999993,
+      "eventIndex" : 43,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.23921875,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapan"
+    },
+    {
+      "audioEndSample" : 229760,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 180.8620000000012,
+      "eventIndex" : 44,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.540862,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı"
+    },
+    {
+      "audioEndSample" : 237440,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 195.89883299999934,
+      "eventIndex" : 45,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.035898833,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte"
+    },
+    {
+      "audioEndSample" : 241280,
+      "audioStartSample" : 22400,
+      "estimatedAudioEndLatencyMs" : 155.16033299999953,
+      "eventIndex" : 46,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.235160333,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük"
+    },
+    {
+      "audioEndSample" : 287360,
+      "audioStartSample" : 26720,
+      "estimatedAudioEndLatencyMs" : 189.13108299999948,
+      "eventIndex" : 47,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.149131083,
+      "text" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük"
+    }
+  ],
+  "inputEndedAtSeconds" : 19.501402083,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 195,
+    "closingMethod" : "finalizeAndFinishThroughEndOfInput",
+    "configuration" : "onsetGate-v1",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "appleSpeech",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 19.5,
+    "inputPCMHash" : "1f2e96c137c4ec4c2dc6545c280f41cf9ea6135fc1cc74b49d3f5b223557295e",
+    "inputSampleCount" : 312000,
+    "locale" : "tr_TR",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "8CF9B88E-2000-4AD1-A367-7A1A46D592BB"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "Kısıtlamalarına geri mi dönsek deniliyor şimdi ekonomik tedbirler bunu hani biz neleri geride bıraktık 11 Mart'ta birinci vaka açıklandıktan sonra neleri yaşadık biz kepenkler indi dükkanlar kapandı işte günlük",
+    "firstNonEmptyFinalSeconds" : 18.149131083,
+    "firstNonEmptyPartialSeconds" : 2.710898625,
+    "firstResultSeconds" : 2.710898625,
+    "partialEventCount" : 47,
+    "rejectedBlockCount" : 0
+  }
+}

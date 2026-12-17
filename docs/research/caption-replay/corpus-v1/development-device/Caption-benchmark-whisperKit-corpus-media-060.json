@@ -1,0 +1,97 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.667604625,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 2.9803247920000002,
+      "text" : "O yüzden de"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.618510375,
+      "text" : "O yüzden de hani herhangi bir"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.370252209,
+      "text" : "O yüzden de hani herhangi bir"
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.4451915,
+      "text" : "O yüzden de hani herhangi bir başka eseri cami olarak kullanmaya çalıştığınız zaman"
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 10.511792084,
+      "text" : "O yüzden de hani herhangi bir başka eseri cami olarak kullanmaya çalıştığınız zaman çok daha ciddi bir açıyla"
+    },
+    {
+      "audioEndSample" : 142400,
+      "audioStartSample" : 14400,
+      "estimatedAudioEndLatencyMs" : 4708.990374999999,
+      "eventIndex" : 6,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.608990375,
+      "text" : "O yüzden de hani herhangi bir başka eseri cami olarak kullanmaya çalıştığınız zaman çok daha ciddi bir açıyla döndürmüyoruz."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 13.608990375,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 14.547563417,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 13.801398084,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 138,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "segmentAgreement",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 13.8,
+    "inputPCMHash" : "934c750635e4cec23ab91861a8f13bd672adb1e7ad3159005d264753befc50ef",
+    "inputSampleCount" : 220800,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "AD91B709-3E5C-434B-85D0-0C34B7D32376"
+  },
+  "summary" : {
+    "finalEventCount" : 1,
+    "finalizedTranscript" : "O yüzden de hani herhangi bir başka eseri cami olarak kullanmaya çalıştığınız zaman çok daha ciddi bir açıyla döndürmüyoruz.",
+    "firstNonEmptyFinalSeconds" : 13.608990375,
+    "firstNonEmptyPartialSeconds" : 2.9803247920000002,
+    "firstResultSeconds" : 2.9803247920000002,
+    "partialEventCount" : 5,
+    "rejectedBlockCount" : 0
+  }
+}

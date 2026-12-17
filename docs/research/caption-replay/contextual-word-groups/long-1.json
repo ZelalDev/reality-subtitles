@@ -1,0 +1,142 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.250895916,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 7.16202525,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 8.038750291,
+      "text" : "Bugün İstanbul'da toplu taşımı kullanarak şehir merkezine gittim."
+    },
+    {
+      "audioEndSample" : 74240,
+      "audioStartSample" : 43520,
+      "estimatedAudioEndLatencyMs" : 8153.937458000001,
+      "eventIndex" : 3,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.793937458,
+      "text" : "Bugün İstanbul'da toplu taşımı"
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 12.793937458,
+      "text" : "kullanarak şehir merkezine giddim. Sabah saat dili."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.160300666,
+      "text" : "kullanarak şehir merkezine giddim. Sabah saat dili."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.790513166,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlığımla üniversite projelerimi sevebilmek için."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 17.42996375,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlığımla üniversite projelerimi sevebilmek için."
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 19.302289,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderim."
+    },
+    {
+      "eventIndex" : 9,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 21.426378208,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderim."
+    },
+    {
+      "eventIndex" : 10,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.682809541,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım. Akşam eve dönüştüm."
+    },
+    {
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 26.079855,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım. Akşam eve dönüştüm."
+    },
+    {
+      "audioEndSample" : 359040,
+      "audioStartSample" : 74240,
+      "estimatedAudioEndLatencyMs" : 6130.201915999997,
+      "eventIndex" : 12,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 28.570201916,
+      "text" : "kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım. Akşam eve dönerken ertesi günü yapacağım işleri planladım."
+    },
+    {
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 28.570201916,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 30.624646375,
+      "text" : ""
+    }
+  ],
+  "inputEndedAtSeconds" : 30.086774541,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 301,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "contextualWordGroups",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 30.086625,
+    "inputPCMHash" : "2f3a1ba22a2f443186972cd57302fb190acff48f683225a90562a13481be98bc",
+    "inputSampleCount" : 481386,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "29564014-B402-4421-A8AE-7F0ECE23894C"
+  },
+  "summary" : {
+    "finalEventCount" : 2,
+    "finalizedTranscript" : "Bugün İstanbul'da toplu taşımı kullanarak şehir merkezine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlarımla üniversite projelerimiz hakkında konuştuk. Daha sonra kütüphaneye giderek yazılım geliştirme üzerine çalıştım. Akşam eve dönerken ertesi günü yapacağım işleri planladım.",
+    "firstNonEmptyFinalSeconds" : 12.793937458,
+    "firstNonEmptyPartialSeconds" : 8.038750291,
+    "firstResultSeconds" : 8.038750291,
+    "partialEventCount" : 9,
+    "rejectedBlockCount" : 0
+  }
+}

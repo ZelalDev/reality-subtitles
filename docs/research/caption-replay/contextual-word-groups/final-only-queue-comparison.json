@@ -1,0 +1,70 @@
+[
+  {
+    "file" : "long-whisper-1-engine.json",
+    "results" : [
+      {
+        "maximumQueueDelaySeconds" : 5.9428571428571431,
+        "peakQueue" : 3,
+        "policy" : "baseline",
+        "skippedPhrases" : 5
+      },
+      {
+        "maximumQueueDelaySeconds" : 12.642857142857132,
+        "peakQueue" : 8,
+        "policy" : "boundedCatchUp",
+        "skippedPhrases" : 0
+      }
+    ]
+  },
+  {
+    "file" : "long-whisper-2-engine.json",
+    "results" : [
+      {
+        "maximumQueueDelaySeconds" : 5.9428571428571431,
+        "peakQueue" : 3,
+        "policy" : "baseline",
+        "skippedPhrases" : 5
+      },
+      {
+        "maximumQueueDelaySeconds" : 12.642857142857132,
+        "peakQueue" : 8,
+        "policy" : "boundedCatchUp",
+        "skippedPhrases" : 0
+      }
+    ]
+  },
+  {
+    "file" : "long-whisper-3-engine.json",
+    "results" : [
+      {
+        "maximumQueueDelaySeconds" : 5.9428571428571431,
+        "peakQueue" : 3,
+        "policy" : "baseline",
+        "skippedPhrases" : 5
+      },
+      {
+        "maximumQueueDelaySeconds" : 12.642857142857132,
+        "peakQueue" : 8,
+        "policy" : "boundedCatchUp",
+        "skippedPhrases" : 0
+      }
+    ]
+  },
+  {
+    "file" : "long-engine-1.json",
+    "results" : [
+      {
+        "maximumQueueDelaySeconds" : 5.2285714285714313,
+        "peakQueue" : 3,
+        "policy" : "baseline",
+        "skippedPhrases" : 4
+      },
+      {
+        "maximumQueueDelaySeconds" : 10.628571428571423,
+        "peakQueue" : 7,
+        "policy" : "boundedCatchUp",
+        "skippedPhrases" : 0
+      }
+    ]
+  }
+]

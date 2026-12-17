@@ -1,0 +1,189 @@
+{
+  "events" : [
+    {
+      "eventIndex" : 0,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 1.267771041,
+      "text" : ""
+    },
+    {
+      "eventIndex" : 1,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 3.384121708,
+      "text" : "(Kalp kapanma sesi)"
+    },
+    {
+      "eventIndex" : 2,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 4.505189333,
+      "text" : "(Kalp kapanma sesi)"
+    },
+    {
+      "eventIndex" : 3,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 5.365701333,
+      "text" : "Bu dizinin betimlemesi ve yorumlarınızın betimlemesi için teşekkürler."
+    },
+    {
+      "eventIndex" : 4,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 6.6450745,
+      "text" : "Bu dizinin betimlemesi ve yorumlarınızın betimlemesi için teşekkürler."
+    },
+    {
+      "eventIndex" : 5,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 9.856860708,
+      "text" : "Bu dizinin betimlemesi ve yorumlarınızın betimlemesi için teşekkürler."
+    },
+    {
+      "eventIndex" : 6,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 14.048393708,
+      "text" : "Bu dizinin betimlemesi ve yorumlarınızın betimlemesi için teşekkürler."
+    },
+    {
+      "eventIndex" : 7,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 15.373853833,
+      "text" : "Bugün İstanbul'da toplu taşımı koyamalar çevirme herkesine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlığımı ve üniversite projedeni"
+    },
+    {
+      "eventIndex" : 8,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 16.843139291,
+      "text" : "Bugün İstanbul'da toplu taşımı koyamalar çevirme herkesine gittim. Sabah saatlerinde trafik oldukça yoğundu. Bir kafede oturup arkadaşlığımı ve üniversite projedeni"
+    },
+    {
+      "audioEndSample" : 104000,
+      "audioStartSample" : 8000,
+      "estimatedAudioEndLatencyMs" : 12074.935958000002,
+      "eventIndex" : 9,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.574935958,
+      "text" : "Bugün İstanbul'da toplu taşımı koyamelen çevirme herkesine gittim."
+    },
+    {
+      "audioEndSample" : 152000,
+      "audioStartSample" : 104000,
+      "estimatedAudioEndLatencyMs" : 9074.935958000002,
+      "eventIndex" : 10,
+      "eventType" : "final",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.574935958,
+      "text" : "Sabah saatlerinde trafik oldukça yoğundu."
+    },
+    {
+      "eventIndex" : 11,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 18.574935958,
+      "text" : "Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra ki baktıklarımla bir daha çok yaklaştı."
+    },
+    {
+      "eventIndex" : 12,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 20.777572333,
+      "text" : "Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra ki baktıklarımla bir daha çok yaklaştı."
+    },
+    {
+      "eventIndex" : 13,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 23.862893125,
+      "text" : "Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra ki baktıklarımla bir daha çok yaklaştı."
+    },
+    {
+      "eventIndex" : 14,
+      "eventType" : "partial",
+      "phase" : "feeding",
+      "receivedAtSeconds" : 25.611725666,
+      "text" : "Bir kafede oturup arkadaşların ve üniversite projelerini saklındı konuştuk. Daha sonra ki baktıklarımla bir daha çok yaklaştı."
+    },
+    {
+      "audioEndSample" : 248000,
+      "audioStartSample" : 152000,
+      "estimatedAudioEndLatencyMs" : 16475.655708000002,
+      "eventIndex" : 15,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.975655708,
+      "text" : "bir kafede oturup arkadaşların ve üniversite projedini saklandı konuştuk."
+    },
+    {
+      "audioEndSample" : 264000,
+      "audioStartSample" : 248000,
+      "estimatedAudioEndLatencyMs" : 15475.655708000002,
+      "eventIndex" : 16,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.975655708,
+      "text" : "Daha sonra kükranıyordur."
+    },
+    {
+      "audioEndSample" : 312000,
+      "audioStartSample" : 264000,
+      "estimatedAudioEndLatencyMs" : 12475.655708000002,
+      "eventIndex" : 17,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.975655708,
+      "text" : "Berek yazılan bir işlerinin üzerine çalıştı."
+    },
+    {
+      "audioEndSample" : 392000,
+      "audioStartSample" : 328000,
+      "estimatedAudioEndLatencyMs" : 7475.655708000001,
+      "eventIndex" : 18,
+      "eventType" : "final",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.975655708,
+      "text" : "Akşama eve bir merken ertesi gün yapacağın işleri planladı."
+    },
+    {
+      "eventIndex" : 19,
+      "eventType" : "partial",
+      "phase" : "closing",
+      "receivedAtSeconds" : 31.975655708,
+      "text" : "(Araba sesi)"
+    }
+  ],
+  "inputEndedAtSeconds" : 30.087884166,
+  "schemaVersion" : 1,
+  "session" : {
+    "blockCount" : 301,
+    "closingMethod" : "lastEligibleSnapshotThenFinishWindow",
+    "configuration" : "confidenceAwareRetries",
+    "deviceModel" : "iPhone15,4",
+    "engine" : "whisperKit",
+    "environment" : "physicalDevice",
+    "inputDurationSeconds" : 30.086625,
+    "inputPCMHash" : "12422c6a7b5763ed38857ed9739914d28fed38a7f4f258c20121ce6850f41d51",
+    "inputSampleCount" : 481386,
+    "locale" : "tr-TR",
+    "model" : "openai_whisper-small",
+    "osVersion" : "Version 27.2.1 (Build 24B156)",
+    "sampleRate" : 16000,
+    "sessionID" : "82828734-6732-4CA7-AF7D-42B3BF079076"
+  },
+  "summary" : {
+    "finalEventCount" : 6,
+    "finalizedTranscript" : "Bugün İstanbul'da toplu taşımı koyamelen çevirme herkesine gittim. Sabah saatlerinde trafik oldukça yoğundu. bir kafede oturup arkadaşların ve üniversite projedini saklandı konuştuk. Daha sonra kükranıyordur. Berek yazılan bir işlerinin üzerine çalıştı. Akşama eve bir merken ertesi gün yapacağın işleri planladı.",
+    "firstNonEmptyFinalSeconds" : 18.574935958,
+    "firstNonEmptyPartialSeconds" : 3.384121708,
+    "firstResultSeconds" : 3.384121708,
+    "partialEventCount" : 13,
+    "rejectedBlockCount" : 0
+  }
+}

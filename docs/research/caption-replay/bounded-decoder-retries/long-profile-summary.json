@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "model": "openai_whisper-small",
+  "configuration": "boundedDecoderRetries",
+  "calls": 20,
+  "callsWithoutResultProfile": 0,
+  "callsWithMultipleResultProfiles": 0,
+  "modelPreparationSeconds": 27.479697625,
+  "transcribeWallSeconds": 16.818808252,
+  "decodedAudioSeconds": 113.36,
+  "stageSeconds": {
+    "audioProcessingSeconds": 0.005481123924255371,
+    "logMelSeconds": 0.15016090869903564,
+    "encoderSeconds": 1.5353355407714844,
+    "decoderInitSeconds": 0.39840829372406006,
+    "decoderPredictionSeconds": 11.984152674674988,
+    "decoderNonPredictionSeconds": 2.642531156539917,
+    "decoderWindowingSeconds": 0.003178834915161133,
+    "wordTimestampSeconds": 0.0
+  },
+  "diagnostics": {
+    "pipelineSeconds": 16.805473685264587,
+    "enclosingLoopSeconds": 16.400568962097168,
+    "decoderFallbackSeconds": 7.860830545425415,
+    "encoderRuns": 19.0,
+    "decoderIterations": 862.0,
+    "decodingWindows": 19.0
+  },
+  "largestInstrumentedStage": "decoderPredictionSeconds",
+  "note": "Result timers are aggregate work, not exclusive wall-time shares. Fallback and enclosing loop overlap stages; no fallback count inferred from index."
+}

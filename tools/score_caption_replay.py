@@ -16,6 +16,22 @@ def score(report, reference):
     target = words(reference, "tr")
     if not target:
         raise ValueError("The reference must contain words")
+    if "schemaVersion" in report:
+        if report["schemaVersion"] != 1:
+            raise ValueError("Unsupported benchmark schema")
+        summary = report["summary"]
+        final = words(summary["finalizedTranscript"], "tr")
+        letters = "".join(target)
+        return {
+            "sessionID": report["session"]["sessionID"],
+            "engine": report["session"]["engine"],
+            "wer": edit_distance(target, final) / len(target),
+            "cer": edit_distance(letters, "".join(final)) / len(letters),
+            "first_result_seconds": summary.get("firstResultSeconds"),
+            "first_partial_seconds": summary.get("firstNonEmptyPartialSeconds"),
+            "first_final_seconds": summary.get("firstNonEmptyFinalSeconds"),
+            "rejected_block_count": summary["rejectedBlockCount"],
+        }
     final = words(report["text"], "tr")
     previous = []
     erased = 0
@@ -50,5 +66,15 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("reference")
+    parser.add_argument("--annotated-output", type=Path, help="Write a new common report with reference and accuracy")
     args = parser.parse_args()
-    print(json.dumps(score(json.loads(args.report.read_text()), args.reference), indent=2))
+    report = json.loads(args.report.read_text())
+    scores = score(report, args.reference)
+    if args.annotated_output:
+        if "schemaVersion" not in report:
+            parser.error("--annotated-output requires a common benchmark report")
+        report["accuracy"] = {"reference": args.reference, "wer": scores["wer"], "cer": scores["cer"]}
+        with args.annotated_output.open("x", encoding="utf-8") as output:
+            json.dump(report, output, ensure_ascii=False, indent=2)
+            output.write("\n")
+    print(json.dumps(scores, indent=2))

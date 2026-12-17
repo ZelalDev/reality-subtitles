@@ -1,0 +1,73 @@
+{
+  "inputPCMHash": "12422c6a7b5763ed38857ed9739914d28fed38a7f4f258c20121ce6850f41d51",
+  "deviceModel": "iPhone15,4",
+  "pilotOnly": true,
+  "policies": {
+    "segmentAgreement": {
+      "runs": [
+        {
+          "sessionID": "F47FB189-4BD3-4B47-B71B-01D73D25BB8F",
+          "engine": "whisperKit",
+          "wer": 0.42105263157894735,
+          "cer": 0.149812734082397,
+          "first_result_seconds": 3.8070867919999998,
+          "first_partial_seconds": 3.8070867919999998,
+          "first_final_seconds": 20.117357209,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 8195.629084
+        },
+        {
+          "sessionID": "495F6C60-C98A-46DE-A6E4-E2397CCBF686",
+          "engine": "whisperKit",
+          "wer": 0.5,
+          "cer": 0.19850187265917604,
+          "first_result_seconds": 3.19664425,
+          "first_partial_seconds": 3.19664425,
+          "first_final_seconds": 19.036990708,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 11036.990708000001
+        },
+        {
+          "sessionID": "28DA491A-C3F3-4D85-88CA-4DE6CE9614CA",
+          "engine": "whisperKit",
+          "wer": 0.5,
+          "cer": 0.20224719101123595,
+          "first_result_seconds": 3.5764468750000002,
+          "first_partial_seconds": 3.5764468750000002,
+          "first_final_seconds": 20.520616459,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 11471.9615
+        }
+      ],
+      "medians": {
+        "wer": 0.5,
+        "cer": 0.19850187265917604,
+        "first_result_seconds": 3.5764468750000002,
+        "first_final_seconds": 20.117357209,
+        "final_latency_median_ms": 11036.990708000001
+      }
+    },
+    "boundedDecoderRetries": {
+      "runs": [
+        {
+          "sessionID": "6952109E-39CD-4892-958F-E273FADF7C8E",
+          "engine": "whisperKit",
+          "wer": 0.868421052631579,
+          "cer": 0.8127340823970037,
+          "first_result_seconds": 3.991348667,
+          "first_partial_seconds": 3.991348667,
+          "first_final_seconds": 19.672486542,
+          "rejected_block_count": 0,
+          "final_latency_median_ms": 13172.486542000002
+        }
+      ],
+      "medians": {
+        "wer": 0.868421052631579,
+        "cer": 0.8127340823970037,
+        "first_result_seconds": 3.991348667,
+        "first_final_seconds": 19.672486542,
+        "final_latency_median_ms": 13172.486542000002
+      }
+    }
+  }
+}

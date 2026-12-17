@@ -1,0 +1,1545 @@
+{
+  "thermalEnd" : 2,
+  "resourceScope" : "replay test process only; excludes separate speech service processes",
+  "engine" : "appleSpeech",
+  "text" : "Evet  Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir",
+  "closePolicy" : "finalizeAndFinishThroughEndOfInput",
+  "input" : {
+    "sampleCount" : 243200,
+    "rejectedBlocks" : 0,
+    "blockCount" : 152,
+    "sampleRate" : 16000,
+    "leadingSilenceSamples" : 16000,
+    "trailingSilenceSamples" : 64000,
+    "blockSize" : 1600,
+    "inputEndedAt" : 15.201390375000001,
+    "inputSeconds" : 15.199999999999999,
+    "catchUpBlocks" : 0,
+    "deliveries" : [
+      {
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.101179875,
+        "index" : 0,
+        "lateBy" : 0.0011798749999999969,
+        "plannedAt" : 0.10000000000000001,
+        "accepted" : true
+      },
+      {
+        "plannedAt" : 0.20000000000000001,
+        "deliveredAt" : 0.201293584,
+        "lateBy" : 0.0012935839999999865,
+        "index" : 1,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "plannedAt" : 0.29999999999999999,
+        "index" : 2,
+        "caughtUp" : false,
+        "lateBy" : 0.0013290420000000025,
+        "deliveredAt" : 0.30132904199999999
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 0.401315959,
+        "index" : 3,
+        "lateBy" : 0.0013159589999999777,
+        "plannedAt" : 0.40000000000000002,
+        "caughtUp" : false
+      },
+      {
+        "deliveredAt" : 0.50131358400000003,
+        "plannedAt" : 0.5,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "caughtUp" : false,
+        "lateBy" : 0.0013135840000000343,
+        "index" : 4
+      },
+      {
+        "caughtUp" : false,
+        "plannedAt" : 0.59999999999999998,
+        "index" : 5,
+        "deliveredAt" : 0.60130516700000003,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013051670000000515,
+        "accepted" : true
+      },
+      {
+        "lateBy" : 0.0013349590000000244,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.70133495899999998,
+        "caughtUp" : false,
+        "index" : 6,
+        "plannedAt" : 0.69999999999999996
+      },
+      {
+        "plannedAt" : 0.80000000000000004,
+        "lateBy" : 0.001306583999999944,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 0.80130658399999999,
+        "index" : 7
+      },
+      {
+        "caughtUp" : false,
+        "lateBy" : 0.0010519589999999912,
+        "sampleCount" : 1600,
+        "plannedAt" : 0.90000000000000002,
+        "index" : 8,
+        "deliveredAt" : 0.90105195900000001,
+        "accepted" : true
+      },
+      {
+        "caughtUp" : false,
+        "plannedAt" : 1,
+        "deliveredAt" : 1.001142875,
+        "index" : 9,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0011428749999999877,
+        "accepted" : true
+      },
+      {
+        "index" : 10,
+        "caughtUp" : false,
+        "plannedAt" : 1.1000000000000001,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013281249999999023,
+        "accepted" : true,
+        "deliveredAt" : 1.101328125
+      },
+      {
+        "sampleCount" : 1600,
+        "index" : 11,
+        "deliveredAt" : 1.2013467499999999,
+        "lateBy" : 0.0013467499999999522,
+        "accepted" : true,
+        "caughtUp" : false,
+        "plannedAt" : 1.2
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "plannedAt" : 1.3,
+        "lateBy" : 0.0010142089999998216,
+        "deliveredAt" : 1.3010142089999999,
+        "index" : 12
+      },
+      {
+        "deliveredAt" : 1.4009734169999999,
+        "index" : 13,
+        "lateBy" : 0.00097341699999997644,
+        "plannedAt" : 1.3999999999999999,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "lateBy" : 0.000729624999999956,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "index" : 14,
+        "plannedAt" : 1.5,
+        "deliveredAt" : 1.500729625,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "plannedAt" : 1.6000000000000001,
+        "index" : 15,
+        "lateBy" : 0.0013527920000000471,
+        "deliveredAt" : 1.6013527920000001
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "index" : 16,
+        "plannedAt" : 1.7,
+        "deliveredAt" : 1.7013799999999999,
+        "lateBy" : 0.0013799999999999368,
+        "caughtUp" : false
+      },
+      {
+        "caughtUp" : false,
+        "index" : 17,
+        "deliveredAt" : 1.8013204169999999,
+        "accepted" : true,
+        "lateBy" : 0.0013204169999998516,
+        "sampleCount" : 1600,
+        "plannedAt" : 1.8
+      },
+      {
+        "deliveredAt" : 1.901012417,
+        "caughtUp" : false,
+        "lateBy" : 0.0010124170000000987,
+        "sampleCount" : 1600,
+        "index" : 18,
+        "plannedAt" : 1.8999999999999999,
+        "accepted" : true
+      },
+      {
+        "plannedAt" : 2,
+        "deliveredAt" : 2.0006875420000001,
+        "accepted" : true,
+        "index" : 19,
+        "caughtUp" : false,
+        "lateBy" : 0.00068754200000009646,
+        "sampleCount" : 1600
+      },
+      {
+        "deliveredAt" : 2.1012702499999998,
+        "index" : 20,
+        "caughtUp" : false,
+        "lateBy" : 0.0012702499999996952,
+        "sampleCount" : 1600,
+        "plannedAt" : 2.1000000000000001,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "index" : 21,
+        "plannedAt" : 2.2000000000000002,
+        "deliveredAt" : 2.2011473339999998,
+        "caughtUp" : false,
+        "accepted" : true,
+        "lateBy" : 0.0011473339999996668
+      },
+      {
+        "index" : 22,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "plannedAt" : 2.2999999999999998,
+        "lateBy" : 0.0014005840000002046,
+        "deliveredAt" : 2.301400584,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 2.4014174590000001,
+        "lateBy" : 0.0014174590000002318,
+        "plannedAt" : 2.3999999999999999,
+        "caughtUp" : false,
+        "accepted" : true,
+        "index" : 23
+      },
+      {
+        "index" : 24,
+        "lateBy" : 0.0013318340000001427,
+        "caughtUp" : false,
+        "deliveredAt" : 2.5013318340000001,
+        "plannedAt" : 2.5,
+        "sampleCount" : 1600,
+        "accepted" : true
+      },
+      {
+        "accepted" : true,
+        "plannedAt" : 2.6000000000000001,
+        "deliveredAt" : 2.6010089999999999,
+        "lateBy" : 0.0010089999999998156,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "index" : 25
+      },
+      {
+        "deliveredAt" : 2.7014438749999998,
+        "lateBy" : 0.0014438749999996503,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "plannedAt" : 2.7000000000000002,
+        "accepted" : true,
+        "index" : 26
+      },
+      {
+        "deliveredAt" : 2.8013162089999999,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "index" : 27,
+        "lateBy" : 0.0013162090000000681,
+        "plannedAt" : 2.7999999999999998,
+        "accepted" : true
+      },
+      {
+        "accepted" : true,
+        "index" : 28,
+        "plannedAt" : 2.8999999999999999,
+        "lateBy" : 0.001327499999999926,
+        "caughtUp" : false,
+        "deliveredAt" : 2.9013274999999998,
+        "sampleCount" : 1600
+      },
+      {
+        "caughtUp" : false,
+        "deliveredAt" : 3.0013093749999999,
+        "plannedAt" : 3,
+        "accepted" : true,
+        "lateBy" : 0.001309374999999946,
+        "sampleCount" : 1600,
+        "index" : 29
+      },
+      {
+        "plannedAt" : 3.1000000000000001,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 3.102719709,
+        "index" : 30,
+        "lateBy" : 0.0027197089999999591
+      },
+      {
+        "plannedAt" : 3.2000000000000002,
+        "lateBy" : 0.0014569999999998196,
+        "deliveredAt" : 3.201457,
+        "index" : 31,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "index" : 32,
+        "deliveredAt" : 3.3014494999999999,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0014495000000001035,
+        "plannedAt" : 3.2999999999999998,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013727500000002557,
+        "index" : 33,
+        "caughtUp" : false,
+        "accepted" : true,
+        "plannedAt" : 3.3999999999999999,
+        "deliveredAt" : 3.4013727500000002
+      },
+      {
+        "index" : 34,
+        "plannedAt" : 3.5,
+        "deliveredAt" : 3.5013153749999999,
+        "accepted" : true,
+        "lateBy" : 0.0013153749999998965,
+        "caughtUp" : false,
+        "sampleCount" : 1600
+      },
+      {
+        "lateBy" : 0.0014064590000000265,
+        "caughtUp" : false,
+        "deliveredAt" : 3.6014064590000001,
+        "index" : 35,
+        "sampleCount" : 1600,
+        "plannedAt" : 3.6000000000000001,
+        "accepted" : true
+      },
+      {
+        "caughtUp" : false,
+        "accepted" : true,
+        "plannedAt" : 3.7000000000000002,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013907499999996631,
+        "deliveredAt" : 3.7013907499999998,
+        "index" : 36
+      },
+      {
+        "index" : 37,
+        "plannedAt" : 3.7999999999999998,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 3.8013108340000001,
+        "lateBy" : 0.001310834000000316
+      },
+      {
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "plannedAt" : 3.8999999999999999,
+        "index" : 38,
+        "deliveredAt" : 3.9013826250000001,
+        "lateBy" : 0.0013826250000001927
+      },
+      {
+        "accepted" : true,
+        "deliveredAt" : 4.0013675839999996,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "index" : 39,
+        "plannedAt" : 4,
+        "lateBy" : 0.0013675839999995887
+      },
+      {
+        "index" : 40,
+        "plannedAt" : 4.0999999999999996,
+        "accepted" : true,
+        "lateBy" : 0.0012436250000007476,
+        "deliveredAt" : 4.1012436250000004,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "plannedAt" : 4.2000000000000002,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0011669999999996961,
+        "deliveredAt" : 4.2011669999999999,
+        "index" : 41,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 4.3012031669999997,
+        "accepted" : true,
+        "index" : 42,
+        "lateBy" : 0.001203166999999894,
+        "plannedAt" : 4.2999999999999998,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "plannedAt" : 4.4000000000000004,
+        "lateBy" : 0.0014183750000000828,
+        "deliveredAt" : 4.4014183750000004,
+        "index" : 43,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "deliveredAt" : 4.5012359589999997,
+        "caughtUp" : false,
+        "lateBy" : 0.0012359589999997311,
+        "plannedAt" : 4.5,
+        "sampleCount" : 1600,
+        "index" : 44
+      },
+      {
+        "caughtUp" : false,
+        "lateBy" : 0.0013562090000007743,
+        "accepted" : true,
+        "index" : 45,
+        "sampleCount" : 1600,
+        "deliveredAt" : 4.6013562090000004,
+        "plannedAt" : 4.5999999999999996
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 4.7013093750000001,
+        "accepted" : true,
+        "plannedAt" : 4.7000000000000002,
+        "caughtUp" : false,
+        "index" : 46,
+        "lateBy" : 0.001309374999999946
+      },
+      {
+        "deliveredAt" : 4.8012851249999997,
+        "accepted" : true,
+        "index" : 47,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "lateBy" : 0.0012851249999998871,
+        "plannedAt" : 4.7999999999999998
+      },
+      {
+        "deliveredAt" : 4.9014991669999999,
+        "lateBy" : 0.0014991669999995239,
+        "index" : 48,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "plannedAt" : 4.9000000000000004
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 49,
+        "deliveredAt" : 5.0012305420000001,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0012305420000000566,
+        "plannedAt" : 5
+      },
+      {
+        "deliveredAt" : 5.1013389589999996,
+        "accepted" : true,
+        "plannedAt" : 5.0999999999999996,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "index" : 50,
+        "lateBy" : 0.0013389589999999174
+      },
+      {
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0014565839999995944,
+        "accepted" : true,
+        "deliveredAt" : 5.2014565839999998,
+        "index" : 51,
+        "plannedAt" : 5.2000000000000002
+      },
+      {
+        "deliveredAt" : 5.301394792,
+        "plannedAt" : 5.2999999999999998,
+        "sampleCount" : 1600,
+        "index" : 52,
+        "lateBy" : 0.0013947920000001446,
+        "caughtUp" : false,
+        "accepted" : true
+      },
+      {
+        "caughtUp" : false,
+        "plannedAt" : 5.4000000000000004,
+        "lateBy" : 0.0013872089999997783,
+        "index" : 53,
+        "deliveredAt" : 5.4013872090000001,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "caughtUp" : false,
+        "lateBy" : 0.0013977499999997534,
+        "sampleCount" : 1600,
+        "plannedAt" : 5.5,
+        "deliveredAt" : 5.5013977499999998,
+        "accepted" : true,
+        "index" : 54
+      },
+      {
+        "deliveredAt" : 5.6013735840000001,
+        "lateBy" : 0.0013735840000004274,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 55,
+        "plannedAt" : 5.5999999999999996
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 5.7000000000000002,
+        "lateBy" : 0.0013922499999994287,
+        "index" : 56,
+        "accepted" : true,
+        "deliveredAt" : 5.7013922499999996,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 5.7999999999999998,
+        "index" : 57,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013545420000005137,
+        "caughtUp" : false,
+        "accepted" : true,
+        "deliveredAt" : 5.8013545420000003
+      },
+      {
+        "lateBy" : 0.0013136249999998739,
+        "deliveredAt" : 5.9013136250000002,
+        "plannedAt" : 5.9000000000000004,
+        "index" : 58,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600
+      },
+      {
+        "lateBy" : 0.0012261249999996338,
+        "sampleCount" : 1600,
+        "index" : 59,
+        "accepted" : true,
+        "caughtUp" : false,
+        "deliveredAt" : 6.0012261249999996,
+        "plannedAt" : 6
+      },
+      {
+        "plannedAt" : 6.0999999999999996,
+        "index" : 60,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "accepted" : true,
+        "deliveredAt" : 6.1012566250000004,
+        "lateBy" : 0.0012566250000007884
+      },
+      {
+        "caughtUp" : false,
+        "plannedAt" : 6.2000000000000002,
+        "deliveredAt" : 6.2014011250000003,
+        "accepted" : true,
+        "lateBy" : 0.0014011250000001141,
+        "index" : 61,
+        "sampleCount" : 1600
+      },
+      {
+        "lateBy" : 0.0013521250000003704,
+        "index" : 62,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 6.3013521250000002,
+        "caughtUp" : false,
+        "plannedAt" : 6.2999999999999998
+      },
+      {
+        "accepted" : true,
+        "deliveredAt" : 6.4014303750000003,
+        "index" : 63,
+        "lateBy" : 0.0014303749999999837,
+        "plannedAt" : 6.4000000000000004,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "lateBy" : 0.0012122500000000258,
+        "caughtUp" : false,
+        "plannedAt" : 6.5,
+        "deliveredAt" : 6.50121225,
+        "accepted" : true,
+        "index" : 64
+      },
+      {
+        "plannedAt" : 6.5999999999999996,
+        "accepted" : true,
+        "deliveredAt" : 6.6013520000000003,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "index" : 65,
+        "lateBy" : 0.001352000000000686
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 6.7004596249999997,
+        "lateBy" : 0.00045962499999951945,
+        "index" : 66,
+        "plannedAt" : 6.7000000000000002,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "caughtUp" : false,
+        "lateBy" : 0.0013386249999998157,
+        "deliveredAt" : 6.8013386249999996,
+        "index" : 67,
+        "plannedAt" : 6.7999999999999998
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 6.9000000000000004,
+        "deliveredAt" : 6.9012309590000003,
+        "accepted" : true,
+        "lateBy" : 0.0012309589999999204,
+        "index" : 68,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "lateBy" : 0.0011384999999997092,
+        "index" : 69,
+        "plannedAt" : 7,
+        "caughtUp" : false,
+        "deliveredAt" : 7.0011384999999997
+      },
+      {
+        "caughtUp" : false,
+        "index" : 70,
+        "deliveredAt" : 7.1014299999999997,
+        "accepted" : true,
+        "plannedAt" : 7.0999999999999996,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0014300000000000423
+      },
+      {
+        "plannedAt" : 7.2000000000000002,
+        "index" : 71,
+        "lateBy" : 0.0011424169999996181,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 7.2011424169999998
+      },
+      {
+        "index" : 72,
+        "accepted" : true,
+        "plannedAt" : 7.2999999999999998,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "deliveredAt" : 7.3013503340000003,
+        "lateBy" : 0.0013503340000005082
+      },
+      {
+        "plannedAt" : 7.4000000000000004,
+        "sampleCount" : 1600,
+        "index" : 73,
+        "lateBy" : 0.0012093339999994512,
+        "caughtUp" : false,
+        "deliveredAt" : 7.4012093339999998,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 7.5006262499999998,
+        "index" : 74,
+        "caughtUp" : false,
+        "plannedAt" : 7.5,
+        "lateBy" : 0.00062624999999982833
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 75,
+        "plannedAt" : 7.5999999999999996,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0014063340000003421,
+        "deliveredAt" : 7.601406334
+      },
+      {
+        "plannedAt" : 7.7000000000000002,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0011846669999995285,
+        "deliveredAt" : 7.7011846669999997,
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 76
+      },
+      {
+        "plannedAt" : 7.7999999999999998,
+        "index" : 77,
+        "lateBy" : 0.0013214590000005799,
+        "deliveredAt" : 7.8013214590000004,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600
+      },
+      {
+        "index" : 78,
+        "plannedAt" : 7.9000000000000004,
+        "accepted" : true,
+        "caughtUp" : false,
+        "deliveredAt" : 7.9014342920000002,
+        "lateBy" : 0.0014342919999998927,
+        "sampleCount" : 1600
+      },
+      {
+        "plannedAt" : 8,
+        "accepted" : true,
+        "caughtUp" : false,
+        "index" : 79,
+        "lateBy" : 0.0013396669999998778,
+        "sampleCount" : 1600,
+        "deliveredAt" : 8.0013396669999999
+      },
+      {
+        "index" : 80,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "plannedAt" : 8.0999999999999996,
+        "deliveredAt" : 8.1008958750000009,
+        "lateBy" : 0.00089587500000121167,
+        "accepted" : true
+      },
+      {
+        "index" : 81,
+        "lateBy" : 0.0013317090000004583,
+        "deliveredAt" : 8.2013317089999997,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "plannedAt" : 8.1999999999999993
+      },
+      {
+        "plannedAt" : 8.3000000000000007,
+        "index" : 82,
+        "deliveredAt" : 8.3013972089999992,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "lateBy" : 0.0013972089999985116,
+        "caughtUp" : false
+      },
+      {
+        "index" : 83,
+        "deliveredAt" : 8.4014307089999996,
+        "plannedAt" : 8.4000000000000004,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "lateBy" : 0.0014307089999991973
+      },
+      {
+        "caughtUp" : false,
+        "plannedAt" : 8.5,
+        "index" : 84,
+        "lateBy" : 0.0013262090000001336,
+        "sampleCount" : 1600,
+        "deliveredAt" : 8.5013262090000001,
+        "accepted" : true
+      },
+      {
+        "lateBy" : 0.0013970000000007587,
+        "index" : 85,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 8.6013970000000004,
+        "caughtUp" : false,
+        "plannedAt" : 8.5999999999999996
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "lateBy" : 0.0014338750000000289,
+        "deliveredAt" : 8.7014338749999993,
+        "caughtUp" : false,
+        "index" : 86,
+        "plannedAt" : 8.6999999999999993
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "plannedAt" : 8.8000000000000007,
+        "caughtUp" : false,
+        "lateBy" : 0.001402333999999783,
+        "deliveredAt" : 8.8014023340000005,
+        "index" : 87
+      },
+      {
+        "plannedAt" : 8.9000000000000004,
+        "lateBy" : 0.0014085839999999905,
+        "sampleCount" : 1600,
+        "deliveredAt" : 8.9014085840000003,
+        "accepted" : true,
+        "index" : 88,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "lateBy" : 0.0012270420000000115,
+        "accepted" : true,
+        "plannedAt" : 9,
+        "index" : 89,
+        "caughtUp" : false,
+        "deliveredAt" : 9.001227042
+      },
+      {
+        "lateBy" : 0.0014002499999996587,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "accepted" : true,
+        "index" : 90,
+        "plannedAt" : 9.0999999999999996,
+        "deliveredAt" : 9.1014002499999993
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 9.2013596250000003,
+        "index" : 91,
+        "plannedAt" : 9.1999999999999993,
+        "lateBy" : 0.0013596250000009746,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "lateBy" : 0.0014463339999988278,
+        "caughtUp" : false,
+        "deliveredAt" : 9.3014463339999995,
+        "sampleCount" : 1600,
+        "index" : 92,
+        "accepted" : true,
+        "plannedAt" : 9.3000000000000007
+      },
+      {
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "plannedAt" : 9.4000000000000004,
+        "lateBy" : 0.0013621249999999918,
+        "index" : 93,
+        "deliveredAt" : 9.4013621250000003
+      },
+      {
+        "plannedAt" : 9.5,
+        "lateBy" : 0.001390834000000396,
+        "caughtUp" : false,
+        "deliveredAt" : 9.5013908340000004,
+        "accepted" : true,
+        "index" : 94,
+        "sampleCount" : 1600
+      },
+      {
+        "plannedAt" : 9.5999999999999996,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 9.6011271249999997,
+        "index" : 95,
+        "lateBy" : 0.0011271250000000066,
+        "caughtUp" : false
+      },
+      {
+        "index" : 96,
+        "accepted" : true,
+        "caughtUp" : false,
+        "lateBy" : 0.0013384590000011798,
+        "sampleCount" : 1600,
+        "plannedAt" : 9.6999999999999993,
+        "deliveredAt" : 9.7013384590000005
+      },
+      {
+        "accepted" : true,
+        "index" : 97,
+        "lateBy" : 0.0012390419999999125,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 9.8012390420000006,
+        "plannedAt" : 9.8000000000000007
+      },
+      {
+        "sampleCount" : 1600,
+        "lateBy" : 0.0011720000000003949,
+        "caughtUp" : false,
+        "index" : 98,
+        "plannedAt" : 9.9000000000000004,
+        "deliveredAt" : 9.9011720000000008,
+        "accepted" : true
+      },
+      {
+        "index" : 99,
+        "lateBy" : 0.0012543750000002518,
+        "deliveredAt" : 10.001254375,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "plannedAt" : 10,
+        "accepted" : true
+      },
+      {
+        "index" : 100,
+        "plannedAt" : 10.1,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 10.101109875000001,
+        "lateBy" : 0.0011098750000009261
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 10.199999999999999,
+        "caughtUp" : false,
+        "accepted" : true,
+        "deliveredAt" : 10.2009375,
+        "lateBy" : 0.00093750000000092371,
+        "index" : 101
+      },
+      {
+        "plannedAt" : 10.300000000000001,
+        "sampleCount" : 1600,
+        "lateBy" : 0.00084999999999979536,
+        "index" : 102,
+        "accepted" : true,
+        "caughtUp" : false,
+        "deliveredAt" : 10.300850000000001
+      },
+      {
+        "sampleCount" : 1600,
+        "index" : 103,
+        "lateBy" : 0.00063291699999901141,
+        "plannedAt" : 10.4,
+        "accepted" : true,
+        "caughtUp" : false,
+        "deliveredAt" : 10.400632916999999
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 10.500534249999999,
+        "index" : 104,
+        "plannedAt" : 10.5,
+        "lateBy" : 0.00053424999999940326,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "lateBy" : 0.00043562499999971749,
+        "caughtUp" : false,
+        "accepted" : true,
+        "index" : 105,
+        "sampleCount" : 1600,
+        "plannedAt" : 10.6,
+        "deliveredAt" : 10.600435624999999
+      },
+      {
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 10.700661084,
+        "caughtUp" : false,
+        "index" : 106,
+        "plannedAt" : 10.699999999999999,
+        "lateBy" : 0.00066108400000075562
+      },
+      {
+        "index" : 107,
+        "deliveredAt" : 10.800569749999999,
+        "caughtUp" : false,
+        "plannedAt" : 10.800000000000001,
+        "lateBy" : 0.00056974999999859222,
+        "sampleCount" : 1600,
+        "accepted" : true
+      },
+      {
+        "index" : 108,
+        "accepted" : true,
+        "deliveredAt" : 10.90043925,
+        "lateBy" : 0.00043924999999944703,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "plannedAt" : 10.9
+      },
+      {
+        "index" : 109,
+        "sampleCount" : 1600,
+        "plannedAt" : 11,
+        "deliveredAt" : 11.001306625,
+        "lateBy" : 0.0013066249999997837,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "deliveredAt" : 11.101373625000001,
+        "index" : 110,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "accepted" : true,
+        "plannedAt" : 11.1,
+        "lateBy" : 0.0013736250000011552
+      },
+      {
+        "plannedAt" : 11.199999999999999,
+        "lateBy" : 0.0013237090000011165,
+        "caughtUp" : false,
+        "index" : 111,
+        "sampleCount" : 1600,
+        "deliveredAt" : 11.201323709,
+        "accepted" : true
+      },
+      {
+        "accepted" : true,
+        "deliveredAt" : 11.301390292000001,
+        "plannedAt" : 11.300000000000001,
+        "lateBy" : 0.0013902919999999597,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "index" : 112
+      },
+      {
+        "index" : 113,
+        "lateBy" : 0.0013862919999994006,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "plannedAt" : 11.4,
+        "deliveredAt" : 11.401386292
+      },
+      {
+        "caughtUp" : false,
+        "deliveredAt" : 11.501169334,
+        "sampleCount" : 1600,
+        "index" : 114,
+        "plannedAt" : 11.5,
+        "lateBy" : 0.0011693340000000774,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "lateBy" : 0.0013267920000004096,
+        "caughtUp" : false,
+        "deliveredAt" : 11.601326792,
+        "plannedAt" : 11.6,
+        "index" : 115
+      },
+      {
+        "lateBy" : 0.0013348750000012899,
+        "deliveredAt" : 11.701334875000001,
+        "sampleCount" : 1600,
+        "plannedAt" : 11.699999999999999,
+        "index" : 116,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 11.800000000000001,
+        "lateBy" : 0.0013090419999990388,
+        "deliveredAt" : 11.801309042,
+        "sampleCount" : 1600,
+        "index" : 117,
+        "caughtUp" : false,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "deliveredAt" : 11.901292084,
+        "accepted" : true,
+        "index" : 118,
+        "plannedAt" : 11.9,
+        "caughtUp" : false,
+        "lateBy" : 0.0012920839999992495
+      },
+      {
+        "plannedAt" : 12,
+        "index" : 119,
+        "deliveredAt" : 12.001308667,
+        "lateBy" : 0.0013086669999999856,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "lateBy" : 0.0012990840000011161,
+        "deliveredAt" : 12.101299084000001,
+        "plannedAt" : 12.1,
+        "index" : 120,
+        "caughtUp" : false,
+        "accepted" : true,
+        "sampleCount" : 1600
+      },
+      {
+        "index" : 121,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 12.201363834,
+        "lateBy" : 0.0013638340000010629,
+        "plannedAt" : 12.199999999999999,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "index" : 122,
+        "lateBy" : 0.0013233750000001265,
+        "caughtUp" : false,
+        "plannedAt" : 12.300000000000001,
+        "deliveredAt" : 12.301323375000001,
+        "accepted" : true
+      },
+      {
+        "accepted" : true,
+        "lateBy" : 0.0011117499999997449,
+        "plannedAt" : 12.4,
+        "sampleCount" : 1600,
+        "index" : 123,
+        "caughtUp" : false,
+        "deliveredAt" : 12.40111175
+      },
+      {
+        "index" : 124,
+        "deliveredAt" : 12.50130575,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013057500000002165,
+        "accepted" : true,
+        "plannedAt" : 12.5,
+        "caughtUp" : false
+      },
+      {
+        "caughtUp" : false,
+        "index" : 125,
+        "plannedAt" : 12.6,
+        "lateBy" : 0.00083920900000045151,
+        "accepted" : true,
+        "deliveredAt" : 12.600839209,
+        "sampleCount" : 1600
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "plannedAt" : 12.699999999999999,
+        "index" : 126,
+        "lateBy" : 0.00068062500000110049,
+        "deliveredAt" : 12.700680625,
+        "caughtUp" : false
+      },
+      {
+        "accepted" : true,
+        "caughtUp" : false,
+        "plannedAt" : 12.800000000000001,
+        "index" : 127,
+        "sampleCount" : 1600,
+        "deliveredAt" : 12.801316584,
+        "lateBy" : 0.0013165839999995654
+      },
+      {
+        "plannedAt" : 12.9,
+        "sampleCount" : 1600,
+        "caughtUp" : false,
+        "index" : 128,
+        "deliveredAt" : 12.901396792,
+        "lateBy" : 0.001396791999999536,
+        "accepted" : true
+      },
+      {
+        "caughtUp" : false,
+        "lateBy" : 0.0013094589999997908,
+        "accepted" : true,
+        "plannedAt" : 13,
+        "index" : 129,
+        "deliveredAt" : 13.001309459,
+        "sampleCount" : 1600
+      },
+      {
+        "deliveredAt" : 13.101391791999999,
+        "accepted" : true,
+        "index" : 130,
+        "sampleCount" : 1600,
+        "plannedAt" : 13.1,
+        "caughtUp" : false,
+        "lateBy" : 0.0013917919999997252
+      },
+      {
+        "index" : 131,
+        "plannedAt" : 13.199999999999999,
+        "accepted" : true,
+        "caughtUp" : false,
+        "sampleCount" : 1600,
+        "deliveredAt" : 13.201342374999999,
+        "lateBy" : 0.0013423750000001178
+      },
+      {
+        "plannedAt" : 13.300000000000001,
+        "lateBy" : 0.0014822089999988464,
+        "accepted" : true,
+        "index" : 132,
+        "sampleCount" : 1600,
+        "deliveredAt" : 13.301482209,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 13.4,
+        "accepted" : true,
+        "index" : 133,
+        "deliveredAt" : 13.401326708999999,
+        "lateBy" : 0.0013267089999988713,
+        "caughtUp" : false
+      },
+      {
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013845000000003438,
+        "caughtUp" : false,
+        "deliveredAt" : 13.5013845,
+        "plannedAt" : 13.5,
+        "accepted" : true,
+        "index" : 134
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "plannedAt" : 13.6,
+        "index" : 135,
+        "deliveredAt" : 13.601428042,
+        "lateBy" : 0.0014280420000005734,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 13.699999999999999,
+        "lateBy" : 0.0014232090000003694,
+        "caughtUp" : false,
+        "deliveredAt" : 13.701423209,
+        "accepted" : true,
+        "index" : 136,
+        "sampleCount" : 1600
+      },
+      {
+        "accepted" : true,
+        "lateBy" : 0.0009477090000000743,
+        "deliveredAt" : 13.800947709000001,
+        "plannedAt" : 13.800000000000001,
+        "caughtUp" : false,
+        "index" : 137,
+        "sampleCount" : 1600
+      },
+      {
+        "plannedAt" : 13.9,
+        "sampleCount" : 1600,
+        "index" : 138,
+        "lateBy" : 0.0013450419999987417,
+        "deliveredAt" : 13.901345041999999,
+        "accepted" : true,
+        "caughtUp" : false
+      },
+      {
+        "deliveredAt" : 14.000763834000001,
+        "index" : 139,
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "plannedAt" : 14,
+        "lateBy" : 0.00076383400000068491,
+        "caughtUp" : false
+      },
+      {
+        "plannedAt" : 14.1,
+        "accepted" : true,
+        "index" : 140,
+        "deliveredAt" : 14.101317958999999,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013179589999996466,
+        "caughtUp" : false
+      },
+      {
+        "lateBy" : 0.0010159590000000662,
+        "deliveredAt" : 14.201015958999999,
+        "index" : 141,
+        "plannedAt" : 14.199999999999999,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      },
+      {
+        "index" : 142,
+        "sampleCount" : 1600,
+        "plannedAt" : 14.300000000000001,
+        "caughtUp" : false,
+        "deliveredAt" : 14.301306458999999,
+        "lateBy" : 0.0013064589999984833,
+        "accepted" : true
+      },
+      {
+        "deliveredAt" : 14.401416041999999,
+        "sampleCount" : 1600,
+        "index" : 143,
+        "caughtUp" : false,
+        "accepted" : true,
+        "lateBy" : 0.001416041999998896,
+        "plannedAt" : 14.4
+      },
+      {
+        "index" : 144,
+        "accepted" : true,
+        "sampleCount" : 1600,
+        "deliveredAt" : 14.501350334,
+        "plannedAt" : 14.5,
+        "lateBy" : 0.00135033399999962,
+        "caughtUp" : false
+      },
+      {
+        "deliveredAt" : 14.600485042000001,
+        "accepted" : true,
+        "index" : 145,
+        "sampleCount" : 1600,
+        "plannedAt" : 14.6,
+        "caughtUp" : false,
+        "lateBy" : 0.00048504200000110131
+      },
+      {
+        "deliveredAt" : 14.701375167,
+        "plannedAt" : 14.699999999999999,
+        "sampleCount" : 1600,
+        "index" : 146,
+        "caughtUp" : false,
+        "lateBy" : 0.0013751670000008431,
+        "accepted" : true
+      },
+      {
+        "index" : 147,
+        "caughtUp" : false,
+        "plannedAt" : 14.800000000000001,
+        "accepted" : true,
+        "deliveredAt" : 14.80134975,
+        "sampleCount" : 1600,
+        "lateBy" : 0.0013497499999992613
+      },
+      {
+        "sampleCount" : 1600,
+        "index" : 148,
+        "deliveredAt" : 14.901405625000001,
+        "caughtUp" : false,
+        "plannedAt" : 14.9,
+        "lateBy" : 0.001405625000000299,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "plannedAt" : 15,
+        "index" : 149,
+        "deliveredAt" : 15.001332833999999,
+        "lateBy" : 0.0013328339999993943,
+        "caughtUp" : false,
+        "accepted" : true
+      },
+      {
+        "sampleCount" : 1600,
+        "accepted" : true,
+        "deliveredAt" : 15.101399583999999,
+        "lateBy" : 0.0013995839999996207,
+        "caughtUp" : false,
+        "index" : 150,
+        "plannedAt" : 15.1
+      },
+      {
+        "plannedAt" : 15.199999999999999,
+        "deliveredAt" : 15.201390375000001,
+        "index" : 151,
+        "accepted" : true,
+        "lateBy" : 0.0013903750000014981,
+        "sampleCount" : 1600,
+        "caughtUp" : false
+      }
+    ]
+  },
+  "events" : [
+    {
+      "phase" : "feeding",
+      "text" : "Evet",
+      "at" : 0.91514929199999995,
+      "final" : false
+    },
+    {
+      "at" : 2.8323372500000001,
+      "final" : true,
+      "phase" : "feeding",
+      "text" : "Evet"
+    },
+    {
+      "text" : " Apia Samo",
+      "final" : false,
+      "phase" : "feeding",
+      "at" : 4.2619037500000001
+    },
+    {
+      "at" : 4.4491909170000001,
+      "phase" : "feeding",
+      "final" : false,
+      "text" : " Apia Samoa'nın"
+    },
+    {
+      "text" : " Apia Samoa'nın baş",
+      "at" : 4.4671407089999997,
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "final" : false,
+      "at" : 4.949420334,
+      "text" : " Apia Samoa'nın başkenti",
+      "phase" : "feeding"
+    },
+    {
+      "at" : 5.2227557920000001,
+      "final" : false,
+      "phase" : "feeding",
+      "text" : " Apia Samoa'nın başkentidir"
+    },
+    {
+      "at" : 6.1288642920000003,
+      "final" : false,
+      "text" : " Apia Samoa'nın başkentidir şehir",
+      "phase" : "feeding"
+    },
+    {
+      "at" : 6.1340897920000002,
+      "final" : false,
+      "text" : " Apia Samoa'nın başkentidir şehir university",
+      "phase" : "feeding"
+    },
+    {
+      "at" : 6.6597523750000001,
+      "text" : " Apia Samoa'nın başkentidir şehir",
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "at" : 6.7056319169999998,
+      "text" : " Apia Samoa'nın başkentidir şehir up adası",
+      "phase" : "feeding",
+      "final" : false
+    },
+    {
+      "final" : false,
+      "at" : 6.8380086670000004,
+      "text" : " Apia Samoa'nın başkentidir şehir up Adası'nda",
+      "phase" : "feeding"
+    },
+    {
+      "at" : 7.1749494169999997,
+      "phase" : "feeding",
+      "final" : false,
+      "text" : " Apia Samoa'nın başkentidir şehir up Adası'ndadır"
+    },
+    {
+      "final" : false,
+      "at" : 7.1789217089999999,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır",
+      "phase" : "feeding"
+    },
+    {
+      "at" : 7.3753909999999996,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve",
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "at" : 7.6419692919999997,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40",
+      "phase" : "feeding",
+      "final" : false
+    },
+    {
+      "phase" : "feeding",
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000",
+      "at" : 7.8243495000000003,
+      "final" : false
+    },
+    {
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in",
+      "phase" : "feeding",
+      "at" : 8.0257667500000007,
+      "final" : false
+    },
+    {
+      "at" : 8.0310827919999994,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz",
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "final" : false,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz alt",
+      "phase" : "feeding",
+      "at" : 8.3440884999999998
+    },
+    {
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir",
+      "at" : 8.8347812920000006,
+      "phase" : "feeding",
+      "final" : false
+    },
+    {
+      "at" : 9.2273279170000002,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa",
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "at" : 9.5345285840000003,
+      "final" : false,
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahip",
+      "phase" : "feeding"
+    },
+    {
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir",
+      "at" : 9.7328280419999995,
+      "final" : false,
+      "phase" : "feeding"
+    },
+    {
+      "text" : " Apia Samoa'nın başkentidir şehir up adasındadır ve 40.000'in biraz altında bir nüfusa sahiptir",
+      "at" : 11.466738292,
+      "phase" : "feeding",
+      "final" : true
+    }
+  ],
+  "cpuSeconds" : 0.90435100000000002,
+  "processPeakRSSBytes" : 83886080,
+  "locale" : "tr_TR",
+  "thermalStart" : 2
+}
